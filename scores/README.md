@@ -6,7 +6,7 @@ read them from `outputs/` with the relative paths shown below.
 
 To keep the repository within GitHub's size guidance, the tables contain the **mapped logits,
 labels and clip file names** for every clip, dataset and model (about 0.16 GB in total). The raw
-clip **embeddings** for the BirdSet sets (about 1.6 GB) are not included; they can be regenerated
+clip **embeddings** for the BirdSet sets (about 1.4 GB) are not included; they can be regenerated
 from the public audio with `scripts/e6_scores.py`, `scripts/e1a_embed.py`, `scripts/e1b_embed.py`
 and `scripts/e2b_zs_logits.py`, or obtained from the author on reasonable request. The Xeno-canto
 pilot table (`e05_emb.npz`) is included in full, with its embeddings.
