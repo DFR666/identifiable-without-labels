@@ -1,0 +1,581 @@
+{
+ "eps": 0.001,
+ "cells": {
+  "PER": {
+   "n_windows": 2418,
+   "K": 130,
+   "labels_per_window": 4.978,
+   "true_mass": 4.978,
+   "bbse": {
+    "mae": 0.0216,
+    "rmse": 0.0464,
+    "pearson": 0.8726,
+    "spearman": 0.8295,
+    "tv_norm": 0.2543,
+    "sum_q": 2.476,
+    "mae_rare": 0.0013,
+    "mae_mid": 0.0103,
+    "mae_common": 0.0538
+   },
+   "source_prior": {
+    "mae": 0.0352,
+    "rmse": 0.0798,
+    "pearson": 0.1618,
+    "spearman": 0.139,
+    "tv_norm": 0.5157,
+    "sum_q": 0.992,
+    "mae_rare": 0.0057,
+    "mae_mid": 0.0092,
+    "mae_common": 0.0912
+   },
+   "rules": {
+    "raw_0.5": {
+     "macro_f1": 0.0715,
+     "micro_f1": 0.1461,
+     "micro_precision": 0.9684,
+     "macro_recall": 0.048,
+     "macro_fnr": 0.952,
+     "macro_fpr": 0.0001,
+     "macro_pr_auc": 0.4563,
+     "pred_labels_per_clip": 0.406
+    },
+    "prior_corrected_0.5": {
+     "macro_f1": 0.1479,
+     "micro_f1": 0.5114,
+     "micro_precision": 0.7305,
+     "macro_recall": 0.1327,
+     "macro_fnr": 0.8673,
+     "macro_fpr": 0.0092,
+     "macro_pr_auc": 0.4563,
+     "pred_labels_per_clip": 2.681
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.3612,
+     "micro_f1": 0.5061,
+     "micro_precision": 0.7563,
+     "macro_recall": 0.3336,
+     "macro_fnr": 0.6664,
+     "macro_fpr": 0.0055,
+     "macro_pr_auc": 0.4563,
+     "pred_labels_per_clip": 2.503
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.4644,
+     "micro_f1": 0.6254,
+     "micro_precision": 0.6464,
+     "macro_recall": 0.4305,
+     "macro_fnr": 0.5695,
+     "macro_fpr": 0.0168,
+     "macro_pr_auc": 0.4563,
+     "pred_labels_per_clip": 4.665
+    }
+   },
+   "triage": {
+    "budget": [
+     0.0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6,
+     0.7,
+     0.8,
+     0.9
+    ],
+    "accept_frac": [
+     1.0,
+     0.9,
+     0.8,
+     0.7,
+     0.6,
+     0.5,
+     0.4,
+     0.3,
+     0.2,
+     0.1
+    ],
+    "auto_precision": [
+     0.7305,
+     0.7421,
+     0.7613,
+     0.7698,
+     0.7861,
+     0.8057,
+     0.8233,
+     0.8347,
+     0.8514,
+     0.856
+    ],
+    "auto_label_recall": [
+     0.3934,
+     0.3737,
+     0.3454,
+     0.3071,
+     0.269,
+     0.2287,
+     0.1835,
+     0.1384,
+     0.0928,
+     0.0449
+    ],
+    "effective_label_recall": [
+     0.3934,
+     0.4503,
+     0.5093,
+     0.5688,
+     0.6295,
+     0.6875,
+     0.7509,
+     0.8196,
+     0.8916,
+     0.9545
+    ],
+    "review_labels_per_clip": [
+     0.0,
+     3.81,
+     4.074,
+     4.34,
+     4.487,
+     4.568,
+     4.706,
+     4.846,
+     4.972,
+     5.031
+    ]
+   }
+  },
+  "NES": {
+   "n_windows": 2363,
+   "K": 87,
+   "labels_per_window": 1.574,
+   "true_mass": 1.574,
+   "bbse": {
+    "mae": 0.0099,
+    "rmse": 0.0165,
+    "pearson": 0.8807,
+    "spearman": 0.774,
+    "tv_norm": 0.3033,
+    "sum_q": 1.03,
+    "mae_rare": 0.0006,
+    "mae_mid": 0.0049,
+    "mae_common": 0.0243
+   },
+   "source_prior": {
+    "mae": 0.0183,
+    "rmse": 0.0332,
+    "pearson": 0.0791,
+    "spearman": -0.0482,
+    "tv_norm": 0.5859,
+    "sum_q": 1.001,
+    "mae_rare": 0.0099,
+    "mae_mid": 0.0068,
+    "mae_common": 0.0381
+   },
+   "rules": {
+    "raw_0.5": {
+     "macro_f1": 0.1069,
+     "micro_f1": 0.2476,
+     "micro_precision": 0.9796,
+     "macro_recall": 0.0745,
+     "macro_fnr": 0.9255,
+     "macro_fpr": 0.0001,
+     "macro_pr_auc": 0.643,
+     "pred_labels_per_clip": 0.228
+    },
+    "prior_corrected_0.5": {
+     "macro_f1": 0.1343,
+     "micro_f1": 0.5063,
+     "micro_precision": 0.7606,
+     "macro_recall": 0.1092,
+     "macro_fnr": 0.8908,
+     "macro_fpr": 0.0025,
+     "macro_pr_auc": 0.6431,
+     "pred_labels_per_clip": 0.785
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.4502,
+     "micro_f1": 0.587,
+     "micro_precision": 0.7333,
+     "macro_recall": 0.4287,
+     "macro_fnr": 0.5713,
+     "macro_fpr": 0.0035,
+     "macro_pr_auc": 0.643,
+     "pred_labels_per_clip": 1.05
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.6228,
+     "micro_f1": 0.718,
+     "micro_precision": 0.7673,
+     "macro_recall": 0.5924,
+     "macro_fnr": 0.4076,
+     "macro_fpr": 0.004,
+     "macro_pr_auc": 0.643,
+     "pred_labels_per_clip": 1.384
+    }
+   },
+   "triage": {
+    "budget": [
+     0.0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6,
+     0.7,
+     0.8,
+     0.9
+    ],
+    "accept_frac": [
+     1.0,
+     0.9,
+     0.8,
+     0.7,
+     0.6,
+     0.5,
+     0.4,
+     0.3,
+     0.2,
+     0.1
+    ],
+    "auto_precision": [
+     0.7606,
+     0.7606,
+     0.7606,
+     0.7606,
+     0.7606,
+     0.7675,
+     0.7776,
+     0.7827,
+     0.7758,
+     0.7968
+    ],
+    "auto_label_recall": [
+     0.3794,
+     0.3794,
+     0.3794,
+     0.3794,
+     0.3794,
+     0.331,
+     0.2802,
+     0.2208,
+     0.1517,
+     0.0801
+    ],
+    "effective_label_recall": [
+     0.3794,
+     0.4536,
+     0.5405,
+     0.6373,
+     0.7333,
+     0.7878,
+     0.8416,
+     0.8889,
+     0.929,
+     0.9726
+    ],
+    "review_labels_per_clip": [
+     0.0,
+     1.165,
+     1.266,
+     1.353,
+     1.393,
+     1.437,
+     1.472,
+     1.502,
+     1.53,
+     1.561
+    ]
+   }
+  },
+  "UHH": {
+   "n_windows": 5469,
+   "K": 27,
+   "labels_per_window": 2.305,
+   "true_mass": 2.305,
+   "bbse": {
+    "mae": 0.0489,
+    "rmse": 0.0956,
+    "pearson": 0.92,
+    "spearman": 0.7467,
+    "tv_norm": 0.2784,
+    "sum_q": 2.359,
+    "mae_rare": 0.0028,
+    "mae_mid": 0.0115,
+    "mae_common": 0.1323
+   },
+   "source_prior": {
+    "mae": 0.0833,
+    "rmse": 0.1623,
+    "pearson": 0.206,
+    "spearman": -0.1151,
+    "tv_norm": 0.7123,
+    "sum_q": 1.003,
+    "mae_rare": 0.0212,
+    "mae_mid": 0.0394,
+    "mae_common": 0.1892
+   },
+   "rules": {
+    "raw_0.5": {
+     "macro_f1": 0.0995,
+     "micro_f1": 0.2248,
+     "micro_precision": 0.9864,
+     "macro_recall": 0.0697,
+     "macro_fnr": 0.9303,
+     "macro_fpr": 0.0002,
+     "macro_pr_auc": 0.4375,
+     "pred_labels_per_clip": 0.296
+    },
+    "prior_corrected_0.5": {
+     "macro_f1": 0.242,
+     "micro_f1": 0.5756,
+     "micro_precision": 0.6044,
+     "macro_recall": 0.2441,
+     "macro_fnr": 0.7559,
+     "macro_fpr": 0.0614,
+     "macro_pr_auc": 0.4375,
+     "pred_labels_per_clip": 2.095
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.3082,
+     "micro_f1": 0.6532,
+     "micro_precision": 0.6455,
+     "macro_recall": 0.3173,
+     "macro_fnr": 0.6827,
+     "macro_fpr": 0.0624,
+     "macro_pr_auc": 0.4375,
+     "pred_labels_per_clip": 2.361
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.442,
+     "micro_f1": 0.7446,
+     "micro_precision": 0.7432,
+     "macro_recall": 0.4322,
+     "macro_fnr": 0.5678,
+     "macro_fpr": 0.0389,
+     "macro_pr_auc": 0.4375,
+     "pred_labels_per_clip": 2.313
+    }
+   },
+   "triage": {
+    "budget": [
+     0.0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6,
+     0.7,
+     0.8,
+     0.9
+    ],
+    "accept_frac": [
+     1.0,
+     0.9,
+     0.8,
+     0.7,
+     0.6,
+     0.5,
+     0.4,
+     0.3,
+     0.2,
+     0.1
+    ],
+    "auto_precision": [
+     0.6044,
+     0.6202,
+     0.63,
+     0.6433,
+     0.6504,
+     0.6502,
+     0.6491,
+     0.6452,
+     0.6489,
+     0.6527
+    ],
+    "auto_label_recall": [
+     0.5494,
+     0.5205,
+     0.4714,
+     0.4111,
+     0.3495,
+     0.2858,
+     0.2248,
+     0.1653,
+     0.1075,
+     0.0532
+    ],
+    "effective_label_recall": [
+     0.5494,
+     0.6129,
+     0.6871,
+     0.7571,
+     0.8024,
+     0.8389,
+     0.8745,
+     0.9087,
+     0.9412,
+     0.9728
+    ],
+    "review_labels_per_clip": [
+     0.0,
+     2.13,
+     2.485,
+     2.658,
+     2.609,
+     2.549,
+     2.496,
+     2.448,
+     2.402,
+     2.355
+    ]
+   }
+  },
+  "HSN": {
+   "n_windows": 1459,
+   "K": 21,
+   "labels_per_window": 1.498,
+   "true_mass": 1.498,
+   "bbse": {
+    "mae": 0.0192,
+    "rmse": 0.0395,
+    "pearson": 0.9885,
+    "spearman": 0.9414,
+    "tv_norm": 0.0882,
+    "sum_q": 1.096,
+    "mae_rare": 0.0006,
+    "mae_mid": 0.0101,
+    "mae_common": 0.047
+   },
+   "source_prior": {
+    "mae": 0.0857,
+    "rmse": 0.1381,
+    "pearson": -0.0572,
+    "spearman": -0.1022,
+    "tv_norm": 0.7189,
+    "sum_q": 1.0,
+    "mae_rare": 0.0603,
+    "mae_mid": 0.0259,
+    "mae_common": 0.171
+   },
+   "rules": {
+    "raw_0.5": {
+     "macro_f1": 0.0937,
+     "micro_f1": 0.2679,
+     "micro_precision": 1.0,
+     "macro_recall": 0.0561,
+     "macro_fnr": 0.9439,
+     "macro_fpr": 0.0,
+     "macro_pr_auc": 0.5601,
+     "pred_labels_per_clip": 0.232
+    },
+    "prior_corrected_0.5": {
+     "macro_f1": 0.1722,
+     "micro_f1": 0.6396,
+     "micro_precision": 0.6118,
+     "macro_recall": 0.1799,
+     "macro_fnr": 0.8201,
+     "macro_fpr": 0.0416,
+     "macro_pr_auc": 0.5601,
+     "pred_labels_per_clip": 1.64
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.4487,
+     "micro_f1": 0.7176,
+     "micro_precision": 0.8464,
+     "macro_recall": 0.3785,
+     "macro_fnr": 0.6215,
+     "macro_fpr": 0.0108,
+     "macro_pr_auc": 0.5601,
+     "pred_labels_per_clip": 1.102
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.5447,
+     "micro_f1": 0.7628,
+     "micro_precision": 0.7987,
+     "macro_recall": 0.5284,
+     "macro_fnr": 0.4716,
+     "macro_fpr": 0.0187,
+     "macro_pr_auc": 0.5601,
+     "pred_labels_per_clip": 1.369
+    }
+   },
+   "triage": {
+    "budget": [
+     0.0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6,
+     0.7,
+     0.8,
+     0.9
+    ],
+    "accept_frac": [
+     1.0,
+     0.9,
+     0.8,
+     0.7,
+     0.6,
+     0.5,
+     0.4,
+     0.3,
+     0.2,
+     0.1
+    ],
+    "auto_precision": [
+     0.6118,
+     0.6139,
+     0.6234,
+     0.6356,
+     0.6424,
+     0.6549,
+     0.6854,
+     0.7083,
+     0.7441,
+     0.7338
+    ],
+    "auto_label_recall": [
+     0.67,
+     0.6636,
+     0.6183,
+     0.5652,
+     0.4975,
+     0.4256,
+     0.351,
+     0.2723,
+     0.1863,
+     0.0984
+    ],
+    "effective_label_recall": [
+     0.67,
+     0.7602,
+     0.8124,
+     0.8485,
+     0.8796,
+     0.9085,
+     0.9341,
+     0.9519,
+     0.9684,
+     0.9858
+    ],
+    "review_labels_per_clip": [
+     0.0,
+     1.445,
+     1.452,
+     1.413,
+     1.43,
+     1.445,
+     1.456,
+     1.454,
+     1.464,
+     1.477
+    ]
+   }
+  }
+ }
+}

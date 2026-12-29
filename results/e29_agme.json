@@ -1,0 +1,827 @@
+{
+ "tau": 0.75,
+ "w": 0.5,
+ "B": 1000,
+ "cells": {
+  "PER/birdnet": {
+   "gated": true,
+   "rho_ms_cs": 0.9687,
+   "agme": {
+    "r": 0.9444,
+    "rho": 0.8425,
+    "tv": 0.2101,
+    "mass": 1.0
+   },
+   "mean_sig": 0.9432,
+   "mean_cs": 0.9454,
+   "anchor": 0.9392
+  },
+  "PER/perch": {
+   "gated": true,
+   "rho_ms_cs": 0.7889,
+   "agme": {
+    "r": 0.6948,
+    "rho": 0.5669,
+    "tv": 0.4212,
+    "mass": 1.0
+   },
+   "mean_sig": 0.1938,
+   "mean_cs": 0.6652,
+   "anchor": 0.6946
+  },
+  "NES/birdnet": {
+   "gated": true,
+   "rho_ms_cs": 0.9416,
+   "agme": {
+    "r": 0.9767,
+    "rho": 0.8769,
+    "tv": 0.1576,
+    "mass": 1.0
+   },
+   "mean_sig": 0.9731,
+   "mean_cs": 0.9748,
+   "anchor": 0.9748
+  },
+  "NES/perch": {
+   "gated": false,
+   "rho_ms_cs": 0.5487,
+   "agme": {
+    "r": 0.7181,
+    "rho": 0.5881,
+    "tv": 0.3087,
+    "mass": 1.0
+   },
+   "mean_sig": 0.0486,
+   "mean_cs": 0.6581,
+   "anchor": 0.6988
+  },
+  "UHH/birdnet": {
+   "gated": true,
+   "rho_ms_cs": 0.9872,
+   "agme": {
+    "r": 0.9508,
+    "rho": 0.8706,
+    "tv": 0.2097,
+    "mass": 1.0
+   },
+   "mean_sig": 0.9317,
+   "mean_cs": 0.9519,
+   "anchor": 0.9488
+  },
+  "UHH/perch": {
+   "gated": true,
+   "rho_ms_cs": 0.8901,
+   "agme": {
+    "r": 0.8685,
+    "rho": 0.4243,
+    "tv": 0.341,
+    "mass": 1.0
+   },
+   "mean_sig": 0.3015,
+   "mean_cs": 0.6359,
+   "anchor": 0.6856
+  },
+  "HSN/birdnet": {
+   "gated": true,
+   "rho_ms_cs": 0.9909,
+   "agme": {
+    "r": 0.9972,
+    "rho": 0.9798,
+    "tv": 0.0437,
+    "mass": 1.0
+   },
+   "mean_sig": 0.997,
+   "mean_cs": 0.9948,
+   "anchor": 0.9942
+  },
+  "HSN/perch": {
+   "gated": false,
+   "rho_ms_cs": 0.4416,
+   "agme": {
+    "r": 0.954,
+    "rho": 0.7541,
+    "tv": 0.2377,
+    "mass": 1.0
+   },
+   "mean_sig": 0.031,
+   "mean_cs": 0.9148,
+   "anchor": 0.9441
+  },
+  "CEB/birdnet": {
+   "gated": true,
+   "rho_ms_cs": 0.9854,
+   "agme": {
+    "r": 0.8878,
+    "rho": 0.7542,
+    "tv": 0.2556,
+    "mass": 1.0
+   },
+   "mean_sig": 0.8935,
+   "mean_cs": 0.8846,
+   "anchor": 0.8922
+  },
+  "CEB/perch": {
+   "gated": true,
+   "rho_ms_cs": 0.8099,
+   "agme": {
+    "r": 0.9817,
+    "rho": 0.8608,
+    "tv": 0.3718,
+    "mass": 1.0
+   },
+   "mean_sig": 0.2521,
+   "mean_cs": 0.971,
+   "anchor": 0.9509
+  },
+  "CEB/birdnetplus": {
+   "gated": true,
+   "rho_ms_cs": 0.9502,
+   "agme": {
+    "r": 0.9585,
+    "rho": 0.9074,
+    "tv": 0.1406,
+    "mass": 1.0
+   },
+   "mean_sig": 0.9577,
+   "mean_cs": 0.9562,
+   "anchor": 0.9293
+  },
+  "XCM/birdnet": {
+   "gated": false,
+   "rho_ms_cs": 0.4602,
+   "agme": {
+    "r": 0.9542,
+    "rho": 0.8945,
+    "tv": 0.051,
+    "mass": 1.0
+   },
+   "mean_sig": 0.3074,
+   "mean_cs": 0.9271,
+   "anchor": 0.9638
+  },
+  "XCM/perch": {
+   "gated": false,
+   "rho_ms_cs": 0.0135,
+   "agme": {
+    "r": 0.9882,
+    "rho": 0.9547,
+    "tv": 0.0234,
+    "mass": 1.0
+   },
+   "mean_sig": -0.0384,
+   "mean_cs": 0.9486,
+   "anchor": 0.9849
+  },
+  "WUS/birdnet": {
+   "gated": true,
+   "rho_ms_cs": 0.9585,
+   "agme": {
+    "r": 0.9616,
+    "rho": 0.8153,
+    "tv": 0.1467,
+    "mass": 1.0
+   },
+   "mean_sig": 0.9621,
+   "mean_cs": 0.8819,
+   "anchor": 0.8708
+  },
+  "WUS/birdnetplus": {
+   "gated": true,
+   "rho_ms_cs": 0.851,
+   "agme": {
+    "r": 0.9683,
+    "rho": 0.8028,
+    "tv": 0.169,
+    "mass": 1.0
+   },
+   "mean_sig": 0.9214,
+   "mean_cs": 0.8623,
+   "anchor": 0.5246
+  },
+  "WUS/perch": {
+   "gated": false,
+   "rho_ms_cs": 0.3694,
+   "agme": {
+    "r": 0.7929,
+    "rho": 0.6259,
+    "tv": 0.2859,
+    "mass": 1.0
+   },
+   "mean_sig": 0.2652,
+   "mean_cs": 0.7617,
+   "anchor": 0.3592
+  }
+ },
+ "summary": {
+  "mean_r": 0.9124,
+  "min_r": 0.6948,
+  "beats_best": 11,
+  "beats_ms": 14,
+  "beats_mc": 14,
+  "beats_anchor": 14
+ },
+ "grid": [
+  {
+   "tau": 0.6,
+   "w": 0.3,
+   "mean_r": 0.9122,
+   "min_r": 0.6952,
+   "beats_ms": 12,
+   "beats_mc": 12,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.6,
+   "w": 0.5,
+   "mean_r": 0.9124,
+   "min_r": 0.6948,
+   "beats_ms": 14,
+   "beats_mc": 14,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.6,
+   "w": 0.7,
+   "mean_r": 0.9084,
+   "min_r": 0.6918,
+   "beats_ms": 15,
+   "beats_mc": 15,
+   "beats_an": 12
+  },
+  {
+   "tau": 0.7,
+   "w": 0.3,
+   "mean_r": 0.9122,
+   "min_r": 0.6952,
+   "beats_ms": 12,
+   "beats_mc": 12,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.7,
+   "w": 0.5,
+   "mean_r": 0.9124,
+   "min_r": 0.6948,
+   "beats_ms": 14,
+   "beats_mc": 14,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.7,
+   "w": 0.7,
+   "mean_r": 0.9084,
+   "min_r": 0.6918,
+   "beats_ms": 15,
+   "beats_mc": 15,
+   "beats_an": 12
+  },
+  {
+   "tau": 0.75,
+   "w": 0.3,
+   "mean_r": 0.9122,
+   "min_r": 0.6952,
+   "beats_ms": 12,
+   "beats_mc": 12,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.75,
+   "w": 0.5,
+   "mean_r": 0.9124,
+   "min_r": 0.6948,
+   "beats_ms": 14,
+   "beats_mc": 14,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.75,
+   "w": 0.7,
+   "mean_r": 0.9084,
+   "min_r": 0.6918,
+   "beats_ms": 15,
+   "beats_mc": 15,
+   "beats_an": 12
+  },
+  {
+   "tau": 0.8,
+   "w": 0.3,
+   "mean_r": 0.9122,
+   "min_r": 0.695,
+   "beats_ms": 12,
+   "beats_mc": 12,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.8,
+   "w": 0.5,
+   "mean_r": 0.9124,
+   "min_r": 0.695,
+   "beats_ms": 14,
+   "beats_mc": 14,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.8,
+   "w": 0.7,
+   "mean_r": 0.9086,
+   "min_r": 0.695,
+   "beats_ms": 15,
+   "beats_mc": 15,
+   "beats_an": 13
+  },
+  {
+   "tau": 0.85,
+   "w": 0.3,
+   "mean_r": 0.9122,
+   "min_r": 0.695,
+   "beats_ms": 12,
+   "beats_mc": 12,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.85,
+   "w": 0.5,
+   "mean_r": 0.9124,
+   "min_r": 0.695,
+   "beats_ms": 14,
+   "beats_mc": 14,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.85,
+   "w": 0.7,
+   "mean_r": 0.9087,
+   "min_r": 0.695,
+   "beats_ms": 15,
+   "beats_mc": 15,
+   "beats_an": 13
+  },
+  {
+   "tau": 0.9,
+   "w": 0.3,
+   "mean_r": 0.9105,
+   "min_r": 0.695,
+   "beats_ms": 12,
+   "beats_mc": 12,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.9,
+   "w": 0.5,
+   "mean_r": 0.9116,
+   "min_r": 0.695,
+   "beats_ms": 14,
+   "beats_mc": 14,
+   "beats_an": 14
+  },
+  {
+   "tau": 0.9,
+   "w": 0.7,
+   "mean_r": 0.9119,
+   "min_r": 0.695,
+   "beats_ms": 15,
+   "beats_mc": 15,
+   "beats_an": 13
+  }
+ ],
+ "bootstrap": {
+  "ms": {
+   "PER/perch": {
+    "ci": [
+     0.3053,
+     0.6623
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "NES/perch": {
+    "ci": [
+     0.4299,
+     0.803
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "UHH/birdnet": {
+    "ci": [
+     0.0138,
+     0.024
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "UHH/perch": {
+    "ci": [
+     0.5409,
+     0.5901
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "HSN/perch": {
+    "ci": [
+     0.8703,
+     0.9694
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "CEB/perch": {
+    "ci": [
+     0.6807,
+     0.7422
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "XCM/birdnet": {
+    "ci": [
+     0.4589,
+     0.7935
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "XCM/perch": {
+    "ci": [
+     0.8647,
+     1.1725
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "WUS/perch": {
+    "ci": [
+     0.1763,
+     0.7563
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "WUS/birdnetplus": {
+    "ci": [
+     -0.0001,
+     0.0774
+    ],
+    "p": 0.026,
+    "p_holm": 0.182,
+    "reject": false
+   },
+   "NES/birdnet": {
+    "ci": [
+     -0.0011,
+     0.0175
+    ],
+    "p": 0.081,
+    "p_holm": 0.486,
+    "reject": false
+   },
+   "HSN/birdnet": {
+    "ci": [
+     -0.0009,
+     0.0027
+    ],
+    "p": 0.323,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "PER/birdnet": {
+    "ci": [
+     -0.0069,
+     0.0157
+    ],
+    "p": 0.361,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "WUS/birdnet": {
+    "ci": [
+     -0.0118,
+     0.022
+    ],
+    "p": 0.411,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "CEB/birdnetplus": {
+    "ci": [
+     -0.0169,
+     0.0141
+    ],
+    "p": 0.542,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "CEB/birdnet": {
+    "ci": [
+     -0.0172,
+     0.0052
+    ],
+    "p": 0.881,
+    "p_holm": 1.0,
+    "reject": false
+   }
+  },
+  "mc": {
+   "NES/perch": {
+    "ci": [
+     0.0243,
+     0.1001
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "UHH/perch": {
+    "ci": [
+     0.2132,
+     0.2493
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "HSN/perch": {
+    "ci": [
+     0.0237,
+     0.0646
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "XCM/birdnet": {
+    "ci": [
+     0.0117,
+     0.0428
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "XCM/perch": {
+    "ci": [
+     0.0175,
+     0.0559
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "WUS/birdnetplus": {
+    "ci": [
+     0.0373,
+     0.2173
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "WUS/birdnet": {
+    "ci": [
+     0.008,
+     0.2117
+    ],
+    "p": 0.002,
+    "p_holm": 0.02,
+    "reject": true
+   },
+   "HSN/birdnet": {
+    "ci": [
+     0.0007,
+     0.0041
+    ],
+    "p": 0.003,
+    "p_holm": 0.027,
+    "reject": true
+   },
+   "WUS/perch": {
+    "ci": [
+     -0.2788,
+     0.194
+    ],
+    "p": 0.269,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "CEB/birdnetplus": {
+    "ci": [
+     -0.0047,
+     0.0081
+    ],
+    "p": 0.298,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "PER/perch": {
+    "ci": [
+     -0.0514,
+     0.0905
+    ],
+    "p": 0.315,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "NES/birdnet": {
+    "ci": [
+     -0.0063,
+     0.0134
+    ],
+    "p": 0.346,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "CEB/birdnet": {
+    "ci": [
+     -0.0141,
+     0.0253
+    ],
+    "p": 0.405,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "CEB/perch": {
+    "ci": [
+     -0.0159,
+     0.0117
+    ],
+    "p": 0.45,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "PER/birdnet": {
+    "ci": [
+     -0.0132,
+     0.004
+    ],
+    "p": 0.756,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "UHH/birdnet": {
+    "ci": [
+     -0.0058,
+     0.0023
+    ],
+    "p": 0.779,
+    "p_holm": 1.0,
+    "reject": false
+   }
+  },
+  "an": {
+   "UHH/perch": {
+    "ci": [
+     0.1661,
+     0.1972
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "CEB/birdnetplus": {
+    "ci": [
+     0.0133,
+     0.0532
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "WUS/birdnetplus": {
+    "ci": [
+     0.1737,
+     0.6784
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "WUS/perch": {
+    "ci": [
+     0.0841,
+     0.6033
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "reject": true
+   },
+   "WUS/birdnet": {
+    "ci": [
+     0.0126,
+     0.2467
+    ],
+    "p": 0.003,
+    "p_holm": 0.036,
+    "reject": true
+   },
+   "HSN/perch": {
+    "ci": [
+     0.0017,
+     0.0241
+    ],
+    "p": 0.009,
+    "p_holm": 0.099,
+    "reject": false
+   },
+   "HSN/birdnet": {
+    "ci": [
+     0.0003,
+     0.0074
+    ],
+    "p": 0.019,
+    "p_holm": 0.19,
+    "reject": false
+   },
+   "CEB/perch": {
+    "ci": [
+     -0.0053,
+     0.0564
+    ],
+    "p": 0.07,
+    "p_holm": 0.63,
+    "reject": false
+   },
+   "NES/perch": {
+    "ci": [
+     -0.0058,
+     0.0545
+    ],
+    "p": 0.071,
+    "p_holm": 0.63,
+    "reject": false
+   },
+   "UHH/birdnet": {
+    "ci": [
+     -0.0037,
+     0.0074
+    ],
+    "p": 0.267,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "PER/birdnet": {
+    "ci": [
+     -0.015,
+     0.0157
+    ],
+    "p": 0.28,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "XCM/perch": {
+    "ci": [
+     -0.0088,
+     0.0191
+    ],
+    "p": 0.344,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "NES/birdnet": {
+    "ci": [
+     -0.0077,
+     0.0163
+    ],
+    "p": 0.352,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "PER/perch": {
+    "ci": [
+     -0.0863,
+     0.0706
+    ],
+    "p": 0.556,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "CEB/birdnet": {
+    "ci": [
+     -0.0277,
+     0.026
+    ],
+    "p": 0.604,
+    "p_holm": 1.0,
+    "reject": false
+   },
+   "XCM/birdnet": {
+    "ci": [
+     -0.026,
+     0.0087
+    ],
+    "p": 0.823,
+    "p_holm": 1.0,
+    "reject": false
+   }
+  }
+ }
+}

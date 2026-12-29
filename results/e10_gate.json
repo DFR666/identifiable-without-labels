@@ -1,0 +1,855 @@
+{
+ "n_cells": 40,
+ "n_reliable": 25,
+ "n_unreliable": 15,
+ "fixed_rule": {
+  "rule": "trust BBSE if source_neg_mean_prob <= 0.1 and saturation_index <= 2",
+  "reliable_defined_as": "Pearson r >= 0.7",
+  "confusion": {
+   "tp": 20,
+   "tn": 15,
+   "fp": 0,
+   "fn": 5,
+   "accuracy": 0.875,
+   "balanced_accuracy": 0.9
+  }
+ },
+ "models": {
+  "2diag": {
+   "features": [
+    "lneg",
+    "lsat"
+   ],
+   "coef_standardized": {
+    "lneg": -0.714,
+    "lsat": -2.007
+   },
+   "intercept": 1.405,
+   "LODO": {
+    "confusion": {
+     "tp": 20,
+     "tn": 15,
+     "fp": 0,
+     "fn": 5,
+     "accuracy": 0.875,
+     "balanced_accuracy": 0.9
+    },
+    "auc": 0.984,
+    "brier": 0.068,
+    "pred_prob": [
+     0.989,
+     0.984,
+     0.984,
+     0.984,
+     0.287,
+     0.14,
+     0.154,
+     0.154,
+     0.985,
+     0.287,
+     0.987,
+     0.979,
+     0.979,
+     0.974,
+     0.17,
+     0.088,
+     0.096,
+     0.096,
+     0.978,
+     0.172,
+     0.987,
+     0.956,
+     0.956,
+     0.956,
+     0.366,
+     0.283,
+     0.299,
+     0.309,
+     0.963,
+     0.365,
+     0.977,
+     0.952,
+     0.952,
+     0.946,
+     0.448,
+     0.27,
+     0.3,
+     0.3,
+     0.954,
+     0.448
+    ]
+   },
+   "LOMO": {
+    "confusion": {
+     "tp": 23,
+     "tn": 10,
+     "fp": 5,
+     "fn": 2,
+     "accuracy": 0.825,
+     "balanced_accuracy": 0.793
+    },
+    "auc": 0.963,
+    "brier": 0.09
+   },
+   "LORO": {
+    "confusion": {
+     "tp": 20,
+     "tn": 15,
+     "fp": 0,
+     "fn": 5,
+     "accuracy": 0.875,
+     "balanced_accuracy": 0.9
+    },
+    "auc": 0.947,
+    "brier": 0.083
+   },
+   "ridge_LODO": {
+    "r2": 0.697,
+    "mae": 0.147,
+    "spearman": 0.701
+   },
+   "ridge_LOMO": {
+    "r2": -0.014,
+    "mae": 0.285,
+    "spearman": 0.625
+   }
+  },
+  "2diag_sep": {
+   "features": [
+    "lneg",
+    "lsat",
+    "sep"
+   ],
+   "coef_standardized": {
+    "lneg": -0.563,
+    "lsat": -1.754,
+    "sep": 1.079
+   },
+   "intercept": 1.445,
+   "LODO": {
+    "confusion": {
+     "tp": 22,
+     "tn": 13,
+     "fp": 2,
+     "fn": 3,
+     "accuracy": 0.875,
+     "balanced_accuracy": 0.873
+    },
+    "auc": 0.979,
+    "brier": 0.065,
+    "pred_prob": [
+     0.99,
+     0.986,
+     0.986,
+     0.996,
+     0.527,
+     0.107,
+     0.045,
+     0.046,
+     0.995,
+     0.528,
+     0.984,
+     0.976,
+     0.976,
+     0.994,
+     0.389,
+     0.091,
+     0.033,
+     0.038,
+     0.993,
+     0.382,
+     0.975,
+     0.932,
+     0.931,
+     0.981,
+     0.463,
+     0.262,
+     0.104,
+     0.208,
+     0.97,
+     0.403,
+     0.973,
+     0.949,
+     0.95,
+     0.983,
+     0.564,
+     0.164,
+     0.133,
+     0.133,
+     0.984,
+     0.563
+    ]
+   },
+   "LOMO": {
+    "confusion": {
+     "tp": 25,
+     "tn": 13,
+     "fp": 2,
+     "fn": 0,
+     "accuracy": 0.95,
+     "balanced_accuracy": 0.933
+    },
+    "auc": 0.989,
+    "brier": 0.074
+   },
+   "LORO": {
+    "confusion": {
+     "tp": 24,
+     "tn": 15,
+     "fp": 0,
+     "fn": 1,
+     "accuracy": 0.975,
+     "balanced_accuracy": 0.98
+    },
+    "auc": 0.989,
+    "brier": 0.049
+   },
+   "ridge_LODO": {
+    "r2": 0.765,
+    "mae": 0.14,
+    "spearman": 0.777
+   },
+   "ridge_LOMO": {
+    "r2": 0.005,
+    "mae": 0.304,
+    "spearman": 0.202
+   }
+  },
+  "diag_neg": {
+   "features": [
+    "lneg"
+   ],
+   "coef_standardized": {
+    "lneg": -2.01
+   },
+   "intercept": 1.11,
+   "LODO": {
+    "confusion": {
+     "tp": 20,
+     "tn": 15,
+     "fp": 0,
+     "fn": 5,
+     "accuracy": 0.875,
+     "balanced_accuracy": 0.9
+    },
+    "auc": 0.837,
+    "brier": 0.123,
+    "pred_prob": [
+     0.984,
+     0.96,
+     0.96,
+     0.959,
+     0.409,
+     0.34,
+     0.408,
+     0.408,
+     0.956,
+     0.409,
+     0.986,
+     0.947,
+     0.948,
+     0.95,
+     0.41,
+     0.349,
+     0.408,
+     0.41,
+     0.948,
+     0.41,
+     0.989,
+     0.863,
+     0.86,
+     0.893,
+     0.226,
+     0.195,
+     0.222,
+     0.24,
+     0.909,
+     0.224,
+     0.967,
+     0.826,
+     0.828,
+     0.851,
+     0.287,
+     0.213,
+     0.28,
+     0.28,
+     0.86,
+     0.286
+    ]
+   },
+   "LOMO": {
+    "confusion": {
+     "tp": 23,
+     "tn": 2,
+     "fp": 13,
+     "fn": 2,
+     "accuracy": 0.625,
+     "balanced_accuracy": 0.527
+    },
+    "auc": 0.899,
+    "brier": 0.183
+   },
+   "LORO": {
+    "confusion": {
+     "tp": 20,
+     "tn": 15,
+     "fp": 0,
+     "fn": 5,
+     "accuracy": 0.875,
+     "balanced_accuracy": 0.9
+    },
+    "auc": 0.861,
+    "brier": 0.118
+   },
+   "ridge_LODO": {
+    "r2": 0.506,
+    "mae": 0.218,
+    "spearman": 0.635
+   },
+   "ridge_LOMO": {
+    "r2": -0.348,
+    "mae": 0.331,
+    "spearman": 0.186
+   }
+  },
+  "diag_sat": {
+   "features": [
+    "lsat"
+   ],
+   "coef_standardized": {
+    "lsat": -2.37
+   },
+   "intercept": 1.094,
+   "LODO": {
+    "confusion": {
+     "tp": 22,
+     "tn": 15,
+     "fp": 0,
+     "fn": 3,
+     "accuracy": 0.925,
+     "balanced_accuracy": 0.94
+    },
+    "auc": 0.997,
+    "brier": 0.059,
+    "pred_prob": [
+     0.968,
+     0.968,
+     0.968,
+     0.969,
+     0.285,
+     0.136,
+     0.136,
+     0.136,
+     0.972,
+     0.284,
+     0.963,
+     0.963,
+     0.963,
+     0.951,
+     0.152,
+     0.077,
+     0.077,
+     0.077,
+     0.961,
+     0.154,
+     0.943,
+     0.943,
+     0.943,
+     0.931,
+     0.471,
+     0.377,
+     0.377,
+     0.377,
+     0.939,
+     0.471,
+     0.944,
+     0.944,
+     0.944,
+     0.928,
+     0.527,
+     0.339,
+     0.339,
+     0.339,
+     0.94,
+     0.527
+    ]
+   },
+   "LOMO": {
+    "confusion": {
+     "tp": 23,
+     "tn": 10,
+     "fp": 5,
+     "fn": 2,
+     "accuracy": 0.825,
+     "balanced_accuracy": 0.793
+    },
+    "auc": 0.965,
+    "brier": 0.094
+   },
+   "LORO": {
+    "confusion": {
+     "tp": 20,
+     "tn": 15,
+     "fp": 0,
+     "fn": 5,
+     "accuracy": 0.875,
+     "balanced_accuracy": 0.9
+    },
+    "auc": 0.973,
+    "brier": 0.066
+   },
+   "ridge_LODO": {
+    "r2": 0.706,
+    "mae": 0.144,
+    "spearman": 0.71
+   },
+   "ridge_LOMO": {
+    "r2": -0.02,
+    "mae": 0.286,
+    "spearman": 0.624
+   }
+  }
+ },
+ "cells": [
+  {
+   "dataset": "PER",
+   "model": "birdnet",
+   "transform": "sigmoid",
+   "r": 0.9191,
+   "lneg": -3.3969,
+   "lsat": 0.0934,
+   "sep": 0.4993,
+   "neg": 0.0004,
+   "sat": 0.24
+  },
+  {
+   "dataset": "PER",
+   "model": "birdnet",
+   "transform": "temp_global",
+   "r": 0.9107,
+   "lneg": -2.7445,
+   "lsat": 0.0934,
+   "sep": 0.4947,
+   "neg": 0.0018,
+   "sat": 0.24
+  },
+  {
+   "dataset": "PER",
+   "model": "birdnet",
+   "transform": "temp_class",
+   "r": 0.8834,
+   "lneg": -2.7445,
+   "lsat": 0.0934,
+   "sep": 0.4974,
+   "neg": 0.0018,
+   "sat": 0.24
+  },
+  {
+   "dataset": "PER",
+   "model": "birdnet",
+   "transform": "clip_softmax",
+   "r": 0.922,
+   "lneg": -2.721,
+   "lsat": 0.0828,
+   "sep": 0.7415,
+   "neg": 0.0019,
+   "sat": 0.21
+  },
+  {
+   "dataset": "PER",
+   "model": "birdnet",
+   "transform": "clip_rank",
+   "r": 0.6291,
+   "lneg": -0.3038,
+   "lsat": 1.4029,
+   "sep": 0.4844,
+   "neg": 0.4968,
+   "sat": 24.29
+  },
+  {
+   "dataset": "PER",
+   "model": "perch",
+   "transform": "sigmoid",
+   "r": 0.177,
+   "lneg": -0.1,
+   "lsat": 1.6836,
+   "sep": 0.2003,
+   "neg": 0.7944,
+   "sat": 47.26
+  },
+  {
+   "dataset": "PER",
+   "model": "perch",
+   "transform": "temp_global",
+   "r": 0.0723,
+   "lneg": -0.2993,
+   "lsat": 1.6836,
+   "sep": 0.0081,
+   "neg": 0.502,
+   "sat": 47.26
+  },
+  {
+   "dataset": "PER",
+   "model": "perch",
+   "transform": "temp_class",
+   "r": 0.0723,
+   "lneg": -0.299,
+   "lsat": 1.6836,
+   "sep": 0.013,
+   "neg": 0.5023,
+   "sat": 47.26
+  },
+  {
+   "dataset": "PER",
+   "model": "perch",
+   "transform": "clip_softmax",
+   "r": 0.7108,
+   "lneg": -2.6776,
+   "lsat": 0.0492,
+   "sep": 0.695,
+   "neg": 0.0021,
+   "sat": 0.12
+  },
+  {
+   "dataset": "PER",
+   "model": "perch",
+   "transform": "clip_rank",
+   "r": 0.236,
+   "lneg": -0.3037,
+   "lsat": 1.4031,
+   "sep": 0.4857,
+   "neg": 0.4969,
+   "sat": 24.3
+  },
+  {
+   "dataset": "NES",
+   "model": "birdnet",
+   "transform": "sigmoid",
+   "r": 0.9087,
+   "lneg": -3.5214,
+   "lsat": 0.143,
+   "sep": 0.4498,
+   "neg": 0.0003,
+   "sat": 0.39
+  },
+  {
+   "dataset": "NES",
+   "model": "birdnet",
+   "transform": "temp_global",
+   "r": 0.9151,
+   "lneg": -2.5685,
+   "lsat": 0.143,
+   "sep": 0.4479,
+   "neg": 0.0027,
+   "sat": 0.39
+  },
+  {
+   "dataset": "NES",
+   "model": "birdnet",
+   "transform": "temp_class",
+   "r": 0.8839,
+   "lneg": -2.5849,
+   "lsat": 0.143,
+   "sep": 0.4496,
+   "neg": 0.0026,
+   "sat": 0.39
+  },
+  {
+   "dataset": "NES",
+   "model": "birdnet",
+   "transform": "clip_softmax",
+   "r": 0.9701,
+   "lneg": -2.6019,
+   "lsat": 0.2253,
+   "sep": 0.7605,
+   "neg": 0.0025,
+   "sat": 0.68
+  },
+  {
+   "dataset": "NES",
+   "model": "birdnet",
+   "transform": "clip_rank",
+   "r": 0.6637,
+   "lneg": -0.3053,
+   "lsat": 1.592,
+   "sep": 0.4865,
+   "neg": 0.4951,
+   "sat": 38.08
+  },
+  {
+   "dataset": "NES",
+   "model": "perch",
+   "transform": "sigmoid",
+   "r": 0.1785,
+   "lneg": -0.1225,
+   "lsat": 1.8155,
+   "sep": 0.2369,
+   "neg": 0.7542,
+   "sat": 64.39
+  },
+  {
+   "dataset": "NES",
+   "model": "perch",
+   "transform": "temp_global",
+   "r": 0.1022,
+   "lneg": -0.2996,
+   "lsat": 1.8155,
+   "sep": 0.0079,
+   "neg": 0.5016,
+   "sat": 64.39
+  },
+  {
+   "dataset": "NES",
+   "model": "perch",
+   "transform": "temp_class",
+   "r": 0.0739,
+   "lneg": -0.3035,
+   "lsat": 1.8155,
+   "sep": 0.034,
+   "neg": 0.4972,
+   "sat": 64.39
+  },
+  {
+   "dataset": "NES",
+   "model": "perch",
+   "transform": "clip_softmax",
+   "r": 0.7184,
+   "lneg": -2.5849,
+   "lsat": 0.1553,
+   "sep": 0.698,
+   "neg": 0.0026,
+   "sat": 0.43
+  },
+  {
+   "dataset": "NES",
+   "model": "perch",
+   "transform": "clip_rank",
+   "r": 0.1964,
+   "lneg": -0.3045,
+   "lsat": 1.5871,
+   "sep": 0.4783,
+   "neg": 0.496,
+   "sat": 37.65
+  },
+  {
+   "dataset": "UHH",
+   "model": "birdnet",
+   "transform": "sigmoid",
+   "r": 0.8859,
+   "lneg": -3.6968,
+   "lsat": 0.1303,
+   "sep": 0.3711,
+   "neg": 0.0002,
+   "sat": 0.35
+  },
+  {
+   "dataset": "UHH",
+   "model": "birdnet",
+   "transform": "temp_global",
+   "r": 0.9445,
+   "lneg": -2.1249,
+   "lsat": 0.1303,
+   "sep": 0.3803,
+   "neg": 0.0075,
+   "sat": 0.35
+  },
+  {
+   "dataset": "UHH",
+   "model": "birdnet",
+   "transform": "temp_class",
+   "r": 0.9493,
+   "lneg": -2.1135,
+   "lsat": 0.1303,
+   "sep": 0.3744,
+   "neg": 0.0077,
+   "sat": 0.35
+  },
+  {
+   "dataset": "UHH",
+   "model": "birdnet",
+   "transform": "clip_softmax",
+   "r": 0.8792,
+   "lneg": -2.2923,
+   "lsat": 0.1903,
+   "sep": 0.7364,
+   "neg": 0.0051,
+   "sat": 0.55
+  },
+  {
+   "dataset": "UHH",
+   "model": "birdnet",
+   "transform": "clip_rank",
+   "r": 0.7618,
+   "lneg": -0.3145,
+   "lsat": 1.0191,
+   "sep": 0.4778,
+   "neg": 0.4847,
+   "sat": 9.45
+  },
+  {
+   "dataset": "UHH",
+   "model": "perch",
+   "transform": "sigmoid",
+   "r": 0.7357,
+   "lneg": -0.2032,
+   "lsat": 1.1364,
+   "sep": 0.3257,
+   "neg": 0.6263,
+   "sat": 12.69
+  },
+  {
+   "dataset": "UHH",
+   "model": "perch",
+   "transform": "temp_global",
+   "r": 0.2948,
+   "lneg": -0.3002,
+   "lsat": 1.1364,
+   "sep": 0.0064,
+   "neg": 0.5009,
+   "sat": 12.69
+  },
+  {
+   "dataset": "UHH",
+   "model": "perch",
+   "transform": "temp_class",
+   "r": 0.0485,
+   "lneg": -0.3605,
+   "lsat": 1.1364,
+   "sep": 0.2159,
+   "neg": 0.436,
+   "sat": 12.69
+  },
+  {
+   "dataset": "UHH",
+   "model": "perch",
+   "transform": "clip_softmax",
+   "r": 0.9385,
+   "lneg": -2.3978,
+   "lsat": 0.1492,
+   "sep": 0.5725,
+   "neg": 0.004,
+   "sat": 0.41
+  },
+  {
+   "dataset": "UHH",
+   "model": "perch",
+   "transform": "clip_rank",
+   "r": 0.7583,
+   "lneg": -0.3068,
+   "lsat": 1.0191,
+   "sep": 0.4124,
+   "neg": 0.4934,
+   "sat": 9.45
+  },
+  {
+   "dataset": "HSN",
+   "model": "birdnet",
+   "transform": "sigmoid",
+   "r": 0.9816,
+   "lneg": -3.1543,
+   "lsat": 0.1584,
+   "sep": 0.4467,
+   "neg": 0.0007,
+   "sat": 0.44
+  },
+  {
+   "dataset": "HSN",
+   "model": "birdnet",
+   "transform": "temp_global",
+   "r": 0.9444,
+   "lneg": -1.9546,
+   "lsat": 0.1584,
+   "sep": 0.438,
+   "neg": 0.0111,
+   "sat": 0.44
+  },
+  {
+   "dataset": "HSN",
+   "model": "birdnet",
+   "transform": "temp_class",
+   "r": 0.9592,
+   "lneg": -1.9625,
+   "lsat": 0.1584,
+   "sep": 0.4429,
+   "neg": 0.0109,
+   "sat": 0.44
+  },
+  {
+   "dataset": "HSN",
+   "model": "birdnet",
+   "transform": "clip_softmax",
+   "r": 0.997,
+   "lneg": -2.0757,
+   "lsat": 0.2405,
+   "sep": 0.8246,
+   "neg": 0.0084,
+   "sat": 0.74
+  },
+  {
+   "dataset": "HSN",
+   "model": "birdnet",
+   "transform": "clip_rank",
+   "r": 0.8379,
+   "lneg": -0.3212,
+   "lsat": 1.0195,
+   "sep": 0.4975,
+   "neg": 0.4773,
+   "sat": 9.46
+  },
+  {
+   "dataset": "HSN",
+   "model": "perch",
+   "transform": "sigmoid",
+   "r": 0.1277,
+   "lneg": -0.0597,
+   "lsat": 1.2653,
+   "sep": 0.125,
+   "neg": 0.8715,
+   "sat": 17.42
+  },
+  {
+   "dataset": "HSN",
+   "model": "perch",
+   "transform": "temp_global",
+   "r": -0.011,
+   "lneg": -0.2985,
+   "lsat": 1.2653,
+   "sep": 0.0073,
+   "neg": 0.5029,
+   "sat": 17.42
+  },
+  {
+   "dataset": "HSN",
+   "model": "perch",
+   "transform": "temp_class",
+   "r": -0.011,
+   "lneg": -0.298,
+   "lsat": 1.2653,
+   "sep": 0.009,
+   "neg": 0.5035,
+   "sat": 17.42
+  },
+  {
+   "dataset": "HSN",
+   "model": "perch",
+   "transform": "clip_softmax",
+   "r": 0.9481,
+   "lneg": -2.1249,
+   "lsat": 0.179,
+   "sep": 0.8015,
+   "neg": 0.0075,
+   "sat": 0.51
+  },
+  {
+   "dataset": "HSN",
+   "model": "perch",
+   "transform": "clip_rank",
+   "r": 0.7658,
+   "lneg": -0.318,
+   "lsat": 1.0195,
+   "sep": 0.4962,
+   "neg": 0.4808,
+   "sat": 9.46
+  }
+ ]
+}

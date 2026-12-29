@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the manuscript."
+title: "What is identifiable without labels? Identifiability bounds, a label-free protocol and a benchmark for prevalence estimation and screening with frozen bioacoustic foundation models"
+authors:
+  - family-names: Dong
+    given-names: Fengrui
+    affiliation: "Shandong Agricultural University"
+date-released: 2026-12-28
