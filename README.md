@@ -11,7 +11,7 @@ Code and result tables for the manuscript *"What is identifiable without labels?
 
 The manuscript text itself is not included in this repository.
 
-Audio recordings are not redistributed. BirdSet is available at https://huggingface.co/datasets/DBD-research-group/BirdSet (CC-BY-NC-4.0); the external CEB collection at https://zenodo.org/records/21821133 (CC-BY 4.0 / CC-BY-SA 4.0 per recording); BirdNET+ V3.0 Global 12K at https://zenodo.org/records/24362980 (Apache-2.0); the Western US strongly labelled soundscape collection at https://zenodo.org/records/7050014 (CC-BY 4.0) and the Kenya soundscape collection at https://zenodo.org/records/10943500 (CC-BY 4.0). BirdNET v2.4 weights are CC-BY-NC-SA 4.0; Perch v2 weights are Apache-2.0. Zero-shot score tables (embeddings and mapped logits, `outputs/e6_scores/`, several GB) are archived separately; see the manuscript Data availability statement.
+Audio recordings are not redistributed. BirdSet is available at https://huggingface.co/datasets/DBD-research-group/BirdSet (CC-BY-NC-4.0); the external CEB collection at https://zenodo.org/records/21821133 (CC-BY 4.0 / CC-BY-SA 4.0 per recording); BirdNET+ V3.0 Global 12K at https://zenodo.org/records/24362980 (Apache-2.0); the Western US strongly labelled soundscape collection at https://zenodo.org/records/7050014 (CC-BY 4.0) and the Kenya soundscape collection at https://zenodo.org/records/10943500 (CC-BY 4.0). BirdNET v2.4 weights are CC-BY-NC-SA 4.0; Perch v2 weights are Apache-2.0. The full BirdSet zero-shot score tables (embeddings and mapped logits, `outputs/e6_scores/`, several GB) are not included here and are available from the author on reasonable request; see the manuscript Data availability statement.
 
 ## Pipeline
 
