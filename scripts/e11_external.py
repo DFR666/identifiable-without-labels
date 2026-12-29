@@ -102,10 +102,13 @@ def load_test_files(ds):
         z = np.load(os.path.join(OUT, "e1a_test_emb.npz"), allow_pickle=True)
         F = [str(f) for f in z["files"]]
         tl = z["logits"]
-        L = np.full((len(F), len(idx)), np.nan, np.float32)
-        for k, c in enumerate(idx):
-            if c >= 0:
-                L[:, k] = tl[:, c]
+        if tl.shape[1] == len(idx):
+            L = tl.astype(np.float32)
+        else:
+            L = np.full((len(F), len(idx)), np.nan, np.float32)
+            for k, c in enumerate(idx):
+                if c >= 0:
+                    L[:, k] = tl[:, c]
         Y = z["y"].astype(np.float32)
     else:
         F, L, Y = _e6_parts(ds, "test", "birdnet")

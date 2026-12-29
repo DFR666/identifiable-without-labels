@@ -122,10 +122,13 @@ def load_per():
     tp_y, tp_logits, tp_emb = tp["y"], tp["logits"], tp["emb"]
     te_logits, te_emb = te["logits"], te["emb"]
     assert np.array_equal(tp_y[o], Yt)
-    Lt_b = np.full((len(Yt), K), np.nan, np.float32)
-    for k, c in enumerate(bn_idx):
-        if c >= 0:
-            Lt_b[:, k] = te_logits[:, c]
+    if te_logits.shape[1] == K:
+        Lt_b = te_logits.astype(np.float32)
+    else:
+        Lt_b = np.full((len(Yt), K), np.nan, np.float32)
+        for k, c in enumerate(bn_idx):
+            if c >= 0:
+                Lt_b[:, k] = te_logits[:, c]
     Lt_p = tp_logits[o].astype(np.float32)
     return {
         "K": K, "Ys": Ys, "Yt": Yt, "n_target_total": 15120,

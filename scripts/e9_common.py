@@ -56,11 +56,15 @@ def load_logits(ds, mode, split="test"):
         te = np.load(os.path.join(OUT, "e1a_test_emb.npz"), allow_pickle=True)
         Yt = te["y"].astype(np.float32)
         if mode == "birdnet":
-            Lt = np.full((len(Yt), K), np.nan, np.float32)
             tl = te["logits"]
-            for k, c in enumerate(idx):
-                if c >= 0:
-                    Lt[:, k] = tl[:, c]
+            if tl.shape[1] == K:
+                # compact score table: logits already mapped to the K classes (NaN on unmapped)
+                Lt = tl.astype(np.float32)
+            else:
+                Lt = np.full((len(Yt), K), np.nan, np.float32)
+                for k, c in enumerate(idx):
+                    if c >= 0:
+                        Lt[:, k] = tl[:, c]
         else:
             tp = np.load(os.path.join(OUT, "e1b_test_perch.npz"), allow_pickle=True)
             ft = np.array([str(f) for f in te["files"]])

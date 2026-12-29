@@ -29,11 +29,14 @@ def load_test_chunks(ds, mode):
         idx = [(-1 if v is None else int(v)) for v in lm["bn_idx"]]
         z = np.load(os.path.join(OUT, "e1a_test_emb.npz"), allow_pickle=True)
         F = [str(f) for f in z["files"]]
-        L = np.full((len(F), K), np.nan, np.float32)
         tl = z["logits"]
-        for k, c in enumerate(idx):
-            if c >= 0:
-                L[:, k] = tl[:, c]
+        if tl.shape[1] == K:
+            L = tl.astype(np.float32)
+        else:
+            L = np.full((len(F), K), np.nan, np.float32)
+            for k, c in enumerate(idx):
+                if c >= 0:
+                    L[:, k] = tl[:, c]
         Y = z["y"].astype(np.float32)
     else:
         F, L, Y = [], [], []

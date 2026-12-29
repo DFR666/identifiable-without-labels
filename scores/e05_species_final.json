@@ -1,0 +1,116 @@
+{
+ "species": [
+  "houwre",
+  "grtgra",
+  "houfin",
+  "bewwre",
+  "wewpew",
+  "rewbla",
+  "spotow",
+  "swathr",
+  "grekis",
+  "comyel",
+  "bkhgro",
+  "stejay",
+  "sonspa",
+  "acowoo",
+  "killde",
+  "whtdov",
+  "fepowl",
+  "wlswar",
+  "norwat",
+  "amerob"
+ ],
+ "sp_shards": {
+  "houwre": [
+   34
+  ],
+  "grtgra": [
+   112
+  ],
+  "houfin": [
+   157
+  ],
+  "bewwre": [
+   61
+  ],
+  "wewpew": [
+   97
+  ],
+  "rewbla": [
+   58,
+   59
+  ],
+  "spotow": [
+   60
+  ],
+  "swathr": [
+   68,
+   69
+  ],
+  "grekis": [
+   100
+  ],
+  "comyel": [
+   70,
+   71
+  ],
+  "bkhgro": [
+   126
+  ],
+  "stejay": [
+   108
+  ],
+  "sonspa": [
+   48,
+   49
+  ],
+  "acowoo": [
+   86
+  ],
+  "killde": [
+   79
+  ],
+  "whtdov": [
+   78
+  ],
+  "fepowl": [
+   81
+  ],
+  "wlswar": [
+   123
+  ],
+  "norwat": [
+   114
+  ],
+  "amerob": [
+   65,
+   66
+  ]
+ },
+ "shards": [
+  127
+ ],
+ "spdir": {
+  "houwre": "troglodytes_aedon",
+  "grtgra": "quiscalus_mexicanus",
+  "houfin": "haemorhous_mexicanus",
+  "bewwre": "thryomanes_bewickii",
+  "wewpew": "contopus_sordidulus",
+  "rewbla": "agelaius_phoeniceus",
+  "spotow": "pipilo_maculatus",
+  "swathr": "catharus_ustulatus",
+  "grekis": "pitangus_sulphuratus",
+  "comyel": "geothlypis_trichas",
+  "bkhgro": "pheucticus_melanocephalus",
+  "stejay": "cyanocitta_stelleri",
+  "sonspa": "melospiza_melodia",
+  "acowoo": "melanerpes_formicivorus",
+  "killde": "charadrius_vociferus",
+  "whtdov": "leptotila_verreauxi",
+  "fepowl": "glaucidium_brasilianum",
+  "wlswar": "cardellina_pusilla",
+  "norwat": "parkesia_noveboracensis",
+  "amerob": "turdus_migratorius"
+ }
+}
