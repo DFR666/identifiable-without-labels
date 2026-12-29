@@ -63,3 +63,4 @@ Python 3.10 with numpy, scipy, scikit-learn, pandas, matplotlib, librosa, soundf
 ## Licence
 
 Code: MIT. Data: BirdSet CC-BY-NC-4.0. Model weights: BirdNET CC-BY-NC-SA 4.0, Perch Apache-2.0.
+
