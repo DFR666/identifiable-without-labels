@@ -1,0 +1,170 @@
+{
+ "PER_metadata_test_5s.parquet": {
+  "rows": 15120,
+  "n_species": 4933,
+  "frac_ge2_labels": 0.0,
+  "mean_labels": 0.897,
+  "max_labels": 1,
+  "lat_nonnull": 15120,
+  "long_nonnull": 15120,
+  "sources": {
+   "https://zenodo.org/record/7079124": 15120
+  }
+ },
+ "NES_metadata_test_5s.parquet": {
+  "rows": 24480,
+  "n_species": 552,
+  "frac_ge2_labels": 0.0,
+  "mean_labels": 0.39,
+  "max_labels": 1,
+  "lat_nonnull": 24480,
+  "long_nonnull": 24480,
+  "sources": {
+   "https://zenodo.org/record/7525349": 24480
+  }
+ },
+ "HSN_metadata_test_5s.parquet": {
+  "rows": 12000,
+  "n_species": 130,
+  "frac_ge2_labels": 0.0,
+  "mean_labels": 0.448,
+  "max_labels": 1,
+  "lat_nonnull": 12000,
+  "long_nonnull": 12000,
+  "sources": {
+   "https://zenodo.org/record/7525805": 12000
+  }
+ },
+ "UHH_metadata_test_5s.parquet": {
+  "rows": 36637,
+  "n_species": 1042,
+  "frac_ge2_labels": 0.0,
+  "mean_labels": 0.711,
+  "max_labels": 1,
+  "lat_nonnull": 36637,
+  "long_nonnull": 36637,
+  "sources": {
+   "https://zenodo.org/record/7078499": 36637
+  }
+ },
+ "XCM_metadata.parquet": {
+  "rows": 89795,
+  "n_species": 409,
+  "lat_nonnull": 88265,
+  "quality": {
+   "B": 40378,
+   "A": 32769,
+   "C": 16648
+  },
+  "microphone_top": {
+   "focal": 89795
+  },
+  "licence_top": {
+   "//creativecommons.org/licenses/by-nc-sa/4.0/": 76268,
+   "//creativecommons.org/licenses/by-nc-sa/3.0/": 11858,
+   "//creativecommons.org/licenses/by-sa/4.0/": 1085,
+   "//creativecommons.org/licenses/by-sa/3.0/": 330
+  },
+  "region_guess": {
+   "xenocanto": 89795
+  }
+ },
+ "PER_metadata_train.parquet": {
+  "rows": 16802,
+  "n_species": 132,
+  "quality": {
+   "B": 7946,
+   "A": 6247,
+   "C": 2609
+  },
+  "lat_nonnull": 16353
+ },
+ "NES_metadata_train.parquet": {
+  "rows": 16116,
+  "n_species": 89,
+  "quality": {
+   "B": 7052,
+   "A": 6591,
+   "C": 2473
+  },
+  "lat_nonnull": 15669
+ },
+ "shard_sizes_gb": {
+  "HSN_test": {
+   "n": 4,
+   "gb": 0.93
+  },
+  "HSN_train": {
+   "n": 7,
+   "gb": 5.92
+  },
+  "NBP_test": {
+   "n": 2,
+   "gb": 0.04
+  },
+  "NBP_train": {
+   "n": 32,
+   "gb": 32.08
+  },
+  "NES_test": {
+   "n": 9,
+   "gb": 2.79
+  },
+  "NES_train": {
+   "n": 13,
+   "gb": 13.51
+  },
+  "PER_test": {
+   "n": 4,
+   "gb": 1.22
+  },
+  "PER_train": {
+   "n": 11,
+   "gb": 10.72
+  },
+  "POW_test": {
+   "n": 4,
+   "gb": 0.64
+  },
+  "POW_train": {
+   "n": 9,
+   "gb": 16.44
+  },
+  "SNE_test": {
+   "n": 6,
+   "gb": 1.86
+  },
+  "SNE_train": {
+   "n": 21,
+   "gb": 21.5
+  },
+  "SSW_test": {
+   "n": 40,
+   "gb": 16.21
+  },
+  "SSW_train": {
+   "n": 29,
+   "gb": 30.04
+  },
+  "UHH_test": {
+   "n": 8,
+   "gb": 2.92
+  },
+  "UHH_train": {
+   "n": 6,
+   "gb": 3.99
+  },
+  "XCL_train": {
+   "n": 98,
+   "gb": 520.38
+  },
+  "XCM_train": {
+   "n": 182,
+   "gb": 95.89
+  },
+  "dcase18_train": {
+   "n": 2,
+   "gb": 8.27
+  }
+ }
+}

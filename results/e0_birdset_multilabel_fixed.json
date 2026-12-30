@@ -1,0 +1,139 @@
+{
+ "PER_metadata_test_5s.parquet": {
+  "segments": 15120,
+  "species": 132,
+  "seg_with_label_frac": 0.8966,
+  "seg_ge2_frac": 0.703,
+  "seg_mean_labels": 2.424,
+  "seg_max_labels": 10,
+  "seg_deg_hist": {
+   "0": 1563,
+   "1": 2928,
+   "2": 3650,
+   "3": 3444,
+   "4": 2140,
+   "5": 969,
+   "6": 323,
+   "7": 82,
+   "8": 16,
+   "9": 3,
+   "10": 2
+  },
+  "windows_30s": 12600,
+  "win_ge2_frac": 0.7248,
+  "win_mean_labels": 2.587,
+  "examples": [
+   [
+    "elewoo1",
+    "cintin1"
+   ],
+   [
+    "undtin1",
+    "grasal3"
+   ],
+   [
+    "grasal3",
+    "undtin1"
+   ]
+  ]
+ },
+ "NES_metadata_test_5s.parquet": {
+  "segments": 24480,
+  "species": 89,
+  "seg_with_label_frac": 0.3901,
+  "seg_ge2_frac": 0.0705,
+  "seg_mean_labels": 0.467,
+  "seg_max_labels": 5,
+  "seg_deg_hist": {
+   "0": 14931,
+   "1": 7822,
+   "2": 1588,
+   "3": 128,
+   "4": 9,
+   "5": 2
+  },
+  "windows_30s": 20400,
+  "win_ge2_frac": 0.0805,
+  "win_mean_labels": 0.497,
+  "examples": [
+   [
+    "banana",
+    "yebori1"
+   ],
+   [
+    "yebori1",
+    "trokin"
+   ],
+   [
+    "yebori1",
+    "trokin"
+   ]
+  ]
+ },
+ "HSN_metadata_test_5s.parquet": {
+  "segments": 12000,
+  "species": 21,
+  "seg_with_label_frac": 0.4481,
+  "seg_ge2_frac": 0.0688,
+  "seg_mean_labels": 0.521,
+  "seg_max_labels": 3,
+  "seg_deg_hist": {
+   "0": 6623,
+   "1": 4551,
+   "2": 775,
+   "3": 51
+  },
+  "windows_30s": 10000,
+  "win_ge2_frac": 0.0816,
+  "win_mean_labels": 0.559,
+  "examples": [
+   [
+    "whcspa",
+    "amepip"
+   ],
+   [
+    "whcspa",
+    "amepip"
+   ],
+   [
+    "whcspa",
+    "amepip"
+   ]
+  ]
+ },
+ "UHH_metadata_test_5s.parquet": {
+  "segments": 36637,
+  "species": 27,
+  "seg_with_label_frac": 0.7115,
+  "seg_ge2_frac": 0.2645,
+  "seg_mean_labels": 1.054,
+  "seg_max_labels": 7,
+  "seg_deg_hist": {
+   "0": 10571,
+   "1": 16375,
+   "2": 7374,
+   "3": 1845,
+   "4": 399,
+   "5": 64,
+   "6": 8,
+   "7": 1
+  },
+  "windows_30s": 30531,
+  "win_ge2_frac": 0.2931,
+  "win_mean_labels": 1.125,
+  "examples": [
+   [
+    "hawama",
+    "jabwar"
+   ],
+   [
+    "hawama",
+    "jabwar"
+   ],
+   [
+    "hawama",
+    "jabwar"
+   ]
+  ]
+ }
+}

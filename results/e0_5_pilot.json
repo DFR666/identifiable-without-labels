@@ -1,0 +1,285 @@
+{
+ "n_total": 2579,
+ "n_source": 1494,
+ "n_target": 1085,
+ "n_species": 20,
+ "species": [
+  "houwre",
+  "grtgra",
+  "houfin",
+  "bewwre",
+  "wewpew",
+  "rewbla",
+  "spotow",
+  "swathr",
+  "grekis",
+  "comyel",
+  "bkhgro",
+  "stejay",
+  "sonspa",
+  "acowoo",
+  "killde",
+  "whtdov",
+  "fepowl",
+  "wlswar",
+  "norwat",
+  "amerob"
+ ],
+ "n_dropped_non_target_realm": 0,
+ "min_n_per_realm_for_head": 5,
+ "counts": {
+  "houwre": {
+   "Nearctic": 80,
+   "Neotropical": 80
+  },
+  "grtgra": {
+   "Nearctic": 80,
+   "Neotropical": 80
+  },
+  "houfin": {
+   "Nearctic": 80,
+   "Neotropical": 48
+  },
+  "bewwre": {
+   "Nearctic": 80,
+   "Neotropical": 80
+  },
+  "wewpew": {
+   "Nearctic": 80,
+   "Neotropical": 53
+  },
+  "rewbla": {
+   "Nearctic": 80,
+   "Neotropical": 51
+  },
+  "spotow": {
+   "Nearctic": 80,
+   "Neotropical": 61
+  },
+  "swathr": {
+   "Nearctic": 80,
+   "Neotropical": 50
+  },
+  "grekis": {
+   "Nearctic": 60,
+   "Neotropical": 80
+  },
+  "comyel": {
+   "Nearctic": 80,
+   "Neotropical": 47
+  },
+  "bkhgro": {
+   "Nearctic": 80,
+   "Neotropical": 47
+  },
+  "stejay": {
+   "Nearctic": 80,
+   "Neotropical": 37
+  },
+  "sonspa": {
+   "Nearctic": 80,
+   "Neotropical": 38
+  },
+  "acowoo": {
+   "Nearctic": 80,
+   "Neotropical": 40
+  },
+  "killde": {
+   "Nearctic": 80,
+   "Neotropical": 42
+  },
+  "whtdov": {
+   "Nearctic": 38,
+   "Neotropical": 80
+  },
+  "fepowl": {
+   "Nearctic": 36,
+   "Neotropical": 80
+  },
+  "wlswar": {
+   "Nearctic": 80,
+   "Neotropical": 33
+  },
+  "norwat": {
+   "Nearctic": 80,
+   "Neotropical": 29
+  },
+  "amerob": {
+   "Nearctic": 80,
+   "Neotropical": 29
+  }
+ },
+ "pi_source": [
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0402,
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0535,
+  0.0254,
+  0.0241,
+  0.0535,
+  0.0535,
+  0.0535
+ ],
+ "pi_target": [
+  0.0737,
+  0.0737,
+  0.0442,
+  0.0737,
+  0.0488,
+  0.047,
+  0.0562,
+  0.0461,
+  0.0737,
+  0.0433,
+  0.0433,
+  0.0341,
+  0.035,
+  0.0369,
+  0.0387,
+  0.0737,
+  0.0737,
+  0.0304,
+  0.0267,
+  0.0267
+ ],
+ "tv_pi": 0.1947,
+ "max_prior_ratio": 3.06,
+ "min_prior_ratio": 0.4991,
+ "oracle_weight_ess": 1138.4,
+ "oracle_weight_ess_ratio": 0.762,
+ "head_species": [
+  "houwre",
+  "grtgra",
+  "houfin",
+  "bewwre",
+  "wewpew",
+  "rewbla",
+  "spotow",
+  "swathr",
+  "grekis",
+  "comyel",
+  "bkhgro",
+  "stejay",
+  "sonspa",
+  "acowoo",
+  "killde",
+  "whtdov",
+  "fepowl",
+  "wlswar",
+  "norwat",
+  "amerob"
+ ],
+ "head_excluded": [],
+ "birdnet_head": {
+  "cv_folds": 5,
+  "n_source": 1494,
+  "n_target": 1085,
+  "macro_f1_source_cv": 0.9372,
+  "macro_f1_target": 0.9255,
+  "macro_f1_gap": 0.0118,
+  "macro_recall_source_cv": 0.9371,
+  "macro_recall_target": 0.9249,
+  "acc_source_cv": 0.9331,
+  "acc_target": 0.9244,
+  "per_class_recall_target": {
+   "houwre": 0.838,
+   "grtgra": 0.912,
+   "houfin": 0.875,
+   "bewwre": 0.988,
+   "wewpew": 0.981,
+   "rewbla": 0.863,
+   "spotow": 0.836,
+   "swathr": 0.96,
+   "grekis": 0.938,
+   "comyel": 1.0,
+   "bkhgro": 0.915,
+   "stejay": 0.919,
+   "sonspa": 0.868,
+   "acowoo": 0.9,
+   "killde": 1.0,
+   "whtdov": 0.963,
+   "fepowl": 0.938,
+   "wlswar": 0.909,
+   "norwat": 0.966,
+   "amerob": 0.931
+  },
+  "coverage_at_source80": {
+   "source": 0.7999,
+   "target": 0.7355,
+   "gap": 0.0644
+  },
+  "selective_acc_at_source80": {
+   "source": 0.99,
+   "target": 0.9925
+  }
+ },
+ "perch_head": {
+  "cv_folds": 5,
+  "n_source": 1494,
+  "n_target": 1085,
+  "macro_f1_source_cv": 0.9512,
+  "macro_f1_target": 0.9561,
+  "macro_f1_gap": -0.0048,
+  "macro_recall_source_cv": 0.9521,
+  "macro_recall_target": 0.9532,
+  "acc_source_cv": 0.9491,
+  "acc_target": 0.9558,
+  "per_class_recall_target": {
+   "houwre": 0.9,
+   "grtgra": 0.95,
+   "houfin": 1.0,
+   "bewwre": 0.938,
+   "wewpew": 0.981,
+   "rewbla": 0.902,
+   "spotow": 0.967,
+   "swathr": 0.98,
+   "grekis": 1.0,
+   "comyel": 1.0,
+   "bkhgro": 0.957,
+   "stejay": 0.919,
+   "sonspa": 0.816,
+   "acowoo": 0.95,
+   "killde": 0.976,
+   "whtdov": 1.0,
+   "fepowl": 0.963,
+   "wlswar": 0.97,
+   "norwat": 0.966,
+   "amerob": 0.931
+  },
+  "coverage_at_source80": {
+   "source": 0.7999,
+   "target": 0.7724,
+   "gap": 0.0275
+  },
+  "selective_acc_at_source80": {
+   "source": 0.9916,
+   "target": 0.9952
+  }
+ },
+ "style_auc_birdnet": 0.9149,
+ "style_auc_perch": 0.9319,
+ "birdnet_zeroshot": {
+  "acc_source": 0.9237,
+  "acc_target": 0.9253,
+  "macro_f1_source": 0.9262,
+  "macro_f1_target": 0.9229
+ },
+ "go_criteria": {
+  "macro_f1_gap_ge_0.10": false,
+  "tv_ge_0.15": true,
+  "style_auc_ge_0.70": true
+ },
+ "go_count": 2,
+ "decision": "GO"
+}

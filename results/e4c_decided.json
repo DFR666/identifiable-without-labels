@@ -1,0 +1,389 @@
+{
+ "alphas": [
+  0.05,
+  0.1,
+  0.2
+ ],
+ "rule": "all species decided (p>=b_k or p<=a_k), per-species quantile thresholds",
+ "arms": {
+  "focal_calibrated_to_soundscape": {
+   "head_birdnet": {
+    "by_alpha": {
+     "0.05": {
+      "auto_accept": 0.0001,
+      "review_cost": 0.9999,
+      "coverage_pos": 0.0001,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 0.0,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.797,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0196,
+      "focal_test": {
+       "auto_accept": 0.0218,
+       "review_cost": 0.9782,
+       "coverage_pos": 0.0218,
+       "n_species_eval": 8,
+       "mean_pred_labels_accepted": 1.004,
+       "mean_R": 0.0,
+       "max_R": 0.0,
+       "n_violating": 0,
+       "viol_frac": 0.0
+      }
+     },
+     "0.1": {
+      "auto_accept": 0.0001,
+      "review_cost": 0.9999,
+      "coverage_pos": 0.0001,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 0.0,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.797,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0196,
+      "focal_test": {
+       "auto_accept": 0.0218,
+       "review_cost": 0.9782,
+       "coverage_pos": 0.0218,
+       "n_species_eval": 8,
+       "mean_pred_labels_accepted": 1.004,
+       "mean_R": 0.0,
+       "max_R": 0.0,
+       "n_violating": 0,
+       "viol_frac": 0.0
+      }
+     },
+     "0.2": {
+      "auto_accept": 0.0001,
+      "review_cost": 0.9999,
+      "coverage_pos": 0.0001,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 0.5,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.822,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0278,
+      "focal_test": {
+       "auto_accept": 0.03,
+       "review_cost": 0.97,
+       "coverage_pos": 0.03,
+       "n_species_eval": 11,
+       "mean_pred_labels_accepted": 1.0,
+       "mean_R": 0.0,
+       "max_R": 0.0,
+       "n_violating": 0,
+       "viol_frac": 0.0
+      }
+     }
+    }
+   },
+   "zeroshot_birdnet": {
+    "by_alpha": {
+     "0.05": {
+      "auto_accept": 0.0,
+      "review_cost": 1.0,
+      "coverage_pos": 0.0,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": null,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.568,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.004,
+      "focal_test": {
+       "auto_accept": 0.004,
+       "review_cost": 0.996,
+       "coverage_pos": 0.004,
+       "n_species_eval": 0,
+       "mean_pred_labels_accepted": 0.7,
+       "mean_R": null,
+       "max_R": null,
+       "n_violating": 0,
+       "viol_frac": null
+      }
+     },
+     "0.1": {
+      "auto_accept": 0.0,
+      "review_cost": 1.0,
+      "coverage_pos": 0.0,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": null,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.568,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.004,
+      "focal_test": {
+       "auto_accept": 0.004,
+       "review_cost": 0.996,
+       "coverage_pos": 0.004,
+       "n_species_eval": 0,
+       "mean_pred_labels_accepted": 0.7,
+       "mean_R": null,
+       "max_R": null,
+       "n_violating": 0,
+       "viol_frac": null
+      }
+     },
+     "0.2": {
+      "auto_accept": 0.0,
+      "review_cost": 1.0,
+      "coverage_pos": 0.0,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": null,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.568,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.004,
+      "focal_test": {
+       "auto_accept": 0.004,
+       "review_cost": 0.996,
+       "coverage_pos": 0.004,
+       "n_species_eval": 0,
+       "mean_pred_labels_accepted": 0.7,
+       "mean_R": null,
+       "max_R": null,
+       "n_violating": 0,
+       "viol_frac": null
+      }
+     }
+    }
+   },
+   "zeroshot_perch": {
+    "by_alpha": {
+     "0.05": {
+      "auto_accept": 0.0013,
+      "review_cost": 0.9987,
+      "coverage_pos": 0.0008,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 120.944,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.924,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0324,
+      "focal_test": {
+       "auto_accept": 0.0397,
+       "review_cost": 0.9603,
+       "coverage_pos": 0.0397,
+       "n_species_eval": 1,
+       "mean_pred_labels_accepted": 94.0,
+       "mean_R": 0.0,
+       "max_R": 0.0,
+       "n_violating": 0,
+       "viol_frac": 0.0
+      }
+     },
+     "0.1": {
+      "auto_accept": 0.0013,
+      "review_cost": 0.9987,
+      "coverage_pos": 0.0008,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 120.944,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.924,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0324,
+      "focal_test": {
+       "auto_accept": 0.0397,
+       "review_cost": 0.9603,
+       "coverage_pos": 0.0397,
+       "n_species_eval": 1,
+       "mean_pred_labels_accepted": 94.0,
+       "mean_R": 0.0,
+       "max_R": 0.0,
+       "n_violating": 0,
+       "viol_frac": 0.0
+      }
+     },
+     "0.2": {
+      "auto_accept": 0.0013,
+      "review_cost": 0.9987,
+      "coverage_pos": 0.0008,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 120.944,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.924,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0324,
+      "focal_test": {
+       "auto_accept": 0.0397,
+       "review_cost": 0.9603,
+       "coverage_pos": 0.0397,
+       "n_species_eval": 1,
+       "mean_pred_labels_accepted": 94.0,
+       "mean_R": 0.0,
+       "max_R": 0.0,
+       "n_violating": 0,
+       "viol_frac": 0.0
+      }
+     }
+    }
+   }
+  },
+  "soundscape_calibrated": {
+   "head_birdnet_soundscape": {
+    "by_alpha": {
+     "0.05": {
+      "auto_accept": 0.0059,
+      "review_cost": 0.9941,
+      "coverage_pos": 0.0041,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 1.583,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.873,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0064
+     },
+     "0.1": {
+      "auto_accept": 0.0059,
+      "review_cost": 0.9941,
+      "coverage_pos": 0.0041,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 1.583,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.873,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0064
+     },
+     "0.2": {
+      "auto_accept": 0.0059,
+      "review_cost": 0.9941,
+      "coverage_pos": 0.0041,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 1.583,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.873,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0064
+     }
+    }
+   },
+   "zeroshot_birdnet": {
+    "by_alpha": {
+     "0.05": {
+      "auto_accept": 0.001,
+      "review_cost": 0.999,
+      "coverage_pos": 0.0005,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 0.5,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.772,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.001
+     },
+     "0.1": {
+      "auto_accept": 0.001,
+      "review_cost": 0.999,
+      "coverage_pos": 0.0005,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 0.5,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.772,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.001
+     },
+     "0.2": {
+      "auto_accept": 0.001,
+      "review_cost": 0.999,
+      "coverage_pos": 0.0005,
+      "n_species_eval": 0,
+      "mean_pred_labels_accepted": 0.5,
+      "mean_R": null,
+      "max_R": null,
+      "n_violating": 0,
+      "viol_frac": null,
+      "tau": 0.772,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.001
+     }
+    }
+   },
+   "zeroshot_perch": {
+    "by_alpha": {
+     "0.05": {
+      "auto_accept": 0.0595,
+      "review_cost": 0.9405,
+      "coverage_pos": 0.0478,
+      "n_species_eval": 6,
+      "mean_pred_labels_accepted": 125.132,
+      "mean_R": 0.0,
+      "max_R": 0.0,
+      "n_violating": 0,
+      "viol_frac": 0.0,
+      "tau": 0.873,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0635
+     },
+     "0.1": {
+      "auto_accept": 0.0595,
+      "review_cost": 0.9405,
+      "coverage_pos": 0.0478,
+      "n_species_eval": 6,
+      "mean_pred_labels_accepted": 125.132,
+      "mean_R": 0.0,
+      "max_R": 0.0,
+      "n_violating": 0,
+      "viol_frac": 0.0,
+      "tau": 0.873,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0635
+     },
+     "0.2": {
+      "auto_accept": 0.0595,
+      "review_cost": 0.9405,
+      "coverage_pos": 0.0478,
+      "n_species_eval": 6,
+      "mean_pred_labels_accepted": 125.132,
+      "mean_R": 0.0,
+      "max_R": 0.0,
+      "n_violating": 0,
+      "viol_frac": 0.0,
+      "tau": 0.873,
+      "feasible_on_cal": true,
+      "cal_auto_accept": 0.0635
+     }
+    }
+   }
+  }
+ }
+}

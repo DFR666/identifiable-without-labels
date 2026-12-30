@@ -1,0 +1,9 @@
+{
+ "n_train": 9489,
+ "n_val": 2034,
+ "n_test": 2034,
+ "macro_f1_0.5": 0.2763,
+ "macro_f1_tuned": 0.4148,
+ "macro_pr_auc": 0.544,
+ "test_mean_labels": 2.727
+}

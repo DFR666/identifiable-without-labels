@@ -1,0 +1,266 @@
+{
+ "rows": [
+  {
+   "species": "houwre",
+   "spdir": "troglodytes_aedon",
+   "n": 563,
+   "frac_start": 0.2293,
+   "frac_end": 0.2347,
+   "shard_start": 32,
+   "shard_end": 33
+  },
+  {
+   "species": "grtgra",
+   "spdir": "quiscalus_mexicanus",
+   "n": 276,
+   "frac_start": 0.7621,
+   "frac_end": 0.7665,
+   "shard_start": 107,
+   "shard_end": 108
+  },
+  {
+   "species": "ducfly",
+   "spdir": "myiarchus_tuberculifer",
+   "n": 362,
+   "frac_start": 0.6962,
+   "frac_end": 0.7006,
+   "shard_start": 98,
+   "shard_end": 99
+  },
+  {
+   "species": "houfin",
+   "spdir": "haemorhous_mexicanus",
+   "n": 368,
+   "frac_start": 0.9143,
+   "frac_end": 0.9183,
+   "shard_start": 129,
+   "shard_end": 130
+  },
+  {
+   "species": "bewwre",
+   "spdir": "thryomanes_bewickii",
+   "n": 517,
+   "frac_start": 0.3694,
+   "frac_end": 0.3749,
+   "shard_start": 52,
+   "shard_end": 53
+  },
+  {
+   "species": "trokin",
+   "spdir": "tyrannus_melancholicus",
+   "n": 387,
+   "frac_start": 0.6909,
+   "frac_end": 0.6939,
+   "shard_start": 97,
+   "shard_end": 98
+  },
+  {
+   "species": "wewpew",
+   "spdir": "contopus_sordidulus",
+   "n": 287,
+   "frac_start": 0.6681,
+   "frac_end": 0.6719,
+   "shard_start": 94,
+   "shard_end": 95
+  },
+  {
+   "species": "rewbla",
+   "spdir": "agelaius_phoeniceus",
+   "n": 531,
+   "frac_start": 0.3749,
+   "frac_end": 0.3816,
+   "shard_start": 53,
+   "shard_end": 54
+  },
+  {
+   "species": "spotow",
+   "spdir": "pipilo_maculatus",
+   "n": 520,
+   "frac_start": 0.3534,
+   "frac_end": 0.3592,
+   "shard_start": 50,
+   "shard_end": 50
+  },
+  {
+   "species": "swathr",
+   "spdir": "catharus_ustulatus",
+   "n": 550,
+   "frac_start": 0.4245,
+   "frac_end": 0.4321,
+   "shard_start": 60,
+   "shard_end": 61
+  },
+  {
+   "species": "grekis",
+   "spdir": "pitangus_sulphuratus",
+   "n": 514,
+   "frac_start": 0.4378,
+   "frac_end": 0.4413,
+   "shard_start": 61,
+   "shard_end": 62
+  },
+  {
+   "species": "yelwar",
+   "spdir": "setophaga_petechia",
+   "n": 167,
+   "frac_start": 0.8003,
+   "frac_end": 0.8018,
+   "shard_start": 113,
+   "shard_end": 113
+  },
+  {
+   "species": "eawpew",
+   "spdir": "contopus_virens",
+   "n": 205,
+   "frac_start": 0.6719,
+   "frac_end": 0.6739,
+   "shard_start": 95,
+   "shard_end": 95
+  },
+  {
+   "species": "comyel",
+   "spdir": "geothlypis_trichas",
+   "n": 517,
+   "frac_start": 0.4321,
+   "frac_end": 0.4378,
+   "shard_start": 61,
+   "shard_end": 61
+  },
+  {
+   "species": "bkhgro",
+   "spdir": "pheucticus_melanocephalus",
+   "n": 320,
+   "frac_start": 0.8347,
+   "frac_end": 0.8395,
+   "shard_start": 118,
+   "shard_end": 118
+  },
+  {
+   "species": "stejay",
+   "spdir": "cyanocitta_stelleri",
+   "n": 280,
+   "frac_start": 0.7369,
+   "frac_end": 0.74,
+   "shard_start": 104,
+   "shard_end": 104
+  },
+  {
+   "species": "sonspa",
+   "spdir": "melospiza_melodia",
+   "n": 536,
+   "frac_start": 0.3017,
+   "frac_end": 0.309,
+   "shard_start": 42,
+   "shard_end": 43
+  },
+  {
+   "species": "acowoo",
+   "spdir": "melanerpes_formicivorus",
+   "n": 236,
+   "frac_start": 0.5768,
+   "frac_end": 0.58,
+   "shard_start": 81,
+   "shard_end": 82
+  },
+  {
+   "species": "solsan",
+   "spdir": "tringa_solitaria",
+   "n": 136,
+   "frac_start": 0.5424,
+   "frac_end": 0.5431,
+   "shard_start": 76,
+   "shard_end": 76
+  },
+  {
+   "species": "killde",
+   "spdir": "charadrius_vociferus",
+   "n": 225,
+   "frac_start": 0.5377,
+   "frac_end": 0.5394,
+   "shard_start": 76,
+   "shard_end": 76
+  },
+  {
+   "species": "whtdov",
+   "spdir": "leptotila_verreauxi",
+   "n": 332,
+   "frac_start": 0.527,
+   "frac_end": 0.5311,
+   "shard_start": 74,
+   "shard_end": 75
+  },
+  {
+   "species": "buggna",
+   "spdir": "polioptila_caerulea",
+   "n": 297,
+   "frac_start": 0.8664,
+   "frac_end": 0.8701,
+   "shard_start": 122,
+   "shard_end": 123
+  },
+  {
+   "species": "fepowl",
+   "spdir": "glaucidium_brasilianum",
+   "n": 373,
+   "frac_start": 0.55,
+   "frac_end": 0.5538,
+   "shard_start": 77,
+   "shard_end": 78
+  },
+  {
+   "species": "grnjay",
+   "spdir": "cyanocorax_yncas",
+   "n": 232,
+   "frac_start": 0.7303,
+   "frac_end": 0.7327,
+   "shard_start": 103,
+   "shard_end": 103
+  },
+  {
+   "species": "rucwar",
+   "spdir": "basileuterus_rufifrons",
+   "n": 135,
+   "frac_start": 0.8202,
+   "frac_end": 0.8213,
+   "shard_start": 116,
+   "shard_end": 116
+  }
+ ],
+ "shards": [
+  32,
+  33,
+  42,
+  43,
+  50,
+  52,
+  53,
+  54,
+  60,
+  61,
+  62,
+  74,
+  75,
+  76,
+  77,
+  78,
+  81,
+  82,
+  94,
+  95,
+  97,
+  98,
+  99,
+  103,
+  104,
+  107,
+  108,
+  113,
+  116,
+  118,
+  122,
+  123,
+  129,
+  130
+ ],
+ "scale": 0.77791765529791
+}

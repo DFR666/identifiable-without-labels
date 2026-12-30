@@ -1,0 +1,1094 @@
+{
+ "1": {
+  "spdir": "parus_major",
+  "first": "data/xeno-canto/europe/parus_major/XC654011.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "2": {
+  "spdir": "parus_major",
+  "first": "data/xeno-canto/europe/parus_major/XC760136.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "3": {
+  "spdir": "turdus_merula",
+  "first": "data/xeno-canto/europe/turdus_merula/XC253295.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "4": {
+  "spdir": "turdus_merula",
+  "first": "data/xeno-canto/europe/turdus_merula/XC783414.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "5": {
+  "spdir": "erithacus_rubecula",
+  "first": "data/xeno-canto/europe/erithacus_rubecula/XC361259.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "6": {
+  "spdir": "erithacus_rubecula",
+  "first": "data/xeno-canto/europe/erithacus_rubecula/XC688119.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "7": {
+  "spdir": "fringilla_coelebs",
+  "first": "data/xeno-canto/europe/fringilla_coelebs/XC581486.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "8": {
+  "spdir": "fringilla_coelebs",
+  "first": "data/xeno-canto/europe/fringilla_coelebs/XC783631.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "9": {
+  "spdir": "phylloscopus_collybita",
+  "first": "data/xeno-canto/europe/phylloscopus_collybita/XC342636.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "10": {
+  "spdir": "sylvia_atricapilla",
+  "first": "data/xeno-canto/europe/sylvia_atricapilla/XC180363.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "11": {
+  "spdir": "sylvia_atricapilla",
+  "first": "data/xeno-canto/europe/sylvia_atricapilla/XC288427.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "12": {
+  "spdir": "sylvia_atricapilla",
+  "first": "data/xeno-canto/europe/sylvia_atricapilla/XC318577.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "13": {
+  "spdir": "turdus_philomelos",
+  "first": "data/xeno-canto/europe/turdus_philomelos/XC622735.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "14": {
+  "spdir": "turdus_philomelos",
+  "first": "data/xeno-canto/europe/turdus_philomelos/XC455711.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "15": {
+  "spdir": "turdus_philomelos",
+  "first": "data/xeno-canto/europe/turdus_philomelos/XC682747.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "16": {
+  "spdir": "troglodytes_troglodytes",
+  "first": "data/xeno-canto/europe/troglodytes_troglodytes/XC747150.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "17": {
+  "spdir": "troglodytes_troglodytes",
+  "first": "data/xeno-canto/europe/troglodytes_troglodytes/XC577009.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "18": {
+  "spdir": "cyanistes_caeruleus",
+  "first": "data/xeno-canto/europe/cyanistes_caeruleus/XC623533.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "19": {
+  "spdir": "periparus_ater",
+  "first": "data/xeno-canto/europe/periparus_ater/XC623178.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "20": {
+  "spdir": "luscinia_megarhynchos",
+  "first": "data/xeno-canto/asia/luscinia_megarhynchos/XC199350.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "21": {
+  "spdir": "luscinia_megarhynchos",
+  "first": "data/xeno-canto/europe/luscinia_megarhynchos/XC563864.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "22": {
+  "spdir": "passer_domesticus",
+  "first": "data/xeno-canto/north_america/passer_domesticus/XC180085.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "23": {
+  "spdir": "passer_domesticus",
+  "first": "data/xeno-canto/europe/passer_domesticus/XC662681.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "24": {
+  "spdir": "dendrocopos_major",
+  "first": "data/xeno-canto/europe/dendrocopos_major/XC606183.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "25": {
+  "spdir": "chloris_chloris",
+  "first": "data/xeno-canto/europe/chloris_chloris/XC123547.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "26": {
+  "spdir": "corvus_corax",
+  "first": "data/xeno-canto/europe/corvus_corax/XC540725.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "27": {
+  "spdir": "anthus_trivialis",
+  "first": "data/xeno-canto/europe/anthus_trivialis/XC566465.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "28": {
+  "spdir": "anthus_trivialis",
+  "first": "data/xeno-canto/europe/anthus_trivialis/XC576981.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "29": {
+  "spdir": "sitta_europaea",
+  "first": "data/xeno-canto/europe/sitta_europaea/XC268506.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "30": {
+  "spdir": "carduelis_carduelis",
+  "first": "data/xeno-canto/europe/carduelis_carduelis/XC326189.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "31": {
+  "spdir": "garrulus_glandarius",
+  "first": "data/xeno-canto/europe/garrulus_glandarius/XC337094.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "32": {
+  "spdir": "alauda_arvensis",
+  "first": "data/xeno-canto/europe/alauda_arvensis/XC478521.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "33": {
+  "spdir": "prunella_modularis",
+  "first": "data/xeno-canto/europe/prunella_modularis/XC728640.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "34": {
+  "spdir": "troglodytes_aedon",
+  "first": "data/xeno-canto/south_america/troglodytes_aedon/XC318702.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "35": {
+  "spdir": "sturnus_vulgaris",
+  "first": "data/xeno-canto/europe/sturnus_vulgaris/XC295916.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "36": {
+  "spdir": "sturnus_vulgaris",
+  "first": "data/xeno-canto/north_america/sturnus_vulgaris/XC736321.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "37": {
+  "spdir": "curruca_melanocephala",
+  "first": "data/xeno-canto/europe/curruca_melanocephala/XC639828.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "38": {
+  "spdir": "poecile_palustris",
+  "first": "data/xeno-canto/europe/poecile_palustris/XC282962.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "39": {
+  "spdir": "aegithalos_caudatus",
+  "first": "data/xeno-canto/europe/aegithalos_caudatus/XC342163.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "40": {
+  "spdir": "pyrrhula_pyrrhula",
+  "first": "data/xeno-canto/europe/pyrrhula_pyrrhula/XC380269.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "41": {
+  "spdir": "hirundo_rustica",
+  "first": "data/xeno-canto/europe/hirundo_rustica/XC558739.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "42": {
+  "spdir": "oriolus_oriolus",
+  "first": "data/xeno-canto/europe/oriolus_oriolus/XC669955.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "43": {
+  "spdir": "oriolus_oriolus",
+  "first": "data/xeno-canto/europe/oriolus_oriolus/XC189795.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "44": {
+  "spdir": "regulus_ignicapilla",
+  "first": "data/xeno-canto/europe/regulus_ignicapilla/XC529959.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "45": {
+  "spdir": "muscicapa_striata",
+  "first": "data/xeno-canto/europe/muscicapa_striata/XC581233.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "46": {
+  "spdir": "certhia_brachydactyla",
+  "first": "data/xeno-canto/europe/certhia_brachydactyla/XC444238.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "47": {
+  "spdir": "serinus_serinus",
+  "first": "data/xeno-canto/europe/serinus_serinus/XC253285.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "48": {
+  "spdir": "melospiza_melodia",
+  "first": "data/xeno-canto/north_america/melospiza_melodia/XC714037.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "49": {
+  "spdir": "melospiza_melodia",
+  "first": "data/xeno-canto/north_america/melospiza_melodia/XC189286.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "50": {
+  "spdir": "linaria_cannabina",
+  "first": "data/xeno-canto/europe/linaria_cannabina/XC269805.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "51": {
+  "spdir": "linaria_cannabina",
+  "first": "data/xeno-canto/europe/linaria_cannabina/XC679952.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "52": {
+  "spdir": "lullula_arborea",
+  "first": "data/xeno-canto/europe/lullula_arborea/XC792587.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "53": {
+  "spdir": "nycticorax_nycticorax",
+  "first": "data/xeno-canto/europe/nycticorax_nycticorax/XC548501.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "54": {
+  "spdir": "cisticola_juncidis",
+  "first": "data/xeno-canto/europe/cisticola_juncidis/XC485273.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "55": {
+  "spdir": "emberiza_cirlus",
+  "first": "data/xeno-canto/europe/emberiza_cirlus/XC662417.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "56": {
+  "spdir": "emberiza_cirlus",
+  "first": "data/xeno-canto/europe/emberiza_cirlus/XC337881.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "57": {
+  "spdir": "cardinalis_cardinalis",
+  "first": "data/xeno-canto/north_america/cardinalis_cardinalis/XC336998.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "58": {
+  "spdir": "agelaius_phoeniceus",
+  "first": "data/xeno-canto/north_america/agelaius_phoeniceus/XC265495.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "59": {
+  "spdir": "agelaius_phoeniceus",
+  "first": "data/xeno-canto/north_america/agelaius_phoeniceus/XC479933.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "60": {
+  "spdir": "pipilo_maculatus",
+  "first": "data/xeno-canto/north_america/pipilo_maculatus/XC563017.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "61": {
+  "spdir": "thryomanes_bewickii",
+  "first": "data/xeno-canto/north_america/thryomanes_bewickii/XC351083.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "62": {
+  "spdir": "hippolais_polyglotta",
+  "first": "data/xeno-canto/europe/hippolais_polyglotta/XC139371.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "63": {
+  "spdir": "hippolais_polyglotta",
+  "first": "data/xeno-canto/europe/hippolais_polyglotta/XC34841.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "64": {
+  "spdir": "columba_palumbus",
+  "first": "data/xeno-canto/europe/columba_palumbus/XC649826.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "65": {
+  "spdir": "turdus_migratorius",
+  "first": "data/xeno-canto/north_america/turdus_migratorius/XC283549.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "66": {
+  "spdir": "turdus_migratorius",
+  "first": "data/xeno-canto/north_america/turdus_migratorius/XC803608.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "67": {
+  "spdir": "buteo_buteo",
+  "first": "data/xeno-canto/europe/buteo_buteo/XC570742.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "68": {
+  "spdir": "catharus_ustulatus",
+  "first": "data/xeno-canto/north_america/catharus_ustulatus/XC369983.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "69": {
+  "spdir": "catharus_ustulatus",
+  "first": "data/xeno-canto/north_america/catharus_ustulatus/XC252014.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "70": {
+  "spdir": "geothlypis_trichas",
+  "first": "data/xeno-canto/north_america/geothlypis_trichas/XC567336.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "71": {
+  "spdir": "geothlypis_trichas",
+  "first": "data/xeno-canto/north_america/geothlypis_trichas/XC315932.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "72": {
+  "spdir": "crypturellus_bartletti",
+  "first": "data/xeno-canto/south_america/crypturellus_bartletti/XC93.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "73": {
+  "spdir": "cygnus_columbianus",
+  "first": "data/xeno-canto/north_america/cygnus_columbianus/XC11851.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "74": {
+  "spdir": "meleagris_gallopavo",
+  "first": "data/xeno-canto/north_america/meleagris_gallopavo/XC720138.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "75": {
+  "spdir": "nyctibius_griseus",
+  "first": "data/xeno-canto/north_america/nyctibius_griseus/XC540501.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "76": {
+  "spdir": "coccyzus_americanus",
+  "first": "data/xeno-canto/south_america/coccyzus_americanus/XC602552.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "77": {
+  "spdir": "patagioenas_plumbea",
+  "first": "data/xeno-canto/south_america/patagioenas_plumbea/XC129767.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "78": {
+  "spdir": "leptotila_verreauxi",
+  "first": "data/xeno-canto/south_america/leptotila_verreauxi/XC664321.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "79": {
+  "spdir": "charadrius_vociferus",
+  "first": "data/xeno-canto/north_america/charadrius_vociferus/XC152344.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "80": {
+  "spdir": "accipiter_cooperii",
+  "first": "data/xeno-canto/north_america/accipiter_cooperii/XC452356.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "81": {
+  "spdir": "glaucidium_brasilianum",
+  "first": "data/xeno-canto/south_america/glaucidium_brasilianum/XC808632.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "82": {
+  "spdir": "strix_varia",
+  "first": "data/xeno-canto/north_america/strix_varia/XC801161.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "83": {
+  "spdir": "trogon_curucui",
+  "first": "data/xeno-canto/south_america/trogon_curucui/XC289857.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "84": {
+  "spdir": "ramphastos_sulfuratus",
+  "first": "data/xeno-canto/south_america/ramphastos_sulfuratus/XC117661.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "85": {
+  "spdir": "jynx_torquilla",
+  "first": "data/xeno-canto/europe/jynx_torquilla/XC642840.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "86": {
+  "spdir": "melanerpes_formicivorus",
+  "first": "data/xeno-canto/south_america/melanerpes_formicivorus/XC212368.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "87": {
+  "spdir": "leuconotopicus_villosus",
+  "first": "data/xeno-canto/north_america/leuconotopicus_villosus/XC450914.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "88": {
+  "spdir": "celeus_grammicus",
+  "first": "data/xeno-canto/south_america/celeus_grammicus/XC148373.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "89": {
+  "spdir": "herpetotheres_cachinnans",
+  "first": "data/xeno-canto/south_america/herpetotheres_cachinnans/XC349044.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "90": {
+  "spdir": "micrastur_semitorquatus",
+  "first": "data/xeno-canto/north_america/micrastur_semitorquatus/XC360533.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "91": {
+  "spdir": "eupsittula_canicularis",
+  "first": "data/xeno-canto/north_america/eupsittula_canicularis/XC615059.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "92": {
+  "spdir": "xiphorhynchus_guttatus",
+  "first": "data/xeno-canto/south_america/xiphorhynchus_guttatus/XC174021.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "93": {
+  "spdir": "myrmotherula_brachyura",
+  "first": "data/xeno-canto/south_america/myrmotherula_brachyura/XC484105.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "94": {
+  "spdir": "cymbilaimus_lineatus",
+  "first": "data/xeno-canto/south_america/cymbilaimus_lineatus/XC119842.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "95": {
+  "spdir": "formicarius_analis",
+  "first": "data/xeno-canto/north_america/formicarius_analis/XC383157.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "96": {
+  "spdir": "tolmomyias_poliocephalus",
+  "first": "data/xeno-canto/south_america/tolmomyias_poliocephalus/XC251644.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "97": {
+  "spdir": "contopus_sordidulus",
+  "first": "data/xeno-canto/north_america/contopus_sordidulus/XC323689.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "98": {
+  "spdir": "empidonax_hammondii",
+  "first": "data/xeno-canto/north_america/empidonax_hammondii/XC353023.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "99": {
+  "spdir": "legatus_leucophaius",
+  "first": "data/xeno-canto/south_america/legatus_leucophaius/XC697447.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "100": {
+  "spdir": "pitangus_sulphuratus",
+  "first": "data/xeno-canto/south_america/pitangus_sulphuratus/XC342397.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "101": {
+  "spdir": "rhytipterna_simplex",
+  "first": "data/xeno-canto/south_america/rhytipterna_simplex/XC174569.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "102": {
+  "spdir": "myiarchus_crinitus",
+  "first": "data/xeno-canto/north_america/myiarchus_crinitus/XC173602.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "103": {
+  "spdir": "chiroxiphia_linearis",
+  "first": "data/xeno-canto/north_america/chiroxiphia_linearis/XC334576.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "104": {
+  "spdir": "vireo_olivaceus",
+  "first": "data/xeno-canto/north_america/vireo_olivaceus/XC565792.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "105": {
+  "spdir": "vireo_gilvus",
+  "first": "data/xeno-canto/north_america/vireo_gilvus/XC323454.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "106": {
+  "spdir": "vireo_solitarius",
+  "first": "data/xeno-canto/north_america/vireo_solitarius/XC421839.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "107": {
+  "spdir": "cyanocorax_luxuosus",
+  "first": "data/xeno-canto/north_america/cyanocorax_luxuosus/XC201974.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "108": {
+  "spdir": "cyanocitta_stelleri",
+  "first": "data/xeno-canto/north_america/cyanocitta_stelleri/XC332713.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "109": {
+  "spdir": "spinus_pinus",
+  "first": "data/xeno-canto/north_america/spinus_pinus/XC472295.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "110": {
+  "spdir": "turdus_albicollis",
+  "first": "data/xeno-canto/south_america/turdus_albicollis/XC336702.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "111": {
+  "spdir": "cantorchilus_leucotis",
+  "first": "data/xeno-canto/south_america/cantorchilus_leucotis/XC139988.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "112": {
+  "spdir": "quiscalus_mexicanus",
+  "first": "data/xeno-canto/north_america/quiscalus_mexicanus/XC598128.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "113": {
+  "spdir": "seiurus_aurocapilla",
+  "first": "data/xeno-canto/north_america/seiurus_aurocapilla/XC135103.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "114": {
+  "spdir": "parkesia_noveboracensis",
+  "first": "data/xeno-canto/north_america/parkesia_noveboracensis/XC195608.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "115": {
+  "spdir": "leiothlypis_peregrina",
+  "first": "data/xeno-canto/north_america/leiothlypis_peregrina/XC302420.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "116": {
+  "spdir": "leiothlypis_ruficapilla",
+  "first": "data/xeno-canto/north_america/leiothlypis_ruficapilla/XC225332.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "117": {
+  "spdir": "geothlypis_formosa",
+  "first": "data/xeno-canto/north_america/geothlypis_formosa/XC563593.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "118": {
+  "spdir": "setophaga_ruticilla",
+  "first": "data/xeno-canto/north_america/setophaga_ruticilla/XC272153.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "119": {
+  "spdir": "setophaga_pensylvanica",
+  "first": "data/xeno-canto/north_america/setophaga_pensylvanica/XC726996.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "120": {
+  "spdir": "setophaga_nigrescens",
+  "first": "data/xeno-canto/north_america/setophaga_nigrescens/XC179806.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "121": {
+  "spdir": "galerida_theklae",
+  "first": "data/xeno-canto/europe/galerida_theklae/XC423829.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "122": {
+  "spdir": "setophaga_virens",
+  "first": "data/xeno-canto/north_america/setophaga_virens/XC135117.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "123": {
+  "spdir": "cardellina_pusilla",
+  "first": "data/xeno-canto/north_america/cardellina_pusilla/XC482847.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "124": {
+  "spdir": "piranga_ludoviciana",
+  "first": "data/xeno-canto/north_america/piranga_ludoviciana/XC749277.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "125": {
+  "spdir": "pheucticus_ludovicianus",
+  "first": "data/xeno-canto/north_america/pheucticus_ludovicianus/XC425834.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "126": {
+  "spdir": "pheucticus_melanocephalus",
+  "first": "data/xeno-canto/north_america/pheucticus_melanocephalus/XC147923.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "127": {
+  "spdir": null,
+  "first": "XC289186.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "128": {
+  "spdir": "catharus_aurantiirostris",
+  "first": "data/xeno-canto/north_america/catharus_aurantiirostris/XC164785.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "129": {
+  "spdir": "catharus_guttatus",
+  "first": "data/xeno-canto/north_america/catharus_guttatus/XC340706.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "130": {
+  "spdir": "hesperiphona_vespertina",
+  "first": "data/xeno-canto/north_america/hesperiphona_vespertina/XC164553.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "131": {
+  "spdir": "sitta_carolinensis",
+  "first": "data/xeno-canto/north_america/sitta_carolinensis/XC772606.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "132": {
+  "spdir": "certhia_americana",
+  "first": "data/xeno-canto/north_america/certhia_americana/XC406990.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "133": {
+  "spdir": "dumetella_carolinensis",
+  "first": "data/xeno-canto/north_america/dumetella_carolinensis/XC286759.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "134": {
+  "spdir": "estrilda_astrild",
+  "first": "data/xeno-canto/north_america/estrilda_astrild/XC203483.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "135": {
+  "spdir": "curruca_cantillans",
+  "first": "data/xeno-canto/europe/curruca_cantillans/XC550530.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "136": {
+  "spdir": "baeolophus_bicolor",
+  "first": "data/xeno-canto/north_america/baeolophus_bicolor/XC244587.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "137": {
+  "spdir": "poecile_gambeli",
+  "first": "data/xeno-canto/north_america/poecile_gambeli/XC255827.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "138": {
+  "spdir": "haemorhous_purpureus",
+  "first": "data/xeno-canto/north_america/haemorhous_purpureus/XC187766.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "139": {
+  "spdir": "pipilo_chlorurus",
+  "first": "data/xeno-canto/north_america/pipilo_chlorurus/XC660472.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "140": {
+  "spdir": "dolichonyx_oryzivorus",
+  "first": "data/xeno-canto/north_america/dolichonyx_oryzivorus/XC179962.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "141": {
+  "spdir": "cacicus_cela",
+  "first": "data/xeno-canto/south_america/cacicus_cela/XC308746.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "142": {
+  "spdir": "icterus_galbula",
+  "first": "data/xeno-canto/north_america/icterus_galbula/XC217784.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "143": {
+  "spdir": "corthylio_calendula",
+  "first": "data/xeno-canto/north_america/corthylio_calendula/XC574358.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "144": {
+  "spdir": "campylorhynchus_turdinus",
+  "first": "data/xeno-canto/south_america/campylorhynchus_turdinus/XC569188.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "145": {
+  "spdir": "thryophilus_rufalbus",
+  "first": "data/xeno-canto/north_america/thryophilus_rufalbus/XC335474.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "146": {
+  "spdir": "myadestes_townsendi",
+  "first": "data/xeno-canto/north_america/myadestes_townsendi/XC775258.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "147": {
+  "spdir": "myadestes_ralloides",
+  "first": "data/xeno-canto/south_america/myadestes_ralloides/XC529398.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "148": {
+  "spdir": "curruca_undata",
+  "first": "data/xeno-canto/europe/curruca_undata/XC185757.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "149": {
+  "spdir": "passerella_iliaca",
+  "first": "data/xeno-canto/north_america/passerella_iliaca/XC267723.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "150": {
+  "spdir": "junco_hyemalis",
+  "first": "data/xeno-canto/north_america/junco_hyemalis/XC373781.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "151": {
+  "spdir": "zonotrichia_leucophrys",
+  "first": "data/xeno-canto/north_america/zonotrichia_leucophrys/XC316012.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "152": {
+  "spdir": "zonotrichia_albicollis",
+  "first": "data/xeno-canto/north_america/zonotrichia_albicollis/XC236497.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "153": {
+  "spdir": "melospiza_lincolnii",
+  "first": "data/xeno-canto/north_america/melospiza_lincolnii/XC153561.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "154": {
+  "spdir": "saltator_coerulescens",
+  "first": "data/xeno-canto/south_america/saltator_coerulescens/XC754870.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "155": {
+  "spdir": "saltator_atriceps",
+  "first": "data/xeno-canto/north_america/saltator_atriceps/XC199069.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "156": {
+  "spdir": "ramphocelus_carbo",
+  "first": "data/xeno-canto/south_america/ramphocelus_carbo/XC635081.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "157": {
+  "spdir": "haemorhous_mexicanus",
+  "first": "data/xeno-canto/north_america/haemorhous_mexicanus/XC268465.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "158": {
+  "spdir": null,
+  "first": "XC834404.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "159": {
+  "spdir": null,
+  "first": "XC822249.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "160": {
+  "spdir": null,
+  "first": "XC864601.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "161": {
+  "spdir": null,
+  "first": "XC824298.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "162": {
+  "spdir": null,
+  "first": "XC599974.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "163": {
+  "spdir": null,
+  "first": "XC872695.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "164": {
+  "spdir": null,
+  "first": "XC872917.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "165": {
+  "spdir": null,
+  "first": "XC857081.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "166": {
+  "spdir": null,
+  "first": "XC810079.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "167": {
+  "spdir": null,
+  "first": "XC871081.ogg",
+  "n_first": 2,
+  "err": "unexpected end of data"
+ },
+ "168": {
+  "spdir": null,
+  "first": "XC813717.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "169": {
+  "spdir": null,
+  "first": "XC872532.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "170": {
+  "spdir": null,
+  "first": "XC872819.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "171": {
+  "spdir": null,
+  "first": "XC856783.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "172": {
+  "spdir": null,
+  "first": "XC826477.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "173": {
+  "spdir": null,
+  "first": "XC857690.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "174": {
+  "spdir": null,
+  "first": "XC834542.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "175": {
+  "spdir": null,
+  "first": "XC833893.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "176": {
+  "spdir": null,
+  "first": "XC839131.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "177": {
+  "spdir": null,
+  "first": "XC855159.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "178": {
+  "spdir": null,
+  "first": "XC835755.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "179": {
+  "spdir": null,
+  "first": "XC829515.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "180": {
+  "spdir": null,
+  "first": "XC871150.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ },
+ "181": {
+  "spdir": null,
+  "first": "XC835564.ogg",
+  "n_first": 3,
+  "err": null
+ },
+ "182": {
+  "spdir": null,
+  "first": "XC828153.ogg",
+  "n_first": 1,
+  "err": "unexpected end of data"
+ }
+}

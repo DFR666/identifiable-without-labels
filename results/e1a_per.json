@@ -1,0 +1,1081 @@
+{
+ "n_train_clips": 20746,
+ "n_val_clips": 2313,
+ "n_test_clips": 13557,
+ "n_classes": 132,
+ "test_mean_labels_per_clip": 2.704,
+ "test_ge2_label_frac": 0.784,
+ "train_mean_labels_per_clip": 1.0,
+ "prior_tv_train_test": 1.4037,
+ "macro_f1_at_0.5": 0.0478,
+ "micro_f1_at_0.5": 0.0692,
+ "macro_f1_val_tuned": 0.0563,
+ "micro_f1_val_tuned": 0.1078,
+ "macro_pr_auc": 0.085,
+ "macro_roc_auc": 0.5831,
+ "macro_fnr_at_0.5": 0.9677,
+ "macro_fpr_at_0.5": 0.0004,
+ "macro_fnr_val_tuned": 0.9311,
+ "macro_fpr_val_tuned": 0.0035,
+ "ece_toplabel": 0.0702,
+ "thresholds_val_tuned": {
+  "gretin1": 0.32,
+  "cintin1": 0.14,
+  "littin1": 0.38,
+  "undtin1": 0.18,
+  "bartin2": 0.5,
+  "horscr1": 0.07,
+  "specha3": 0.14,
+  "spigua1": 0.08,
+  "stwqua1": 0.04,
+  "compot1": 0.83,
+  "strcuc1": 0.47,
+  "squcuc1": 0.19,
+  "scapig2": 0.28,
+  "pavpig2": 0.37,
+  "plupig2": 0.24,
+  "rudpig": 0.13,
+  "blgdov1": 0.16,
+  "ruqdov": 0.28,
+  "grfdov1": 0.33,
+  "gycwor1": 0.37,
+  "greibi1": 0.22,
+  "amapyo1": 0.39,
+  "fepowl": 0.39,
+  "tabsco1": 0.5,
+  "blttro1": 0.46,
+  "gnbtro1": 0.27,
+  "viotro3": 0.18,
+  "blctro1": 0.3,
+  "coltro1": 0.38,
+  "garkin1": 0.06,
+  "rinkin1": 0.37,
+  "bucmot4": 0.22,
+  "blfjac1": 0.14,
+  "wespuf1": 0.1,
+  "blfnun1": 0.25,
+  "gilbar1": 0.16,
+  "letbar1": 0.14,
+  "whttou1": 0.2,
+  "yetwoo2": 0.31,
+  "litwoo2": 0.22,
+  "whtwoo2": 0.1,
+  "gogwoo1": 0.08,
+  "scbwoo5": 0.2,
+  "rinwoo1": 0.23,
+  "renwoo1": 0.84,
+  "blacar1": 0.19,
+  "baffal1": 0.33,
+  "coffal1": 0.35,
+  "buffal1": 0.5,
+  "cowpar1": 0.5,
+  "blhpar1": 0.5,
+  "meapar": 0.5,
+  "duhpar": 0.5,
+  "rebmac2": 0.5,
+  "oliwoo1": 0.5,
+  "plbwoo1": 0.5,
+  "citwoo1": 0.5,
+  "lobwoo1": 0.5,
+  "amabaw1": 0.5,
+  "strwoo2": 0.5,
+  "elewoo1": 0.5,
+  "butwoo1": 0.5,
+  "stbwoo2": 0.5,
+  "strxen1": 0.5,
+  "crfgle1": 0.5,
+  "chwfog1": 0.5,
+  "btfgle1": 0.5,
+  "spwant2": 0.5,
+  "bltant2": 0.5,
+  "pygant1": 0.5,
+  "whfant2": 0.5,
+  "lowant1": 0.5,
+  "gryant1": 0.5,
+  "pltant1": 0.5,
+  "dutant2": 0.5,
+  "barant1": 0.5,
+  "plwant1": 0.5,
+  "fasant1": 0.5,
+  "greant1": 0.5,
+  "bsbeye1": 0.5,
+  "gryant2": 0.5,
+  "pluant1": 0.5,
+  "goeant1": 0.5,
+  "rucant2": 0.5,
+  "blfant1": 0.5,
+  "rufant3": 0.5,
+  "astgna1": 0.5,
+  "wibpip1": 0.5,
+  "yectyr1": 0.5,
+  "forela1": 0.5,
+  "whltyr1": 0.5,
+  "rinant2": 0.5,
+  "whbtot1": 0.5,
+  "ruftof1": 0.5,
+  "yemfly1": 0.5,
+  "gycfly1": 0.5,
+  "gocspa1": 0.5,
+  "whcspa1": 0.5,
+  "eulfly1": 0.5,
+  "pirfly1": 0.5,
+  "grcfly1": 0.5,
+  "bobfly1": 0.5,
+  "gramou1": 0.5,
+  "whrsir1": 0.5,
+  "ducfly": 0.5,
+  "ducatt1": 0.5,
+  "brratt1": 0.5,
+  "putfru1": 0.5,
+  "scrpih1": 0.5,
+  "blfcot1": 0.5,
+  "batman1": 0.5,
+  "royfly1": 0.5,
+  "cinmou1": 0.5,
+  "whwbec1": 0.5,
+  "blcbec1": 0.5,
+  "ducgre1": 0.5,
+  "thlwre1": 0.5,
+  "bubwre1": 0.5,
+  "muswre2": 0.5,
+  "blbthr1": 0.5,
+  "whnrob1": 0.5,
+  "hauthr1": 0.5,
+  "puteup1": 0.5,
+  "ruboro1": 0.5,
+  "olioro1": 0.5,
+  "sobcac1": 0.5,
+  "yercac1": 0.5,
+  "rcatan1": 0.5,
+  "bubgro2": 0.5,
+  "grasal3": 0.5,
+  "butsal1": 0.5,
+  "partan1": 0.5
+ },
+ "per_class": {
+  "gretin1": {
+   "support": 15,
+   "ap": 0.226,
+   "fnr_0.5": 0.867,
+   "fnr_tuned": 0.733,
+   "fpr_tuned": 0.001
+  },
+  "cintin1": {
+   "support": 728,
+   "ap": 0.201,
+   "fnr_0.5": 0.962,
+   "fnr_tuned": 0.753,
+   "fpr_tuned": 0.041
+  },
+  "littin1": {
+   "support": 950,
+   "ap": 0.182,
+   "fnr_0.5": 0.869,
+   "fnr_tuned": 0.768,
+   "fpr_tuned": 0.053
+  },
+  "undtin1": {
+   "support": 667,
+   "ap": 0.55,
+   "fnr_0.5": 0.672,
+   "fnr_tuned": 0.43,
+   "fpr_tuned": 0.034
+  },
+  "bartin2": {
+   "support": 109,
+   "ap": 0.195,
+   "fnr_0.5": 0.835,
+   "fnr_tuned": 0.835,
+   "fpr_tuned": 0.001
+  },
+  "horscr1": {
+   "support": 116,
+   "ap": 0.068,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.793,
+   "fpr_tuned": 0.01
+  },
+  "specha3": {
+   "support": 12,
+   "ap": 0.007,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.004
+  },
+  "spigua1": {
+   "support": 71,
+   "ap": 0.076,
+   "fnr_0.5": 0.972,
+   "fnr_tuned": 0.845,
+   "fpr_tuned": 0.011
+  },
+  "stwqua1": {
+   "support": 8,
+   "ap": 0.146,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.5,
+   "fpr_tuned": 0.029
+  },
+  "compot1": {
+   "support": 5,
+   "ap": 0.362,
+   "fnr_0.5": 0.8,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "strcuc1": {
+   "support": 97,
+   "ap": 0.223,
+   "fnr_0.5": 0.948,
+   "fnr_tuned": 0.948,
+   "fpr_tuned": 0.0
+  },
+  "squcuc1": {
+   "support": 3,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.022
+  },
+  "scapig2": {
+   "support": 6,
+   "ap": 0.064,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.833,
+   "fpr_tuned": 0.001
+  },
+  "pavpig2": {
+   "support": 32,
+   "ap": 0.009,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "plupig2": {
+   "support": 692,
+   "ap": 0.413,
+   "fnr_0.5": 0.763,
+   "fnr_tuned": 0.542,
+   "fpr_tuned": 0.034
+  },
+  "rudpig": {
+   "support": 254,
+   "ap": 0.592,
+   "fnr_0.5": 0.681,
+   "fnr_tuned": 0.398,
+   "fpr_tuned": 0.016
+  },
+  "blgdov1": {
+   "support": 2,
+   "ap": 0.002,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.009
+  },
+  "ruqdov": {
+   "support": 87,
+   "ap": 0.01,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.001
+  },
+  "grfdov1": {
+   "support": 1181,
+   "ap": 0.305,
+   "fnr_0.5": 0.997,
+   "fnr_tuned": 0.992,
+   "fpr_tuned": 0.001
+  },
+  "gycwor1": {
+   "support": 18,
+   "ap": 0.006,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.001
+  },
+  "greibi1": {
+   "support": 45,
+   "ap": 0.262,
+   "fnr_0.5": 0.867,
+   "fnr_tuned": 0.756,
+   "fpr_tuned": 0.002
+  },
+  "amapyo1": {
+   "support": 173,
+   "ap": 0.056,
+   "fnr_0.5": 0.994,
+   "fnr_tuned": 0.988,
+   "fpr_tuned": 0.0
+  },
+  "fepowl": {
+   "support": 59,
+   "ap": 0.11,
+   "fnr_0.5": 0.814,
+   "fnr_tuned": 0.763,
+   "fpr_tuned": 0.006
+  },
+  "tabsco1": {
+   "support": 87,
+   "ap": 0.712,
+   "fnr_0.5": 0.46,
+   "fnr_tuned": 0.46,
+   "fpr_tuned": 0.0
+  },
+  "blttro1": {
+   "support": 303,
+   "ap": 0.742,
+   "fnr_0.5": 0.531,
+   "fnr_tuned": 0.518,
+   "fpr_tuned": 0.0
+  },
+  "gnbtro1": {
+   "support": 11,
+   "ap": 0.008,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.909,
+   "fpr_tuned": 0.002
+  },
+  "viotro3": {
+   "support": 204,
+   "ap": 0.095,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.98,
+   "fpr_tuned": 0.0
+  },
+  "blctro1": {
+   "support": 14,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.004
+  },
+  "coltro1": {
+   "support": 282,
+   "ap": 0.122,
+   "fnr_0.5": 0.94,
+   "fnr_tuned": 0.872,
+   "fpr_tuned": 0.007
+  },
+  "garkin1": {
+   "support": 1,
+   "ap": 0.034,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.0,
+   "fpr_tuned": 0.053
+  },
+  "rinkin1": {
+   "support": 4,
+   "ap": 0.006,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "bucmot4": {
+   "support": 789,
+   "ap": 0.586,
+   "fnr_0.5": 0.753,
+   "fnr_tuned": 0.568,
+   "fpr_tuned": 0.007
+  },
+  "blfjac1": {
+   "support": 120,
+   "ap": 0.022,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.925,
+   "fpr_tuned": 0.015
+  },
+  "wespuf1": {
+   "support": 38,
+   "ap": 0.061,
+   "fnr_0.5": 0.974,
+   "fnr_tuned": 0.711,
+   "fpr_tuned": 0.034
+  },
+  "blfnun1": {
+   "support": 87,
+   "ap": 0.327,
+   "fnr_0.5": 0.782,
+   "fnr_tuned": 0.644,
+   "fpr_tuned": 0.006
+  },
+  "gilbar1": {
+   "support": 39,
+   "ap": 0.009,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.974,
+   "fpr_tuned": 0.002
+  },
+  "letbar1": {
+   "support": 26,
+   "ap": 0.009,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.962,
+   "fpr_tuned": 0.007
+  },
+  "whttou1": {
+   "support": 761,
+   "ap": 0.597,
+   "fnr_0.5": 0.854,
+   "fnr_tuned": 0.652,
+   "fpr_tuned": 0.003
+  },
+  "yetwoo2": {
+   "support": 2,
+   "ap": 0.017,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "litwoo2": {
+   "support": 4,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "whtwoo2": {
+   "support": 16,
+   "ap": 0.005,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 0.938,
+   "fpr_tuned": 0.009
+  },
+  "gogwoo1": {
+   "support": 3,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.01
+  },
+  "scbwoo5": {
+   "support": 10,
+   "ap": 0.002,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.011
+  },
+  "rinwoo1": {
+   "support": 46,
+   "ap": 0.079,
+   "fnr_0.5": 0.978,
+   "fnr_tuned": 0.87,
+   "fpr_tuned": 0.006
+  },
+  "renwoo1": {
+   "support": 35,
+   "ap": 0.004,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "blacar1": {
+   "support": 11,
+   "ap": 0.32,
+   "fnr_0.5": 0.818,
+   "fnr_tuned": 0.545,
+   "fpr_tuned": 0.008
+  },
+  "baffal1": {
+   "support": 402,
+   "ap": 0.592,
+   "fnr_0.5": 0.659,
+   "fnr_tuned": 0.557,
+   "fpr_tuned": 0.005
+  },
+  "coffal1": {
+   "support": 53,
+   "ap": 0.171,
+   "fnr_0.5": 0.943,
+   "fnr_tuned": 0.943,
+   "fpr_tuned": 0.0
+  },
+  "buffal1": {
+   "support": 70,
+   "ap": 0.003,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "cowpar1": {
+   "support": 121,
+   "ap": 0.007,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "blhpar1": {
+   "support": 27,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "meapar": {
+   "support": 666,
+   "ap": 0.048,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "duhpar": {
+   "support": 6,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "rebmac2": {
+   "support": 52,
+   "ap": 0.003,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "oliwoo1": {
+   "support": 22,
+   "ap": 0.002,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "plbwoo1": {
+   "support": 12,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "citwoo1": {
+   "support": 341,
+   "ap": 0.019,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "lobwoo1": {
+   "support": 271,
+   "ap": 0.015,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "amabaw1": {
+   "support": 224,
+   "ap": 0.011,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "strwoo2": {
+   "support": 304,
+   "ap": 0.032,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "elewoo1": {
+   "support": 65,
+   "ap": 0.004,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "butwoo1": {
+   "support": 905,
+   "ap": 0.058,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "stbwoo2": {
+   "support": 32,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "strxen1": {
+   "support": 1,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "crfgle1": {
+   "support": 76,
+   "ap": 0.012,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "chwfog1": {
+   "support": 88,
+   "ap": 0.004,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "btfgle1": {
+   "support": 1,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "spwant2": {
+   "support": 598,
+   "ap": 0.056,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "bltant2": {
+   "support": 87,
+   "ap": 0.004,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "pygant1": {
+   "support": 162,
+   "ap": 0.034,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "whfant2": {
+   "support": 14,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "lowant1": {
+   "support": 239,
+   "ap": 0.025,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "gryant1": {
+   "support": 94,
+   "ap": 0.01,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "pltant1": {
+   "support": 21,
+   "ap": 0.002,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "dutant2": {
+   "support": 370,
+   "ap": 0.026,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "barant1": {
+   "support": 2,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "plwant1": {
+   "support": 245,
+   "ap": 0.017,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "fasant1": {
+   "support": 311,
+   "ap": 0.055,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "greant1": {
+   "support": 185,
+   "ap": 0.01,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "bsbeye1": {
+   "support": 109,
+   "ap": 0.008,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "gryant2": {
+   "support": 785,
+   "ap": 0.055,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "pluant1": {
+   "support": 613,
+   "ap": 0.082,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "goeant1": {
+   "support": 376,
+   "ap": 0.124,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "rucant2": {
+   "support": 4,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "blfant1": {
+   "support": 2278,
+   "ap": 0.192,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "rufant3": {
+   "support": 415,
+   "ap": 0.039,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "astgna1": {
+   "support": 21,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "wibpip1": {
+   "support": 166,
+   "ap": 0.018,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "yectyr1": {
+   "support": 1,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "forela1": {
+   "support": 21,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "whltyr1": {
+   "support": 9,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "rinant2": {
+   "support": 74,
+   "ap": 0.004,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "whbtot1": {
+   "support": 60,
+   "ap": 0.004,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "ruftof1": {
+   "support": 2,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "yemfly1": {
+   "support": 123,
+   "ap": 0.028,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "gycfly1": {
+   "support": 2,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "gocspa1": {
+   "support": 127,
+   "ap": 0.014,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "whcspa1": {
+   "support": 26,
+   "ap": 0.002,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "eulfly1": {
+   "support": 1,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "pirfly1": {
+   "support": 1688,
+   "ap": 0.218,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "grcfly1": {
+   "support": 2,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "bobfly1": {
+   "support": 21,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "gramou1": {
+   "support": 33,
+   "ap": 0.003,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "whrsir1": {
+   "support": 61,
+   "ap": 0.004,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "ducfly": {
+   "support": 100,
+   "ap": 0.029,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "ducatt1": {
+   "support": 44,
+   "ap": 0.002,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "brratt1": {
+   "support": 22,
+   "ap": 0.005,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "putfru1": {
+   "support": 246,
+   "ap": 0.014,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "scrpih1": {
+   "support": 1046,
+   "ap": 0.081,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "blfcot1": {
+   "support": 53,
+   "ap": 0.003,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "batman1": {
+   "support": 5,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "royfly1": {
+   "support": 1,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "cinmou1": {
+   "support": 34,
+   "ap": 0.004,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "whwbec1": {
+   "support": 655,
+   "ap": 0.026,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "blcbec1": {
+   "support": 66,
+   "ap": 0.009,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "ducgre1": {
+   "support": 732,
+   "ap": 0.098,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "thlwre1": {
+   "support": 2015,
+   "ap": 0.217,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "bubwre1": {
+   "support": 1487,
+   "ap": 0.127,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "muswre2": {
+   "support": 10,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "blbthr1": {
+   "support": 446,
+   "ap": 0.02,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "whnrob1": {
+   "support": 233,
+   "ap": 0.011,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "hauthr1": {
+   "support": 6167,
+   "ap": 0.602,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "puteup1": {
+   "support": 12,
+   "ap": 0.002,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "ruboro1": {
+   "support": 501,
+   "ap": 0.03,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "olioro1": {
+   "support": 14,
+   "ap": 0.001,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "sobcac1": {
+   "support": 183,
+   "ap": 0.014,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "yercac1": {
+   "support": 39,
+   "ap": 0.003,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "rcatan1": {
+   "support": 2,
+   "ap": 0.0,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "bubgro2": {
+   "support": 584,
+   "ap": 0.04,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "grasal3": {
+   "support": 160,
+   "ap": 0.007,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "butsal1": {
+   "support": 280,
+   "ap": 0.013,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  },
+  "partan1": {
+   "support": 207,
+   "ap": 0.015,
+   "fnr_0.5": 1.0,
+   "fnr_tuned": 1.0,
+   "fpr_tuned": 0.0
+  }
+ }
+}

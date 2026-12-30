@@ -1,0 +1,39 @@
+{
+ "bbse_pearson": 0.9183,
+ "bbse_sum": 3.222,
+ "true_sum": 2.704,
+ "methods": {
+  "raw_0.5": {
+   "macro_f1": 0.211,
+   "micro_f1": 0.3556,
+   "macro_recall": 0.1512,
+   "macro_fpr": 0.0005,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 0.654
+  },
+  "pmt_bbse": {
+   "macro_f1": 0.2515,
+   "micro_f1": 0.3532,
+   "macro_recall": 0.4545,
+   "macro_fpr": 0.0302,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 5.206
+  },
+  "pmt_oracle_q": {
+   "macro_f1": 0.3584,
+   "micro_f1": 0.3967,
+   "macro_recall": 0.3847,
+   "macro_fpr": 0.026,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 4.677
+  },
+  "pmt_bbse_scaled_total": {
+   "macro_f1": 0.2608,
+   "micro_f1": 0.3492,
+   "macro_recall": 0.4363,
+   "macro_fpr": 0.0268,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 4.69
+  }
+ }
+}

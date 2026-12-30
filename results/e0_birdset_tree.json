@@ -1,0 +1,2110 @@
+[
+ {
+  "path": "HSN",
+  "size": 0
+ },
+ {
+  "path": "NBP",
+  "size": 0
+ },
+ {
+  "path": "NES",
+  "size": 0
+ },
+ {
+  "path": "PER",
+  "size": 0
+ },
+ {
+  "path": "POW",
+  "size": 0
+ },
+ {
+  "path": "SNE",
+  "size": 0
+ },
+ {
+  "path": "SSW",
+  "size": 0
+ },
+ {
+  "path": "UHH",
+  "size": 0
+ },
+ {
+  "path": "XCL",
+  "size": 0
+ },
+ {
+  "path": "XCM",
+  "size": 0
+ },
+ {
+  "path": "dcase18",
+  "size": 0
+ },
+ {
+  "path": ".gitattributes",
+  "size": 2347
+ },
+ {
+  "path": "HSN/HSN_metadata_test.parquet",
+  "size": 197591
+ },
+ {
+  "path": "HSN/HSN_metadata_test_5s.parquet",
+  "size": 206444
+ },
+ {
+  "path": "HSN/HSN_metadata_train.parquet",
+  "size": 1207694
+ },
+ {
+  "path": "HSN/HSN_test5s_shard_0001.tar.gz",
+  "size": 480847180
+ },
+ {
+  "path": "HSN/HSN_test_shard_0001.tar.gz",
+  "size": 213110607
+ },
+ {
+  "path": "HSN/HSN_test_shard_0002.tar.gz",
+  "size": 213980203
+ },
+ {
+  "path": "HSN/HSN_test_shard_0003.tar.gz",
+  "size": 17720824
+ },
+ {
+  "path": "HSN/HSN_train_shard_0001.tar.gz",
+  "size": 1075741356
+ },
+ {
+  "path": "HSN/HSN_train_shard_0002.tar.gz",
+  "size": 1074496507
+ },
+ {
+  "path": "HSN/HSN_train_shard_0003.tar.gz",
+  "size": 1074684817
+ },
+ {
+  "path": "HSN/HSN_train_shard_0004.tar.gz",
+  "size": 1075309215
+ },
+ {
+  "path": "HSN/HSN_train_shard_0005.tar.gz",
+  "size": 1075535618
+ },
+ {
+  "path": "HSN/HSN_train_shard_0006.tar.gz",
+  "size": 405386020
+ },
+ {
+  "path": "HSN/HSN_train_shard_0007.tar.gz",
+  "size": 138943070
+ },
+ {
+  "path": "NBP/NBP_metadata_test.parquet",
+  "size": 24866
+ },
+ {
+  "path": "NBP/NBP_metadata_test_5s.parquet",
+  "size": 22239
+ },
+ {
+  "path": "NBP/NBP_metadata_train.parquet",
+  "size": 4838427
+ },
+ {
+  "path": "NBP/NBP_test5s_shard_0001.tar.gz",
+  "size": 21065430
+ },
+ {
+  "path": "NBP/NBP_test_shard_0001.tar.gz",
+  "size": 21025046
+ },
+ {
+  "path": "NBP/NBP_train_shard_0001.tar.gz",
+  "size": 1000812040
+ },
+ {
+  "path": "NBP/NBP_train_shard_0002.tar.gz",
+  "size": 1000582667
+ },
+ {
+  "path": "NBP/NBP_train_shard_0003.tar.gz",
+  "size": 1001154643
+ },
+ {
+  "path": "NBP/NBP_train_shard_0004.tar.gz",
+  "size": 1003208162
+ },
+ {
+  "path": "NBP/NBP_train_shard_0005.tar.gz",
+  "size": 1000788288
+ },
+ {
+  "path": "NBP/NBP_train_shard_0006.tar.gz",
+  "size": 1001066195
+ },
+ {
+  "path": "NBP/NBP_train_shard_0007.tar.gz",
+  "size": 1010322526
+ },
+ {
+  "path": "NBP/NBP_train_shard_0008.tar.gz",
+  "size": 1000665627
+ },
+ {
+  "path": "NBP/NBP_train_shard_0009.tar.gz",
+  "size": 1006824803
+ },
+ {
+  "path": "NBP/NBP_train_shard_0010.tar.gz",
+  "size": 1001260618
+ },
+ {
+  "path": "NBP/NBP_train_shard_0011.tar.gz",
+  "size": 1001010862
+ },
+ {
+  "path": "NBP/NBP_train_shard_0012.tar.gz",
+  "size": 1006867908
+ },
+ {
+  "path": "NBP/NBP_train_shard_0013.tar.gz",
+  "size": 1004354381
+ },
+ {
+  "path": "NBP/NBP_train_shard_0014.tar.gz",
+  "size": 1001758889
+ },
+ {
+  "path": "NBP/NBP_train_shard_0015.tar.gz",
+  "size": 1000809954
+ },
+ {
+  "path": "NBP/NBP_train_shard_0016.tar.gz",
+  "size": 1002659197
+ },
+ {
+  "path": "NBP/NBP_train_shard_0017.tar.gz",
+  "size": 1001070070
+ },
+ {
+  "path": "NBP/NBP_train_shard_0018.tar.gz",
+  "size": 1013379694
+ },
+ {
+  "path": "NBP/NBP_train_shard_0019.tar.gz",
+  "size": 1002452285
+ },
+ {
+  "path": "NBP/NBP_train_shard_0020.tar.gz",
+  "size": 1000736273
+ },
+ {
+  "path": "NBP/NBP_train_shard_0021.tar.gz",
+  "size": 1000285969
+ },
+ {
+  "path": "NBP/NBP_train_shard_0022.tar.gz",
+  "size": 1002592718
+ },
+ {
+  "path": "NBP/NBP_train_shard_0023.tar.gz",
+  "size": 1001165679
+ },
+ {
+  "path": "NBP/NBP_train_shard_0024.tar.gz",
+  "size": 1000591625
+ },
+ {
+  "path": "NBP/NBP_train_shard_0025.tar.gz",
+  "size": 1000362920
+ },
+ {
+  "path": "NBP/NBP_train_shard_0026.tar.gz",
+  "size": 1004647597
+ },
+ {
+  "path": "NBP/NBP_train_shard_0027.tar.gz",
+  "size": 1002229156
+ },
+ {
+  "path": "NBP/NBP_train_shard_0028.tar.gz",
+  "size": 1024115006
+ },
+ {
+  "path": "NBP/NBP_train_shard_0029.tar.gz",
+  "size": 1001099112
+ },
+ {
+  "path": "NBP/NBP_train_shard_0030.tar.gz",
+  "size": 1001676803
+ },
+ {
+  "path": "NBP/NBP_train_shard_0031.tar.gz",
+  "size": 1000537801
+ },
+ {
+  "path": "NBP/NBP_train_shard_0032.tar.gz",
+  "size": 979608202
+ },
+ {
+  "path": "NES/NES_metadata_test.parquet",
+  "size": 171952
+ },
+ {
+  "path": "NES/NES_metadata_test_5s.parquet",
+  "size": 432903
+ },
+ {
+  "path": "NES/NES_metadata_test_5s_old.parquet",
+  "size": 432896
+ },
+ {
+  "path": "NES/NES_metadata_train.parquet",
+  "size": 2987909
+ },
+ {
+  "path": "NES/NES_test5s_shard_0001.tar.gz",
+  "size": 1056431340
+ },
+ {
+  "path": "NES/NES_test_shard_0001.tar.gz",
+  "size": 258652176
+ },
+ {
+  "path": "NES/NES_test_shard_0002.tar.gz",
+  "size": 251983801
+ },
+ {
+  "path": "NES/NES_test_shard_0003.tar.gz",
+  "size": 254613761
+ },
+ {
+  "path": "NES/NES_test_shard_0004.tar.gz",
+  "size": 250077182
+ },
+ {
+  "path": "NES/NES_test_shard_0005.tar.gz",
+  "size": 216758424
+ },
+ {
+  "path": "NES/NES_test_shard_0006.tar.gz",
+  "size": 235532277
+ },
+ {
+  "path": "NES/NES_test_shard_0007.tar.gz",
+  "size": 211974553
+ },
+ {
+  "path": "NES/NES_test_shard_0008.tar.gz",
+  "size": 54097593
+ },
+ {
+  "path": "NES/NES_train_shard_0001.tar.gz",
+  "size": 1074927834
+ },
+ {
+  "path": "NES/NES_train_shard_0002.tar.gz",
+  "size": 1076953979
+ },
+ {
+  "path": "NES/NES_train_shard_0003.tar.gz",
+  "size": 1074076274
+ },
+ {
+  "path": "NES/NES_train_shard_0004.tar.gz",
+  "size": 1076277345
+ },
+ {
+  "path": "NES/NES_train_shard_0005.tar.gz",
+  "size": 1074824480
+ },
+ {
+  "path": "NES/NES_train_shard_0006.tar.gz",
+  "size": 1074090469
+ },
+ {
+  "path": "NES/NES_train_shard_0007.tar.gz",
+  "size": 1075811203
+ },
+ {
+  "path": "NES/NES_train_shard_0008.tar.gz",
+  "size": 1074795267
+ },
+ {
+  "path": "NES/NES_train_shard_0009.tar.gz",
+  "size": 1075124914
+ },
+ {
+  "path": "NES/NES_train_shard_0010.tar.gz",
+  "size": 1074634650
+ },
+ {
+  "path": "NES/NES_train_shard_0011.tar.gz",
+  "size": 1074571521
+ },
+ {
+  "path": "NES/NES_train_shard_0012.tar.gz",
+  "size": 961511678
+ },
+ {
+  "path": "NES/NES_train_shard_0013.tar.gz",
+  "size": 726160470
+ },
+ {
+  "path": "PER/PER_metadata_test.parquet",
+  "size": 281120
+ },
+ {
+  "path": "PER/PER_metadata_test_5s.parquet",
+  "size": 344574
+ },
+ {
+  "path": "PER/PER_metadata_train.parquet",
+  "size": 3316370
+ },
+ {
+  "path": "PER/PER_test5s_shard_0001.tar.gz",
+  "size": 634508408
+ },
+ {
+  "path": "PER/PER_test_shard_0001.tar.gz",
+  "size": 222167256
+ },
+ {
+  "path": "PER/PER_test_shard_0002.tar.gz",
+  "size": 222194659
+ },
+ {
+  "path": "PER/PER_test_shard_0003.tar.gz",
+  "size": 138761053
+ },
+ {
+  "path": "PER/PER_train_shard_0001.tar.gz",
+  "size": 1075719858
+ },
+ {
+  "path": "PER/PER_train_shard_0002.tar.gz",
+  "size": 1074100356
+ },
+ {
+  "path": "PER/PER_train_shard_0003.tar.gz",
+  "size": 1074662895
+ },
+ {
+  "path": "PER/PER_train_shard_0004.tar.gz",
+  "size": 1075870108
+ },
+ {
+  "path": "PER/PER_train_shard_0005.tar.gz",
+  "size": 1074115120
+ },
+ {
+  "path": "PER/PER_train_shard_0006.tar.gz",
+  "size": 1087088636
+ },
+ {
+  "path": "PER/PER_train_shard_0007.tar.gz",
+  "size": 1076385353
+ },
+ {
+  "path": "PER/PER_train_shard_0008.tar.gz",
+  "size": 1074656996
+ },
+ {
+  "path": "PER/PER_train_shard_0009.tar.gz",
+  "size": 1075099808
+ },
+ {
+  "path": "PER/PER_train_shard_0010.tar.gz",
+  "size": 130552984
+ },
+ {
+  "path": "PER/PER_train_shard_0011.tar.gz",
+  "size": 904518735
+ },
+ {
+  "path": "POW/POW_metadata_test.parquet",
+  "size": 549056
+ },
+ {
+  "path": "POW/POW_metadata_test_5s.parquet",
+  "size": 110956
+ },
+ {
+  "path": "POW/POW_metadata_train.parquet",
+  "size": 3051913
+ },
+ {
+  "path": "POW/POW_test5s_shard_0001.tar.gz",
+  "size": 199354984
+ },
+ {
+  "path": "POW/POW_test_shard_0001.tar.gz",
+  "size": 210613262
+ },
+ {
+  "path": "POW/POW_test_shard_0002.tar.gz",
+  "size": 216558558
+ },
+ {
+  "path": "POW/POW_test_shard_0003.tar.gz",
+  "size": 11994055
+ },
+ {
+  "path": "POW/POW_train_shard_0001.tar.gz",
+  "size": 2148503037
+ },
+ {
+  "path": "POW/POW_train_shard_0002.tar.gz",
+  "size": 2149055313
+ },
+ {
+  "path": "POW/POW_train_shard_0003.tar.gz",
+  "size": 2148690209
+ },
+ {
+  "path": "POW/POW_train_shard_0004.tar.gz",
+  "size": 2148845072
+ },
+ {
+  "path": "POW/POW_train_shard_0005.tar.gz",
+  "size": 2148509281
+ },
+ {
+  "path": "POW/POW_train_shard_0006.tar.gz",
+  "size": 2151234878
+ },
+ {
+  "path": "POW/POW_train_shard_0007.tar.gz",
+  "size": 2148584221
+ },
+ {
+  "path": "POW/POW_train_shard_0008.tar.gz",
+  "size": 416615685
+ },
+ {
+  "path": "POW/POW_train_shard_0009.tar.gz",
+  "size": 982655716
+ },
+ {
+  "path": "SNE/SNE_metadata_test.parquet",
+  "size": 445715
+ },
+ {
+  "path": "SNE/SNE_metadata_test_5s.parquet",
+  "size": 465058
+ },
+ {
+  "path": "SNE/SNE_metadata_train.parquet",
+  "size": 3706338
+ },
+ {
+  "path": "SNE/SNE_test5s_shard_0001.tar.gz",
+  "size": 972331863
+ },
+ {
+  "path": "SNE/SNE_test_shard_0001.tar.gz",
+  "size": 216607919
+ },
+ {
+  "path": "SNE/SNE_test_shard_0002.tar.gz",
+  "size": 215982199
+ },
+ {
+  "path": "SNE/SNE_test_shard_0003.tar.gz",
+  "size": 216440695
+ },
+ {
+  "path": "SNE/SNE_test_shard_0004.tar.gz",
+  "size": 215885742
+ },
+ {
+  "path": "SNE/SNE_test_shard_0005.tar.gz",
+  "size": 26958067
+ },
+ {
+  "path": "SNE/SNE_train_shard_0001.tar.gz",
+  "size": 1075243312
+ },
+ {
+  "path": "SNE/SNE_train_shard_0002.tar.gz",
+  "size": 1076584782
+ },
+ {
+  "path": "SNE/SNE_train_shard_0003.tar.gz",
+  "size": 1076383176
+ },
+ {
+  "path": "SNE/SNE_train_shard_0004.tar.gz",
+  "size": 1074055918
+ },
+ {
+  "path": "SNE/SNE_train_shard_0005.tar.gz",
+  "size": 1074962729
+ },
+ {
+  "path": "SNE/SNE_train_shard_0006.tar.gz",
+  "size": 1076527354
+ },
+ {
+  "path": "SNE/SNE_train_shard_0007.tar.gz",
+  "size": 1074221495
+ },
+ {
+  "path": "SNE/SNE_train_shard_0008.tar.gz",
+  "size": 1075491657
+ },
+ {
+  "path": "SNE/SNE_train_shard_0009.tar.gz",
+  "size": 1077729552
+ },
+ {
+  "path": "SNE/SNE_train_shard_0010.tar.gz",
+  "size": 1076546923
+ },
+ {
+  "path": "SNE/SNE_train_shard_0011.tar.gz",
+  "size": 1078299491
+ },
+ {
+  "path": "SNE/SNE_train_shard_0012.tar.gz",
+  "size": 1075859231
+ },
+ {
+  "path": "SNE/SNE_train_shard_0013.tar.gz",
+  "size": 1074660259
+ },
+ {
+  "path": "SNE/SNE_train_shard_0014.tar.gz",
+  "size": 1074536062
+ },
+ {
+  "path": "SNE/SNE_train_shard_0015.tar.gz",
+  "size": 1074796584
+ },
+ {
+  "path": "SNE/SNE_train_shard_0016.tar.gz",
+  "size": 1074907832
+ },
+ {
+  "path": "SNE/SNE_train_shard_0017.tar.gz",
+  "size": 1074863155
+ },
+ {
+  "path": "SNE/SNE_train_shard_0018.tar.gz",
+  "size": 1074640531
+ },
+ {
+  "path": "SNE/SNE_train_shard_0019.tar.gz",
+  "size": 1074933274
+ },
+ {
+  "path": "SNE/SNE_train_shard_0020.tar.gz",
+  "size": 491575987
+ },
+ {
+  "path": "SNE/SNE_train_shard_0021.tar.gz",
+  "size": 569519287
+ },
+ {
+  "path": "SSW/SSW_metadata_test.parquet",
+  "size": 968295
+ },
+ {
+  "path": "SSW/SSW_metadata_test_5s.parquet",
+  "size": 2876340
+ },
+ {
+  "path": "SSW/SSW_metadata_train.parquet",
+  "size": 5130316
+ },
+ {
+  "path": "SSW/SSW_test5s_shard_0001.tar.gz",
+  "size": 2147751052
+ },
+ {
+  "path": "SSW/SSW_test5s_shard_0002.tar.gz",
+  "size": 2148360218
+ },
+ {
+  "path": "SSW/SSW_test5s_shard_0003.tar.gz",
+  "size": 2148263960
+ },
+ {
+  "path": "SSW/SSW_test5s_shard_0004.tar.gz",
+  "size": 1983598815
+ },
+ {
+  "path": "SSW/SSW_test_shard_0001.tar.gz",
+  "size": 212818928
+ },
+ {
+  "path": "SSW/SSW_test_shard_0002.tar.gz",
+  "size": 224711403
+ },
+ {
+  "path": "SSW/SSW_test_shard_0003.tar.gz",
+  "size": 222404795
+ },
+ {
+  "path": "SSW/SSW_test_shard_0004.tar.gz",
+  "size": 213783066
+ },
+ {
+  "path": "SSW/SSW_test_shard_0005.tar.gz",
+  "size": 214339353
+ },
+ {
+  "path": "SSW/SSW_test_shard_0006.tar.gz",
+  "size": 213067919
+ },
+ {
+  "path": "SSW/SSW_test_shard_0007.tar.gz",
+  "size": 222067506
+ },
+ {
+  "path": "SSW/SSW_test_shard_0008.tar.gz",
+  "size": 225960488
+ },
+ {
+  "path": "SSW/SSW_test_shard_0009.tar.gz",
+  "size": 219351809
+ },
+ {
+  "path": "SSW/SSW_test_shard_0010.tar.gz",
+  "size": 216934765
+ },
+ {
+  "path": "SSW/SSW_test_shard_0011.tar.gz",
+  "size": 230846235
+ },
+ {
+  "path": "SSW/SSW_test_shard_0012.tar.gz",
+  "size": 219703591
+ },
+ {
+  "path": "SSW/SSW_test_shard_0013.tar.gz",
+  "size": 218640180
+ },
+ {
+  "path": "SSW/SSW_test_shard_0014.tar.gz",
+  "size": 214716408
+ },
+ {
+  "path": "SSW/SSW_test_shard_0015.tar.gz",
+  "size": 214325295
+ },
+ {
+  "path": "SSW/SSW_test_shard_0016.tar.gz",
+  "size": 224165117
+ },
+ {
+  "path": "SSW/SSW_test_shard_0017.tar.gz",
+  "size": 235388808
+ },
+ {
+  "path": "SSW/SSW_test_shard_0018.tar.gz",
+  "size": 223091436
+ },
+ {
+  "path": "SSW/SSW_test_shard_0019.tar.gz",
+  "size": 230771227
+ },
+ {
+  "path": "SSW/SSW_test_shard_0020.tar.gz",
+  "size": 221552734
+ },
+ {
+  "path": "SSW/SSW_test_shard_0021.tar.gz",
+  "size": 215735177
+ },
+ {
+  "path": "SSW/SSW_test_shard_0022.tar.gz",
+  "size": 211832648
+ },
+ {
+  "path": "SSW/SSW_test_shard_0023.tar.gz",
+  "size": 214464638
+ },
+ {
+  "path": "SSW/SSW_test_shard_0024.tar.gz",
+  "size": 214047489
+ },
+ {
+  "path": "SSW/SSW_test_shard_0025.tar.gz",
+  "size": 215152247
+ },
+ {
+  "path": "SSW/SSW_test_shard_0026.tar.gz",
+  "size": 213688719
+ },
+ {
+  "path": "SSW/SSW_test_shard_0027.tar.gz",
+  "size": 215697739
+ },
+ {
+  "path": "SSW/SSW_test_shard_0028.tar.gz",
+  "size": 217170379
+ },
+ {
+  "path": "SSW/SSW_test_shard_0029.tar.gz",
+  "size": 215564241
+ },
+ {
+  "path": "SSW/SSW_test_shard_0030.tar.gz",
+  "size": 214470198
+ },
+ {
+  "path": "SSW/SSW_test_shard_0031.tar.gz",
+  "size": 215191436
+ },
+ {
+  "path": "SSW/SSW_test_shard_0032.tar.gz",
+  "size": 221548218
+ },
+ {
+  "path": "SSW/SSW_test_shard_0033.tar.gz",
+  "size": 212674272
+ },
+ {
+  "path": "SSW/SSW_test_shard_0034.tar.gz",
+  "size": 215415393
+ },
+ {
+  "path": "SSW/SSW_test_shard_0035.tar.gz",
+  "size": 218259113
+ },
+ {
+  "path": "SSW/SSW_test_shard_0036.tar.gz",
+  "size": 136897469
+ },
+ {
+  "path": "SSW/SSW_train_shard_0001.tar.gz",
+  "size": 1074788398
+ },
+ {
+  "path": "SSW/SSW_train_shard_0002.tar.gz",
+  "size": 1074505517
+ },
+ {
+  "path": "SSW/SSW_train_shard_0003.tar.gz",
+  "size": 1073984679
+ },
+ {
+  "path": "SSW/SSW_train_shard_0004.tar.gz",
+  "size": 1075402333
+ },
+ {
+  "path": "SSW/SSW_train_shard_0005.tar.gz",
+  "size": 1087067262
+ },
+ {
+  "path": "SSW/SSW_train_shard_0006.tar.gz",
+  "size": 1074506229
+ },
+ {
+  "path": "SSW/SSW_train_shard_0007.tar.gz",
+  "size": 1074378688
+ },
+ {
+  "path": "SSW/SSW_train_shard_0008.tar.gz",
+  "size": 1075234050
+ },
+ {
+  "path": "SSW/SSW_train_shard_0009.tar.gz",
+  "size": 1078977288
+ },
+ {
+  "path": "SSW/SSW_train_shard_0010.tar.gz",
+  "size": 1074685466
+ },
+ {
+  "path": "SSW/SSW_train_shard_0011.tar.gz",
+  "size": 1075120152
+ },
+ {
+  "path": "SSW/SSW_train_shard_0012.tar.gz",
+  "size": 1074783165
+ },
+ {
+  "path": "SSW/SSW_train_shard_0013.tar.gz",
+  "size": 1074990257
+ },
+ {
+  "path": "SSW/SSW_train_shard_0014.tar.gz",
+  "size": 1075337237
+ },
+ {
+  "path": "SSW/SSW_train_shard_0015.tar.gz",
+  "size": 1076949809
+ },
+ {
+  "path": "SSW/SSW_train_shard_0016.tar.gz",
+  "size": 1074658059
+ },
+ {
+  "path": "SSW/SSW_train_shard_0017.tar.gz",
+  "size": 1074105014
+ },
+ {
+  "path": "SSW/SSW_train_shard_0018.tar.gz",
+  "size": 1074266047
+ },
+ {
+  "path": "SSW/SSW_train_shard_0019.tar.gz",
+  "size": 1101265970
+ },
+ {
+  "path": "SSW/SSW_train_shard_0020.tar.gz",
+  "size": 1074920077
+ },
+ {
+  "path": "SSW/SSW_train_shard_0021.tar.gz",
+  "size": 1074899066
+ },
+ {
+  "path": "SSW/SSW_train_shard_0022.tar.gz",
+  "size": 1075897291
+ },
+ {
+  "path": "SSW/SSW_train_shard_0023.tar.gz",
+  "size": 1074082841
+ },
+ {
+  "path": "SSW/SSW_train_shard_0024.tar.gz",
+  "size": 1076499355
+ },
+ {
+  "path": "SSW/SSW_train_shard_0025.tar.gz",
+  "size": 1076383479
+ },
+ {
+  "path": "SSW/SSW_train_shard_0026.tar.gz",
+  "size": 1074836345
+ },
+ {
+  "path": "SSW/SSW_train_shard_0027.tar.gz",
+  "size": 610268321
+ },
+ {
+  "path": "SSW/SSW_train_shard_0028.tar.gz",
+  "size": 1083018166
+ },
+ {
+  "path": "SSW/SSW_train_shard_0029.tar.gz",
+  "size": 349289403
+ },
+ {
+  "path": "UHH/UHH_metadata_test.parquet",
+  "size": 752803
+ },
+ {
+  "path": "UHH/UHH_metadata_test_5s.parquet",
+  "size": 589488
+ },
+ {
+  "path": "UHH/UHH_metadata_train.parquet",
+  "size": 793849
+ },
+ {
+  "path": "UHH/UHH_test5s_shard_0001.tar.gz",
+  "size": 1515337484
+ },
+ {
+  "path": "UHH/UHH_test_shard_0001.tar.gz",
+  "size": 211978661
+ },
+ {
+  "path": "UHH/UHH_test_shard_0002.tar.gz",
+  "size": 211884730
+ },
+ {
+  "path": "UHH/UHH_test_shard_0003.tar.gz",
+  "size": 210648813
+ },
+ {
+  "path": "UHH/UHH_test_shard_0004.tar.gz",
+  "size": 211813275
+ },
+ {
+  "path": "UHH/UHH_test_shard_0005.tar.gz",
+  "size": 210513039
+ },
+ {
+  "path": "UHH/UHH_test_shard_0006.tar.gz",
+  "size": 211399370
+ },
+ {
+  "path": "UHH/UHH_test_shard_0007.tar.gz",
+  "size": 139836246
+ },
+ {
+  "path": "UHH/UHH_train_shard_0001.tar.gz",
+  "size": 1079093931
+ },
+ {
+  "path": "UHH/UHH_train_shard_0002.tar.gz",
+  "size": 1074089334
+ },
+ {
+  "path": "UHH/UHH_train_shard_0003.tar.gz",
+  "size": 1076834413
+ },
+ {
+  "path": "UHH/UHH_train_shard_0004.tar.gz",
+  "size": 528065559
+ },
+ {
+  "path": "UHH/UHH_train_shard_0005.tar.gz",
+  "size": 117817762
+ },
+ {
+  "path": "UHH/UHH_train_shard_0008.tar.gz",
+  "size": 117817762
+ },
+ {
+  "path": "XCL/XCL_metadata.parquet",
+  "size": 99915279
+ },
+ {
+  "path": "XCL/XCL_shard_0001.tar.gz",
+  "size": 5401046636
+ },
+ {
+  "path": "XCL/XCL_shard_0002.tar.gz",
+  "size": 5369145907
+ },
+ {
+  "path": "XCL/XCL_shard_0003.tar.gz",
+  "size": 5370085681
+ },
+ {
+  "path": "XCL/XCL_shard_0004.tar.gz",
+  "size": 5369116444
+ },
+ {
+  "path": "XCL/XCL_shard_0005.tar.gz",
+  "size": 5370417880
+ },
+ {
+  "path": "XCL/XCL_shard_0006.tar.gz",
+  "size": 5369667581
+ },
+ {
+  "path": "XCL/XCL_shard_0007.tar.gz",
+  "size": 5372622766
+ },
+ {
+  "path": "XCL/XCL_shard_0008.tar.gz",
+  "size": 5369085734
+ },
+ {
+  "path": "XCL/XCL_shard_0009.tar.gz",
+  "size": 5369871162
+ },
+ {
+  "path": "XCL/XCL_shard_0010.tar.gz",
+  "size": 5368868530
+ },
+ {
+  "path": "XCL/XCL_shard_0011.tar.gz",
+  "size": 5369625753
+ },
+ {
+  "path": "XCL/XCL_shard_0012.tar.gz",
+  "size": 5371523827
+ },
+ {
+  "path": "XCL/XCL_shard_0013.tar.gz",
+  "size": 5377351724
+ },
+ {
+  "path": "XCL/XCL_shard_0014.tar.gz",
+  "size": 5369137496
+ },
+ {
+  "path": "XCL/XCL_shard_0015.tar.gz",
+  "size": 5369558390
+ },
+ {
+  "path": "XCL/XCL_shard_0016.tar.gz",
+  "size": 5369071339
+ },
+ {
+  "path": "XCL/XCL_shard_0017.tar.gz",
+  "size": 5376852701
+ },
+ {
+  "path": "XCL/XCL_shard_0018.tar.gz",
+  "size": 5369927319
+ },
+ {
+  "path": "XCL/XCL_shard_0019.tar.gz",
+  "size": 5369762326
+ },
+ {
+  "path": "XCL/XCL_shard_0020.tar.gz",
+  "size": 5369906069
+ },
+ {
+  "path": "XCL/XCL_shard_0021.tar.gz",
+  "size": 5369342128
+ },
+ {
+  "path": "XCL/XCL_shard_0022.tar.gz",
+  "size": 5369510078
+ },
+ {
+  "path": "XCL/XCL_shard_0023.tar.gz",
+  "size": 5369011437
+ },
+ {
+  "path": "XCL/XCL_shard_0024.tar.gz",
+  "size": 5371507018
+ },
+ {
+  "path": "XCL/XCL_shard_0025.tar.gz",
+  "size": 5368772330
+ },
+ {
+  "path": "XCL/XCL_shard_0026.tar.gz",
+  "size": 5371310283
+ },
+ {
+  "path": "XCL/XCL_shard_0027.tar.gz",
+  "size": 5371660361
+ },
+ {
+  "path": "XCL/XCL_shard_0028.tar.gz",
+  "size": 5369793936
+ },
+ {
+  "path": "XCL/XCL_shard_0029.tar.gz",
+  "size": 5372182447
+ },
+ {
+  "path": "XCL/XCL_shard_0030.tar.gz",
+  "size": 5370125551
+ },
+ {
+  "path": "XCL/XCL_shard_0031.tar.gz",
+  "size": 5393218485
+ },
+ {
+  "path": "XCL/XCL_shard_0032.tar.gz",
+  "size": 5372855984
+ },
+ {
+  "path": "XCL/XCL_shard_0033.tar.gz",
+  "size": 5371381217
+ },
+ {
+  "path": "XCL/XCL_shard_0034.tar.gz",
+  "size": 5369895937
+ },
+ {
+  "path": "XCL/XCL_shard_0035.tar.gz",
+  "size": 5369181446
+ },
+ {
+  "path": "XCL/XCL_shard_0036.tar.gz",
+  "size": 5370224719
+ },
+ {
+  "path": "XCL/XCL_shard_0037.tar.gz",
+  "size": 5370054208
+ },
+ {
+  "path": "XCL/XCL_shard_0038.tar.gz",
+  "size": 5369703467
+ },
+ {
+  "path": "XCL/XCL_shard_0039.tar.gz",
+  "size": 5372746439
+ },
+ {
+  "path": "XCL/XCL_shard_0040.tar.gz",
+  "size": 5369682931
+ },
+ {
+  "path": "XCL/XCL_shard_0041.tar.gz",
+  "size": 5370621411
+ },
+ {
+  "path": "XCL/XCL_shard_0042.tar.gz",
+  "size": 5370691348
+ },
+ {
+  "path": "XCL/XCL_shard_0043.tar.gz",
+  "size": 5371378170
+ },
+ {
+  "path": "XCL/XCL_shard_0044.tar.gz",
+  "size": 5371441171
+ },
+ {
+  "path": "XCL/XCL_shard_0045.tar.gz",
+  "size": 5370223357
+ },
+ {
+  "path": "XCL/XCL_shard_0046.tar.gz",
+  "size": 5376123544
+ },
+ {
+  "path": "XCL/XCL_shard_0047.tar.gz",
+  "size": 5370265130
+ },
+ {
+  "path": "XCL/XCL_shard_0048.tar.gz",
+  "size": 5376326501
+ },
+ {
+  "path": "XCL/XCL_shard_0049.tar.gz",
+  "size": 5370022061
+ },
+ {
+  "path": "XCL/XCL_shard_0050.tar.gz",
+  "size": 5369143851
+ },
+ {
+  "path": "XCL/XCL_shard_0051.tar.gz",
+  "size": 5374356066
+ },
+ {
+  "path": "XCL/XCL_shard_0052.tar.gz",
+  "size": 5369055592
+ },
+ {
+  "path": "XCL/XCL_shard_0053.tar.gz",
+  "size": 5372915087
+ },
+ {
+  "path": "XCL/XCL_shard_0054.tar.gz",
+  "size": 5383062795
+ },
+ {
+  "path": "XCL/XCL_shard_0055.tar.gz",
+  "size": 5369858788
+ },
+ {
+  "path": "XCL/XCL_shard_0056.tar.gz",
+  "size": 5372978900
+ },
+ {
+  "path": "XCL/XCL_shard_0057.tar.gz",
+  "size": 5369792661
+ },
+ {
+  "path": "XCL/XCL_shard_0058.tar.gz",
+  "size": 5369654439
+ },
+ {
+  "path": "XCL/XCL_shard_0059.tar.gz",
+  "size": 5371968993
+ },
+ {
+  "path": "XCL/XCL_shard_0060.tar.gz",
+  "size": 5377149510
+ },
+ {
+  "path": "XCL/XCL_shard_0061.tar.gz",
+  "size": 5369126758
+ },
+ {
+  "path": "XCL/XCL_shard_0062.tar.gz",
+  "size": 5369730911
+ },
+ {
+  "path": "XCL/XCL_shard_0063.tar.gz",
+  "size": 5380604437
+ },
+ {
+  "path": "XCL/XCL_shard_0064.tar.gz",
+  "size": 5369557162
+ },
+ {
+  "path": "XCL/XCL_shard_0065.tar.gz",
+  "size": 5428066144
+ },
+ {
+  "path": "XCL/XCL_shard_0066.tar.gz",
+  "size": 5374923266
+ },
+ {
+  "path": "XCL/XCL_shard_0067.tar.gz",
+  "size": 5369772872
+ },
+ {
+  "path": "XCL/XCL_shard_0068.tar.gz",
+  "size": 5369160438
+ },
+ {
+  "path": "XCL/XCL_shard_0069.tar.gz",
+  "size": 5370353382
+ },
+ {
+  "path": "XCL/XCL_shard_0070.tar.gz",
+  "size": 5369620131
+ },
+ {
+  "path": "XCL/XCL_shard_0071.tar.gz",
+  "size": 5370275324
+ },
+ {
+  "path": "XCL/XCL_shard_0072.tar.gz",
+  "size": 5371728147
+ },
+ {
+  "path": "XCL/XCL_shard_0073.tar.gz",
+  "size": 5370560886
+ },
+ {
+  "path": "XCL/XCL_shard_0074.tar.gz",
+  "size": 5370630290
+ },
+ {
+  "path": "XCL/XCL_shard_0075.tar.gz",
+  "size": 5370158114
+ },
+ {
+  "path": "XCL/XCL_shard_0076.tar.gz",
+  "size": 5369358978
+ },
+ {
+  "path": "XCL/XCL_shard_0077.tar.gz",
+  "size": 5437991775
+ },
+ {
+  "path": "XCL/XCL_shard_0078.tar.gz",
+  "size": 5370412254
+ },
+ {
+  "path": "XCL/XCL_shard_0079.tar.gz",
+  "size": 5421120671
+ },
+ {
+  "path": "XCL/XCL_shard_0080.tar.gz",
+  "size": 5375749936
+ },
+ {
+  "path": "XCL/XCL_shard_0081.tar.gz",
+  "size": 5370141423
+ },
+ {
+  "path": "XCL/XCL_shard_0082.tar.gz",
+  "size": 5375427353
+ },
+ {
+  "path": "XCL/XCL_shard_0083.tar.gz",
+  "size": 5376488950
+ },
+ {
+  "path": "XCL/XCL_shard_0084.tar.gz",
+  "size": 5370838274
+ },
+ {
+  "path": "XCL/XCL_shard_0085.tar.gz",
+  "size": 5370353351
+ },
+ {
+  "path": "XCL/XCL_shard_0086.tar.gz",
+  "size": 5370073942
+ },
+ {
+  "path": "XCL/XCL_shard_0087.tar.gz",
+  "size": 5369216638
+ },
+ {
+  "path": "XCL/XCL_shard_0088.tar.gz",
+  "size": 5369603175
+ },
+ {
+  "path": "XCL/XCL_shard_0089.tar.gz",
+  "size": 5373148612
+ },
+ {
+  "path": "XCL/XCL_shard_0090.tar.gz",
+  "size": 5373170614
+ },
+ {
+  "path": "XCL/XCL_shard_0091.tar.gz",
+  "size": 1729045560
+ },
+ {
+  "path": "XCL/XCL_shard_0092.tar.gz",
+  "size": 5525282147
+ },
+ {
+  "path": "XCL/XCL_shard_0093.tar.gz",
+  "size": 5402474163
+ },
+ {
+  "path": "XCL/XCL_shard_0094.tar.gz",
+  "size": 5565702964
+ },
+ {
+  "path": "XCL/XCL_shard_0095.tar.gz",
+  "size": 5597218870
+ },
+ {
+  "path": "XCL/XCL_shard_0096.tar.gz",
+  "size": 5581963721
+ },
+ {
+  "path": "XCL/XCL_shard_0097.tar.gz",
+  "size": 5401176242
+ },
+ {
+  "path": "XCL/XCL_shard_0098.tar.gz",
+  "size": 1940454647
+ },
+ {
+  "path": "XCM/XCM_metadata.parquet",
+  "size": 16688329
+ },
+ {
+  "path": "XCM/XCM_shard_0001.tar.gz",
+  "size": 525646094
+ },
+ {
+  "path": "XCM/XCM_shard_0002.tar.gz",
+  "size": 526807957
+ },
+ {
+  "path": "XCM/XCM_shard_0003.tar.gz",
+  "size": 526135413
+ },
+ {
+  "path": "XCM/XCM_shard_0004.tar.gz",
+  "size": 525542171
+ },
+ {
+  "path": "XCM/XCM_shard_0005.tar.gz",
+  "size": 528334631
+ },
+ {
+  "path": "XCM/XCM_shard_0006.tar.gz",
+  "size": 525102371
+ },
+ {
+  "path": "XCM/XCM_shard_0007.tar.gz",
+  "size": 525617834
+ },
+ {
+  "path": "XCM/XCM_shard_0008.tar.gz",
+  "size": 527174289
+ },
+ {
+  "path": "XCM/XCM_shard_0009.tar.gz",
+  "size": 530981117
+ },
+ {
+  "path": "XCM/XCM_shard_0010.tar.gz",
+  "size": 546104436
+ },
+ {
+  "path": "XCM/XCM_shard_0011.tar.gz",
+  "size": 526479187
+ },
+ {
+  "path": "XCM/XCM_shard_0012.tar.gz",
+  "size": 526166628
+ },
+ {
+  "path": "XCM/XCM_shard_0013.tar.gz",
+  "size": 525087454
+ },
+ {
+  "path": "XCM/XCM_shard_0014.tar.gz",
+  "size": 537216786
+ },
+ {
+  "path": "XCM/XCM_shard_0015.tar.gz",
+  "size": 525376283
+ },
+ {
+  "path": "XCM/XCM_shard_0016.tar.gz",
+  "size": 527163444
+ },
+ {
+  "path": "XCM/XCM_shard_0017.tar.gz",
+  "size": 530250138
+ },
+ {
+  "path": "XCM/XCM_shard_0018.tar.gz",
+  "size": 525901569
+ },
+ {
+  "path": "XCM/XCM_shard_0019.tar.gz",
+  "size": 608951456
+ },
+ {
+  "path": "XCM/XCM_shard_0020.tar.gz",
+  "size": 525416966
+ },
+ {
+  "path": "XCM/XCM_shard_0021.tar.gz",
+  "size": 529235199
+ },
+ {
+  "path": "XCM/XCM_shard_0022.tar.gz",
+  "size": 525830549
+ },
+ {
+  "path": "XCM/XCM_shard_0023.tar.gz",
+  "size": 524957255
+ },
+ {
+  "path": "XCM/XCM_shard_0024.tar.gz",
+  "size": 525061640
+ },
+ {
+  "path": "XCM/XCM_shard_0025.tar.gz",
+  "size": 525281733
+ },
+ {
+  "path": "XCM/XCM_shard_0026.tar.gz",
+  "size": 555034003
+ },
+ {
+  "path": "XCM/XCM_shard_0027.tar.gz",
+  "size": 525071199
+ },
+ {
+  "path": "XCM/XCM_shard_0028.tar.gz",
+  "size": 525297838
+ },
+ {
+  "path": "XCM/XCM_shard_0029.tar.gz",
+  "size": 525921882
+ },
+ {
+  "path": "XCM/XCM_shard_0030.tar.gz",
+  "size": 526641206
+ },
+ {
+  "path": "XCM/XCM_shard_0031.tar.gz",
+  "size": 525400089
+ },
+ {
+  "path": "XCM/XCM_shard_0032.tar.gz",
+  "size": 524852972
+ },
+ {
+  "path": "XCM/XCM_shard_0033.tar.gz",
+  "size": 525539598
+ },
+ {
+  "path": "XCM/XCM_shard_0034.tar.gz",
+  "size": 557442861
+ },
+ {
+  "path": "XCM/XCM_shard_0035.tar.gz",
+  "size": 578367377
+ },
+ {
+  "path": "XCM/XCM_shard_0036.tar.gz",
+  "size": 525345332
+ },
+ {
+  "path": "XCM/XCM_shard_0037.tar.gz",
+  "size": 526891014
+ },
+ {
+  "path": "XCM/XCM_shard_0038.tar.gz",
+  "size": 525061116
+ },
+ {
+  "path": "XCM/XCM_shard_0039.tar.gz",
+  "size": 525577394
+ },
+ {
+  "path": "XCM/XCM_shard_0040.tar.gz",
+  "size": 530739199
+ },
+ {
+  "path": "XCM/XCM_shard_0041.tar.gz",
+  "size": 525830952
+ },
+ {
+  "path": "XCM/XCM_shard_0042.tar.gz",
+  "size": 526640244
+ },
+ {
+  "path": "XCM/XCM_shard_0043.tar.gz",
+  "size": 524942674
+ },
+ {
+  "path": "XCM/XCM_shard_0044.tar.gz",
+  "size": 526968943
+ },
+ {
+  "path": "XCM/XCM_shard_0045.tar.gz",
+  "size": 524840259
+ },
+ {
+  "path": "XCM/XCM_shard_0046.tar.gz",
+  "size": 525267607
+ },
+ {
+  "path": "XCM/XCM_shard_0047.tar.gz",
+  "size": 528524573
+ },
+ {
+  "path": "XCM/XCM_shard_0048.tar.gz",
+  "size": 527514136
+ },
+ {
+  "path": "XCM/XCM_shard_0049.tar.gz",
+  "size": 526980768
+ },
+ {
+  "path": "XCM/XCM_shard_0050.tar.gz",
+  "size": 531694003
+ },
+ {
+  "path": "XCM/XCM_shard_0051.tar.gz",
+  "size": 527258018
+ },
+ {
+  "path": "XCM/XCM_shard_0052.tar.gz",
+  "size": 525557207
+ },
+ {
+  "path": "XCM/XCM_shard_0053.tar.gz",
+  "size": 525789277
+ },
+ {
+  "path": "XCM/XCM_shard_0054.tar.gz",
+  "size": 525914748
+ },
+ {
+  "path": "XCM/XCM_shard_0055.tar.gz",
+  "size": 525498271
+ },
+ {
+  "path": "XCM/XCM_shard_0056.tar.gz",
+  "size": 525982078
+ },
+ {
+  "path": "XCM/XCM_shard_0057.tar.gz",
+  "size": 525245742
+ },
+ {
+  "path": "XCM/XCM_shard_0058.tar.gz",
+  "size": 529358084
+ },
+ {
+  "path": "XCM/XCM_shard_0059.tar.gz",
+  "size": 529070890
+ },
+ {
+  "path": "XCM/XCM_shard_0060.tar.gz",
+  "size": 527200406
+ },
+ {
+  "path": "XCM/XCM_shard_0061.tar.gz",
+  "size": 542907073
+ },
+ {
+  "path": "XCM/XCM_shard_0062.tar.gz",
+  "size": 527147890
+ },
+ {
+  "path": "XCM/XCM_shard_0063.tar.gz",
+  "size": 528839683
+ },
+ {
+  "path": "XCM/XCM_shard_0064.tar.gz",
+  "size": 526884262
+ },
+ {
+  "path": "XCM/XCM_shard_0065.tar.gz",
+  "size": 525429923
+ },
+ {
+  "path": "XCM/XCM_shard_0066.tar.gz",
+  "size": 527946999
+ },
+ {
+  "path": "XCM/XCM_shard_0067.tar.gz",
+  "size": 529601685
+ },
+ {
+  "path": "XCM/XCM_shard_0068.tar.gz",
+  "size": 525294429
+ },
+ {
+  "path": "XCM/XCM_shard_0069.tar.gz",
+  "size": 526461907
+ },
+ {
+  "path": "XCM/XCM_shard_0070.tar.gz",
+  "size": 525205115
+ },
+ {
+  "path": "XCM/XCM_shard_0071.tar.gz",
+  "size": 525770701
+ },
+ {
+  "path": "XCM/XCM_shard_0072.tar.gz",
+  "size": 526465200
+ },
+ {
+  "path": "XCM/XCM_shard_0073.tar.gz",
+  "size": 526582655
+ },
+ {
+  "path": "XCM/XCM_shard_0074.tar.gz",
+  "size": 526007260
+ },
+ {
+  "path": "XCM/XCM_shard_0075.tar.gz",
+  "size": 524754528
+ },
+ {
+  "path": "XCM/XCM_shard_0076.tar.gz",
+  "size": 527873423
+ },
+ {
+  "path": "XCM/XCM_shard_0077.tar.gz",
+  "size": 533012394
+ },
+ {
+  "path": "XCM/XCM_shard_0078.tar.gz",
+  "size": 524509387
+ },
+ {
+  "path": "XCM/XCM_shard_0079.tar.gz",
+  "size": 525357397
+ },
+ {
+  "path": "XCM/XCM_shard_0080.tar.gz",
+  "size": 525211318
+ },
+ {
+  "path": "XCM/XCM_shard_0081.tar.gz",
+  "size": 525695805
+ },
+ {
+  "path": "XCM/XCM_shard_0082.tar.gz",
+  "size": 525329276
+ },
+ {
+  "path": "XCM/XCM_shard_0083.tar.gz",
+  "size": 530398920
+ },
+ {
+  "path": "XCM/XCM_shard_0084.tar.gz",
+  "size": 525030322
+ },
+ {
+  "path": "XCM/XCM_shard_0085.tar.gz",
+  "size": 526032441
+ },
+ {
+  "path": "XCM/XCM_shard_0086.tar.gz",
+  "size": 526075892
+ },
+ {
+  "path": "XCM/XCM_shard_0087.tar.gz",
+  "size": 524985330
+ },
+ {
+  "path": "XCM/XCM_shard_0088.tar.gz",
+  "size": 525323409
+ },
+ {
+  "path": "XCM/XCM_shard_0089.tar.gz",
+  "size": 530360619
+ },
+ {
+  "path": "XCM/XCM_shard_0090.tar.gz",
+  "size": 524548060
+ },
+ {
+  "path": "XCM/XCM_shard_0091.tar.gz",
+  "size": 524387256
+ },
+ {
+  "path": "XCM/XCM_shard_0092.tar.gz",
+  "size": 524520728
+ },
+ {
+  "path": "XCM/XCM_shard_0093.tar.gz",
+  "size": 525167286
+ },
+ {
+  "path": "XCM/XCM_shard_0094.tar.gz",
+  "size": 526225649
+ },
+ {
+  "path": "XCM/XCM_shard_0095.tar.gz",
+  "size": 525310453
+ },
+ {
+  "path": "XCM/XCM_shard_0096.tar.gz",
+  "size": 527187695
+ },
+ {
+  "path": "XCM/XCM_shard_0097.tar.gz",
+  "size": 526243784
+ },
+ {
+  "path": "XCM/XCM_shard_0098.tar.gz",
+  "size": 526511673
+ },
+ {
+  "path": "XCM/XCM_shard_0099.tar.gz",
+  "size": 526155212
+ },
+ {
+  "path": "XCM/XCM_shard_0100.tar.gz",
+  "size": 524470604
+ },
+ {
+  "path": "XCM/XCM_shard_0101.tar.gz",
+  "size": 528632777
+ },
+ {
+  "path": "XCM/XCM_shard_0102.tar.gz",
+  "size": 525847100
+ },
+ {
+  "path": "XCM/XCM_shard_0103.tar.gz",
+  "size": 527265934
+ },
+ {
+  "path": "XCM/XCM_shard_0104.tar.gz",
+  "size": 524972595
+ },
+ {
+  "path": "XCM/XCM_shard_0105.tar.gz",
+  "size": 525816286
+ },
+ {
+  "path": "XCM/XCM_shard_0106.tar.gz",
+  "size": 525786413
+ },
+ {
+  "path": "XCM/XCM_shard_0107.tar.gz",
+  "size": 527316835
+ },
+ {
+  "path": "XCM/XCM_shard_0108.tar.gz",
+  "size": 525133687
+ },
+ {
+  "path": "XCM/XCM_shard_0109.tar.gz",
+  "size": 525866207
+ },
+ {
+  "path": "XCM/XCM_shard_0110.tar.gz",
+  "size": 525855666
+ },
+ {
+  "path": "XCM/XCM_shard_0111.tar.gz",
+  "size": 530821387
+ },
+ {
+  "path": "XCM/XCM_shard_0112.tar.gz",
+  "size": 528032857
+ },
+ {
+  "path": "XCM/XCM_shard_0113.tar.gz",
+  "size": 527198082
+ },
+ {
+  "path": "XCM/XCM_shard_0114.tar.gz",
+  "size": 525045192
+ },
+ {
+  "path": "XCM/XCM_shard_0115.tar.gz",
+  "size": 528116220
+ },
+ {
+  "path": "XCM/XCM_shard_0116.tar.gz",
+  "size": 526692232
+ },
+ {
+  "path": "XCM/XCM_shard_0117.tar.gz",
+  "size": 525374367
+ },
+ {
+  "path": "XCM/XCM_shard_0118.tar.gz",
+  "size": 527374628
+ },
+ {
+  "path": "XCM/XCM_shard_0119.tar.gz",
+  "size": 525111906
+ },
+ {
+  "path": "XCM/XCM_shard_0120.tar.gz",
+  "size": 526448259
+ },
+ {
+  "path": "XCM/XCM_shard_0121.tar.gz",
+  "size": 525284854
+ },
+ {
+  "path": "XCM/XCM_shard_0122.tar.gz",
+  "size": 525215140
+ },
+ {
+  "path": "XCM/XCM_shard_0123.tar.gz",
+  "size": 525023442
+ },
+ {
+  "path": "XCM/XCM_shard_0124.tar.gz",
+  "size": 525277369
+ },
+ {
+  "path": "XCM/XCM_shard_0125.tar.gz",
+  "size": 525097429
+ },
+ {
+  "path": "XCM/XCM_shard_0126.tar.gz",
+  "size": 525292676
+ },
+ {
+  "path": "XCM/XCM_shard_0127.tar.gz",
+  "size": 527328837
+ },
+ {
+  "path": "XCM/XCM_shard_0128.tar.gz",
+  "size": 525798849
+ },
+ {
+  "path": "XCM/XCM_shard_0129.tar.gz",
+  "size": 525021394
+ },
+ {
+  "path": "XCM/XCM_shard_0130.tar.gz",
+  "size": 525078878
+ },
+ {
+  "path": "XCM/XCM_shard_0131.tar.gz",
+  "size": 525976013
+ },
+ {
+  "path": "XCM/XCM_shard_0132.tar.gz",
+  "size": 525024003
+ },
+ {
+  "path": "XCM/XCM_shard_0133.tar.gz",
+  "size": 525357520
+ },
+ {
+  "path": "XCM/XCM_shard_0134.tar.gz",
+  "size": 526716222
+ },
+ {
+  "path": "XCM/XCM_shard_0135.tar.gz",
+  "size": 530018610
+ },
+ {
+  "path": "XCM/XCM_shard_0136.tar.gz",
+  "size": 525637193
+ },
+ {
+  "path": "XCM/XCM_shard_0137.tar.gz",
+  "size": 524620354
+ },
+ {
+  "path": "XCM/XCM_shard_0138.tar.gz",
+  "size": 526807304
+ },
+ {
+  "path": "XCM/XCM_shard_0139.tar.gz",
+  "size": 526220961
+ },
+ {
+  "path": "XCM/XCM_shard_0140.tar.gz",
+  "size": 525665935
+ },
+ {
+  "path": "XCM/XCM_shard_0141.tar.gz",
+  "size": 525893453
+ },
+ {
+  "path": "XCM/XCM_shard_0142.tar.gz",
+  "size": 525808233
+ },
+ {
+  "path": "XCM/XCM_shard_0143.tar.gz",
+  "size": 525889862
+ },
+ {
+  "path": "XCM/XCM_shard_0144.tar.gz",
+  "size": 527278488
+ },
+ {
+  "path": "XCM/XCM_shard_0145.tar.gz",
+  "size": 525572597
+ },
+ {
+  "path": "XCM/XCM_shard_0146.tar.gz",
+  "size": 525466797
+ },
+ {
+  "path": "XCM/XCM_shard_0147.tar.gz",
+  "size": 528461150
+ },
+ {
+  "path": "XCM/XCM_shard_0148.tar.gz",
+  "size": 524933775
+ },
+ {
+  "path": "XCM/XCM_shard_0149.tar.gz",
+  "size": 525169125
+ },
+ {
+  "path": "XCM/XCM_shard_0150.tar.gz",
+  "size": 525031187
+ },
+ {
+  "path": "XCM/XCM_shard_0151.tar.gz",
+  "size": 527105711
+ },
+ {
+  "path": "XCM/XCM_shard_0152.tar.gz",
+  "size": 525927596
+ },
+ {
+  "path": "XCM/XCM_shard_0153.tar.gz",
+  "size": 528212412
+ },
+ {
+  "path": "XCM/XCM_shard_0154.tar.gz",
+  "size": 529113880
+ },
+ {
+  "path": "XCM/XCM_shard_0155.tar.gz",
+  "size": 527774588
+ },
+ {
+  "path": "XCM/XCM_shard_0156.tar.gz",
+  "size": 525178346
+ },
+ {
+  "path": "XCM/XCM_shard_0157.tar.gz",
+  "size": 324031727
+ },
+ {
+  "path": "XCM/XCM_shard_0158.tar.gz",
+  "size": 531786184
+ },
+ {
+  "path": "XCM/XCM_shard_0159.tar.gz",
+  "size": 558971056
+ },
+ {
+  "path": "XCM/XCM_shard_0160.tar.gz",
+  "size": 526146795
+ },
+ {
+  "path": "XCM/XCM_shard_0161.tar.gz",
+  "size": 526549412
+ },
+ {
+  "path": "XCM/XCM_shard_0162.tar.gz",
+  "size": 529662875
+ },
+ {
+  "path": "XCM/XCM_shard_0163.tar.gz",
+  "size": 535753530
+ },
+ {
+  "path": "XCM/XCM_shard_0164.tar.gz",
+  "size": 528006842
+ },
+ {
+  "path": "XCM/XCM_shard_0165.tar.gz",
+  "size": 531947072
+ },
+ {
+  "path": "XCM/XCM_shard_0166.tar.gz",
+  "size": 526405837
+ },
+ {
+  "path": "XCM/XCM_shard_0167.tar.gz",
+  "size": 530912145
+ },
+ {
+  "path": "XCM/XCM_shard_0168.tar.gz",
+  "size": 529762597
+ },
+ {
+  "path": "XCM/XCM_shard_0169.tar.gz",
+  "size": 528093898
+ },
+ {
+  "path": "XCM/XCM_shard_0170.tar.gz",
+  "size": 526956519
+ },
+ {
+  "path": "XCM/XCM_shard_0171.tar.gz",
+  "size": 529702826
+ },
+ {
+  "path": "XCM/XCM_shard_0172.tar.gz",
+  "size": 529091437
+ },
+ {
+  "path": "XCM/XCM_shard_0173.tar.gz",
+  "size": 606606298
+ },
+ {
+  "path": "XCM/XCM_shard_0174.tar.gz",
+  "size": 569264238
+ },
+ {
+  "path": "XCM/XCM_shard_0175.tar.gz",
+  "size": 525717117
+ },
+ {
+  "path": "XCM/XCM_shard_0176.tar.gz",
+  "size": 528745347
+ },
+ {
+  "path": "XCM/XCM_shard_0177.tar.gz",
+  "size": 526308267
+ },
+ {
+  "path": "XCM/XCM_shard_0178.tar.gz",
+  "size": 531319947
+ },
+ {
+  "path": "XCM/XCM_shard_0179.tar.gz",
+  "size": 527351583
+ },
+ {
+  "path": "XCM/XCM_shard_0180.tar.gz",
+  "size": 527556000
+ },
+ {
+  "path": "XCM/XCM_shard_0181.tar.gz",
+  "size": 532297487
+ },
+ {
+  "path": "XCM/XCM_shard_0182.tar.gz",
+  "size": 357812638
+ },
+ {
+  "path": "dcase18/dcase18_metadata.parquet",
+  "size": 426865
+ },
+ {
+  "path": "dcase18/dcase18_shard_0001.tar.gz",
+  "size": 5000828665
+ },
+ {
+  "path": "dcase18/dcase18_shard_0002.tar.gz",
+  "size": 3272936172
+ }
+]

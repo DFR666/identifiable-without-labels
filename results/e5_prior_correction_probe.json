@@ -1,0 +1,72 @@
+{
+ "prior_tv": 0.5452,
+ "bbse_mae": 0.0122,
+ "bbse_pearson": 0.9183,
+ "bbse_sum": 3.222,
+ "true_sum": 2.704,
+ "methods": {
+  "raw_0.5": {
+   "macro_f1": 0.211,
+   "micro_f1": 0.3556,
+   "macro_recall": 0.1512,
+   "macro_fnr": 0.8488,
+   "macro_fpr": 0.0005,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 0.654
+  },
+  "source_tuned": {
+   "macro_f1": 0.2787,
+   "micro_f1": 0.4668,
+   "macro_recall": 0.4075,
+   "macro_fnr": 0.5925,
+   "macro_fpr": 0.0182,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 3.655
+  },
+  "prior_corrected_0.5": {
+   "macro_f1": 0.2692,
+   "micro_f1": 0.5089,
+   "macro_recall": 0.247,
+   "macro_fnr": 0.753,
+   "macro_fpr": 0.0118,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 2.489
+  },
+  "prior_corrected_source_tuned": {
+   "macro_f1": 0.2111,
+   "micro_f1": 0.312,
+   "macro_recall": 0.482,
+   "macro_fnr": 0.518,
+   "macro_fpr": 0.0674,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 9.919
+  },
+  "oracle_prior_0.5": {
+   "macro_f1": 0.22,
+   "micro_f1": 0.5249,
+   "macro_recall": 0.1905,
+   "macro_fnr": 0.8095,
+   "macro_fpr": 0.0111,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 2.406
+  },
+  "oracle_target_tuned": {
+   "macro_f1": 0.4031,
+   "micro_f1": 0.5451,
+   "macro_recall": 0.3716,
+   "macro_fnr": 0.6284,
+   "macro_fpr": 0.0094,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 2.467
+  },
+  "prior_corrected_oracle_target_tuned": {
+   "macro_f1": 0.3754,
+   "micro_f1": 0.5476,
+   "macro_recall": 0.3382,
+   "macro_fnr": 0.6618,
+   "macro_fpr": 0.009,
+   "macro_pr_auc": 0.3709,
+   "pred_labels_per_clip": 2.41
+  }
+ }
+}
