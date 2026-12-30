@@ -5,7 +5,7 @@ the scripts in `scripts/` (zero-shot inference on CPU with ONNX Runtime). The pi
 read them from `outputs/` with the relative paths shown below.
 
 The directory contains the complete BirdSet and Xeno-canto score tables, including clip
-embeddings and logits (about 1.7 GB). Two files exceed GitHub's 100 MB file limit and are stored
+embeddings and logits (about 1.9 GB). Two files exceed GitHub's 100 MB file limit and are stored
 in parts: `e1a_test_emb.npz` (346 MB, four parts) and `e1b_train_birdnet.npz` (233 MB, three
 parts). Reassemble them with `python scores/join_parts.py` (see below).
 
