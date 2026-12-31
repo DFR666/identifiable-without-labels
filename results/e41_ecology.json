@@ -1,0 +1,183 @@
+{
+ "turnover": {
+  "WUS/birdnet": {
+   "r_evening": 0.9616,
+   "rho_delta": 0.9353,
+   "r_delta": 0.9306,
+   "sign_acc_top_quarter": 1.0,
+   "tv_delta": 0.225,
+   "n_top": 7,
+   "gated": true
+  },
+  "WUS/birdnetplus": {
+   "r_evening": 0.9683,
+   "rho_delta": 0.8767,
+   "r_delta": 0.9731,
+   "sign_acc_top_quarter": 1.0,
+   "tv_delta": 0.368,
+   "n_top": 7,
+   "gated": true
+  },
+  "WUS/perch": {
+   "r_evening": 0.7929,
+   "rho_delta": 0.793,
+   "r_delta": 0.9097,
+   "sign_acc_top_quarter": 1.0,
+   "tv_delta": 0.597,
+   "n_top": 7,
+   "gated": false
+  }
+ },
+ "indices": {
+  "PER/birdnet": {
+   "H_true": 3.72,
+   "H_agme": 3.665,
+   "H_err": -0.054,
+   "rich_true": 2.68,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.374,
+   "gated": true
+  },
+  "PER/perch": {
+   "H_true": 3.718,
+   "H_agme": 4.588,
+   "H_err": 0.869,
+   "rich_true": 2.67,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.374,
+   "gated": true
+  },
+  "NES/birdnet": {
+   "H_true": 3.359,
+   "H_agme": 3.114,
+   "H_err": -0.245,
+   "rich_true": 1.16,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.865,
+   "gated": true
+  },
+  "NES/perch": {
+   "H_true": 3.353,
+   "H_agme": 3.687,
+   "H_err": 0.334,
+   "rich_true": 1.17,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.856,
+   "gated": false
+  },
+  "UHH/birdnet": {
+   "H_true": 2.194,
+   "H_agme": 1.957,
+   "H_err": -0.237,
+   "rich_true": 1.48,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.675,
+   "gated": true
+  },
+  "UHH/perch": {
+   "H_true": 2.194,
+   "H_agme": 2.878,
+   "H_err": 0.684,
+   "rich_true": 1.48,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.675,
+   "gated": true
+  },
+  "HSN/birdnet": {
+   "H_true": 1.802,
+   "H_agme": 1.763,
+   "H_err": -0.04,
+   "rich_true": 1.16,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.86,
+   "gated": true
+  },
+  "HSN/perch": {
+   "H_true": 1.802,
+   "H_agme": 2.259,
+   "H_err": 0.456,
+   "rich_true": 1.16,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.86,
+   "gated": false
+  },
+  "CEB/birdnet": {
+   "H_true": 2.894,
+   "H_agme": 2.916,
+   "H_err": 0.022,
+   "rich_true": 2.7,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.37,
+   "gated": true
+  },
+  "CEB/perch": {
+   "H_true": 2.894,
+   "H_agme": 3.784,
+   "H_err": 0.89,
+   "rich_true": 2.7,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.37,
+   "gated": true
+  },
+  "CEB/birdnetplus": {
+   "H_true": 2.894,
+   "H_agme": 2.946,
+   "H_err": 0.052,
+   "rich_true": 2.7,
+   "rich_agme": 1.0,
+   "mass_ratio": 0.37,
+   "gated": true
+  },
+  "XCM/birdnet": {
+   "H_true": 2.938,
+   "H_agme": 2.916,
+   "H_err": -0.022,
+   "rich_true": 1.0,
+   "rich_agme": 1.0,
+   "mass_ratio": 1.0,
+   "gated": false
+  },
+  "XCM/perch": {
+   "H_true": 2.938,
+   "H_agme": 2.937,
+   "H_err": -0.001,
+   "rich_true": 1.0,
+   "rich_agme": 1.0,
+   "mass_ratio": 1.0,
+   "gated": false
+  },
+  "WUS/birdnet": {
+   "H_true": 2.471,
+   "H_agme": 2.665,
+   "H_err": 0.194,
+   "rich_true": 0.65,
+   "rich_agme": 1.0,
+   "mass_ratio": 1.544,
+   "gated": true
+  },
+  "WUS/birdnetplus": {
+   "H_true": 2.471,
+   "H_agme": 2.841,
+   "H_err": 0.371,
+   "rich_true": 0.65,
+   "rich_agme": 1.0,
+   "mass_ratio": 1.544,
+   "gated": true
+  },
+  "WUS/perch": {
+   "H_true": 2.471,
+   "H_agme": 2.922,
+   "H_err": 0.451,
+   "rich_true": 0.65,
+   "rich_agme": 1.0,
+   "mass_ratio": 1.544,
+   "gated": false
+  }
+ },
+ "summary": {
+  "H_abs_err_mean": 0.308,
+  "H_abs_err_max": 0.89,
+  "turnover_rho_mean": 0.868,
+  "turnover_sign_mean": 1.0
+ }
+}
