@@ -1,0 +1,59 @@
+{
+ "CEB": {
+  "mean_sig": 0.414,
+  "mean_cs": 0.502,
+  "acc_sig": {
+   "acc_r": 0.0,
+   "agme_r": 0.452,
+   "gated": true
+  },
+  "acc_cs": {
+   "acc_r": 0.164,
+   "agme_r": 0.251,
+   "gated": true
+  },
+  "acc_q999": {
+   "acc_r": 0.164,
+   "agme_r": 0.251,
+   "gated": true
+  }
+ },
+ "WUS": {
+  "mean_sig": 0.314,
+  "mean_cs": 0.416,
+  "acc_sig": {
+   "acc_r": -0.081,
+   "agme_r": -0.038,
+   "gated": false
+  },
+  "acc_cs": {
+   "acc_r": 0.29,
+   "agme_r": 0.351,
+   "gated": false
+  },
+  "acc_q999": {
+   "acc_r": 0.29,
+   "agme_r": 0.351,
+   "gated": false
+  }
+ },
+ "Kenya": {
+  "mean_sig": 0.369,
+  "mean_cs": 0.406,
+  "acc_sig": {
+   "acc_r": -0.032,
+   "agme_r": 0.251,
+   "gated": true
+  },
+  "acc_cs": {
+   "acc_r": 0.27,
+   "agme_r": 0.317,
+   "gated": false
+  },
+  "acc_q999": {
+   "acc_r": 0.27,
+   "agme_r": 0.317,
+   "gated": false
+  }
+ }
+}

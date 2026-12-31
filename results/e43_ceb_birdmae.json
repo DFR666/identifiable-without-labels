@@ -1,0 +1,65 @@
+{
+ "cell": "CEB/birdmae",
+ "K": 55,
+ "n_target": 5292,
+ "true_mass": 2.704,
+ "estimators": {
+  "source_prior": 0.0298,
+  "mean_sig": 0.4141,
+  "mean_cs": 0.5019,
+  "anchor": 0.8204,
+  "top3": 0.6283,
+  "bbse_sig": 0.6935,
+  "bbse_cs": 0.7245,
+  "acc_cs": 0.1644,
+  "agme": 0.2514
+ },
+ "gate": {
+  "sigmoid": {
+   "source_neg_mean_prob": 0.1696,
+   "source_sep_mean": 0.4619,
+   "target_pred_labels_at_0.5": 0.639,
+   "source_true_labels_per_clip": 1.0,
+   "saturation_index_lf": 0.639,
+   "target_mean_prob": 0.2478,
+   "accept": false
+  },
+  "clip_softmax": {
+   "source_neg_mean_prob": 0.0146,
+   "source_sep_mean": 0.1999,
+   "target_pred_labels_at_0.5": 0.001,
+   "source_true_labels_per_clip": 1.0,
+   "saturation_index_lf": 0.001,
+   "target_mean_prob": 0.0182,
+   "accept": true
+  }
+ },
+ "accepted": [
+  "clip_softmax"
+ ],
+ "selection": {
+  "selected": "clip_softmax",
+  "r": 0.7245,
+  "tv": 0.3949,
+  "mass_ratio": 0.452
+ },
+ "anchor_rule": {
+  "selected": "clip_softmax",
+  "r": 0.7245
+ },
+ "screening": {
+  "raw_0.5": {
+   "macro_f1": 0.0109,
+   "micro_f1": 0.0006
+  },
+  "pmt_bbse": {
+   "macro_f1": 0.3311,
+   "micro_f1": 0.3627
+  },
+  "top_1": {
+   "macro_f1": 0.3207,
+   "micro_f1": 0.3419
+  }
+ },
+ "triage_gain_b03": null
+}
