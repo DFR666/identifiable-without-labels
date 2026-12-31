@@ -11,8 +11,8 @@
    "anchor": 0.1613,
    "bbse_sig": 0.6102,
    "bbse_cs": 0.6615,
-   "acc_cs": 0.2903,
-   "agme": 0.3506
+   "acc_cs": 0.6829,
+   "agme": 0.7148
   },
   "gate": {
    "sigmoid": {
@@ -74,8 +74,8 @@
    "anchor": 0.4713,
    "bbse_sig": 0.2786,
    "bbse_cs": 0.2492,
-   "acc_cs": 0.2702,
-   "agme": 0.3171
+   "acc_cs": 0.2604,
+   "agme": 0.3093
   },
   "gate": {
    "sigmoid": {

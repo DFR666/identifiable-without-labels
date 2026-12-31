@@ -11,8 +11,8 @@
   "top3": 0.6283,
   "bbse_sig": 0.6935,
   "bbse_cs": 0.7245,
-  "acc_cs": 0.1644,
-  "agme": 0.2514
+  "acc_cs": 0.3528,
+  "agme": 0.4439
  },
  "gate": {
   "sigmoid": {

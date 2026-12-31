@@ -3,18 +3,18 @@
   "mean_sig": 0.414,
   "mean_cs": 0.502,
   "acc_sig": {
-   "acc_r": 0.0,
-   "agme_r": 0.452,
+   "acc_r": 0.828,
+   "agme_r": 0.835,
    "gated": true
   },
   "acc_cs": {
-   "acc_r": 0.164,
-   "agme_r": 0.251,
-   "gated": true
+   "acc_r": 0.308,
+   "agme_r": 0.427,
+   "gated": false
   },
   "acc_q999": {
-   "acc_r": 0.164,
-   "agme_r": 0.251,
+   "acc_r": 0.588,
+   "agme_r": 0.627,
    "gated": true
   }
  },
@@ -22,18 +22,18 @@
   "mean_sig": 0.314,
   "mean_cs": 0.416,
   "acc_sig": {
-   "acc_r": -0.081,
-   "agme_r": -0.038,
+   "acc_r": 0.875,
+   "agme_r": 0.893,
    "gated": false
   },
   "acc_cs": {
-   "acc_r": 0.29,
-   "agme_r": 0.351,
+   "acc_r": 0.683,
+   "agme_r": 0.715,
    "gated": false
   },
   "acc_q999": {
-   "acc_r": 0.29,
-   "agme_r": 0.351,
+   "acc_r": 0.471,
+   "agme_r": 0.536,
    "gated": false
   }
  },
@@ -41,18 +41,18 @@
   "mean_sig": 0.369,
   "mean_cs": 0.406,
   "acc_sig": {
-   "acc_r": -0.032,
-   "agme_r": 0.251,
-   "gated": true
+   "acc_r": 0.262,
+   "agme_r": 0.289,
+   "gated": false
   },
   "acc_cs": {
-   "acc_r": 0.27,
-   "agme_r": 0.317,
+   "acc_r": 0.26,
+   "agme_r": 0.309,
    "gated": false
   },
   "acc_q999": {
-   "acc_r": 0.27,
-   "agme_r": 0.317,
+   "acc_r": 0.229,
+   "agme_r": 0.256,
    "gated": false
   }
  }
