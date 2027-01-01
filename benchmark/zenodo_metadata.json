@@ -1,0 +1,30 @@
+{
+ "title": "Label-free prevalence estimation and prior-aware screening benchmark (v1.0)",
+ "description": "Benchmark definition, cell manifest and baseline results for the manuscript 'What is identifiable without labels? Identifiability bounds, a label-free protocol and a benchmark for prevalence estimation and screening with frozen bioacoustic foundation models'. 22 cells: 8 BirdSet soundscape cells (PER, NES, UHH, HSN x BirdNET v2.4/Perch v2), 2 Xeno-canto pilot cells, 4 CEB cells, 4 Western US cells and 4 Kenya cells (BirdNET v2.4, Perch v2, BirdNET+ V3.0, BirdMAE-XCL). Metrics: Pearson r, total-variation distance, mass ratio, macro/micro-F1 with recording-level cluster bootstrap.",
+ "upload_type": "dataset",
+ "creators": [
+  {
+   "name": "Dong, Fengrui",
+   "affiliation": "Shandong Agricultural University"
+  }
+ ],
+ "keywords": [
+  "bioacoustics",
+  "label shift",
+  "prevalence estimation",
+  "passive acoustic monitoring",
+  "BirdNET",
+  "Perch",
+  "BirdMAE",
+  "benchmark"
+ ],
+ "license": "cc-by-4.0",
+ "related_identifiers": [
+  {
+   "relation": "isSupplementTo",
+   "identifier": "https://github.com/DFR666/identifiable-without-labels",
+   "scheme": "url"
+  }
+ ],
+ "version": "1.0"
+}
