@@ -1,0 +1,800 @@
+{
+ "dataset": "Western Ghats (India)",
+ "K": 44,
+ "n_source_recordings": 809,
+ "n_target_recordings": 306,
+ "n_source_clips": 6472,
+ "n_target_clips": 2448,
+ "source_labels_per_clip": 0.272,
+ "target_labels_per_clip": 0.19,
+ "target_multilabel_frac": 0.018,
+ "prior_tv": 0.5563,
+ "models": {
+  "birdnet": {
+   "K": 44,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.0415,
+     "tv": 0.5563,
+     "mae": 0.0055,
+     "sum_q": 0.272
+    },
+    "mean_sig": {
+     "pearson": 0.299,
+     "tv": 0.4405,
+     "mae": 0.0031,
+     "sum_q": 0.116
+    },
+    "mean_cs": {
+     "pearson": 0.3002,
+     "tv": 0.3891,
+     "mae": 0.0189,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": 0.1811,
+     "tv": 0.5485,
+     "mae": 0.02,
+     "sum_q": 1.0
+    },
+    "top3": {
+     "pearson": 0.2003,
+     "tv": 0.5143,
+     "mae": 0.0198,
+     "sum_q": 1.0
+    },
+    "em": {
+     "pearson": -0.1667,
+     "tv": 0.7113,
+     "mae": 0.0417,
+     "sum_q": 1.994
+    },
+    "bbse_sig": {
+     "pearson": 0.0954,
+     "tv": 0.6553,
+     "mae": 0.0067,
+     "sum_q": 0.272
+    },
+    "bbse_cs": {
+     "pearson": 0.2439,
+     "tv": 0.6514,
+     "mae": 0.0118,
+     "sum_q": 0.527
+    },
+    "acc_cs": {
+     "pearson": 0.4396,
+     "tv": 0.5942,
+     "mae": 0.0065,
+     "sum_q": 0.279
+    },
+    "ta_cs": {
+     "pearson": 0.0517,
+     "tv": 0.5553,
+     "mae": 0.0517,
+     "sum_q": 2.413
+    },
+    "agme": {
+     "pearson": 0.4573,
+     "tv": 0.3968,
+     "mae": 0.0188,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0037,
+     "saturation": 0.246,
+     "pearson": 0.0954,
+     "r_vs_anchor": 0.0277,
+     "sum_q": 0.272
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0216,
+     "saturation": 0.723,
+     "pearson": 0.2439,
+     "r_vs_anchor": 0.4247,
+     "sum_q": 0.527
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "sigmoid",
+     "clip_softmax"
+    ],
+    "selected": "average_anchor",
+    "pearson": 0.2503,
+    "tv": 0.5197,
+    "mae": 0.0114,
+    "sum_q": 0.601,
+    "mass_ratio": 3.171,
+    "r_ci": [
+     0.0862,
+     0.3935
+    ]
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.0527,
+     "micro_f1": 0.0889
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.0446,
+     "micro_f1": 0.0465
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.0399,
+     "micro_f1": 0.0442
+    },
+    "pmt_ta": {
+     "macro_f1": 0.0295,
+     "micro_f1": 0.0234
+    },
+    "top_1": {
+     "macro_f1": 0.0406,
+     "micro_f1": 0.0453
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.0831,
+     "micro_f1": 0.0085
+    }
+   },
+   "cluster_bootstrap": {
+    "n_recordings": 306,
+    "pmt_bbse_minus_raw_0.5_macro": {
+     "ci": [
+      -0.0193,
+      0.003
+     ],
+     "p_one_sided": 0.919
+    },
+    "pmt_bbse_minus_raw_0.5_micro": {
+     "ci": [
+      -0.0637,
+      -0.022
+     ],
+     "p_one_sided": 1.0
+    },
+    "pmt_bbse_minus_top_1_macro": {
+     "ci": [
+      -0.0065,
+      0.0124
+     ],
+     "p_one_sided": 0.261
+    },
+    "pmt_bbse_minus_top_1_micro": {
+     "ci": [
+      -0.0063,
+      0.0083
+     ],
+     "p_one_sided": 0.356
+    },
+    "pmt_anchor_minus_raw_0.5_macro": {
+     "ci": [
+      -0.0268,
+      0.0033
+     ],
+     "p_one_sided": 0.94
+    },
+    "pmt_anchor_minus_raw_0.5_micro": {
+     "ci": [
+      -0.0686,
+      -0.0221
+     ],
+     "p_one_sided": 1.0
+    }
+   }
+  },
+  "perch": {
+   "K": 44,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.0415,
+     "tv": 0.5563,
+     "mae": 0.0055,
+     "sum_q": 0.272
+    },
+    "mean_sig": {
+     "pearson": -0.1359,
+     "tv": 0.3865,
+     "mae": 0.5446,
+     "sum_q": 24.154
+    },
+    "mean_cs": {
+     "pearson": 0.1731,
+     "tv": 0.4305,
+     "mae": 0.0192,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": 0.1821,
+     "tv": 0.5984,
+     "mae": 0.0209,
+     "sum_q": 1.0
+    },
+    "top3": {
+     "pearson": 0.1637,
+     "tv": 0.5938,
+     "mae": 0.0207,
+     "sum_q": 1.0
+    },
+    "em": {
+     "pearson": 0.0,
+     "tv": 0.3474,
+     "mae": 0.9857,
+     "sum_q": 43.56
+    },
+    "bbse_sig": {
+     "pearson": -0.1034,
+     "tv": 0.3968,
+     "mae": 0.0035,
+     "sum_q": 0.056
+    },
+    "bbse_cs": {
+     "pearson": 0.2931,
+     "tv": 0.637,
+     "mae": 0.0092,
+     "sum_q": 0.411
+    },
+    "acc_cs": {
+     "pearson": 0.4443,
+     "tv": 0.5889,
+     "mae": 0.0057,
+     "sum_q": 0.241
+    },
+    "ta_cs": {
+     "pearson": 0.0671,
+     "tv": 0.5642,
+     "mae": 0.0397,
+     "sum_q": 1.897
+    },
+    "agme": {
+     "pearson": 0.4586,
+     "tv": 0.4146,
+     "mae": 0.0189,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": false,
+     "source_neg_mean_prob": 0.613,
+     "saturation": 85.883,
+     "pearson": -0.1034,
+     "r_vs_anchor": -0.0795,
+     "sum_q": 0.056
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0212,
+     "saturation": 0.918,
+     "pearson": 0.2931,
+     "r_vs_anchor": -0.0137,
+     "sum_q": 0.411
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "clip_softmax"
+    ],
+    "selected": "anchor_guard",
+    "pearson": 0.1809,
+    "tv": 0.5921,
+    "mae": 0.0208,
+    "sum_q": 1.008,
+    "mass_ratio": 5.318,
+    "r_ci": [
+     0.0431,
+     0.3253
+    ]
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.05,
+     "micro_f1": 0.1005
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.0501,
+     "micro_f1": 0.0389
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.0501,
+     "micro_f1": 0.0389
+    },
+    "pmt_ta": {
+     "macro_f1": 0.0343,
+     "micro_f1": 0.0189
+    },
+    "top_1": {
+     "macro_f1": 0.0493,
+     "micro_f1": 0.046
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.0955,
+     "micro_f1": 0.0146
+    }
+   },
+   "cluster_bootstrap": {
+    "n_recordings": 306,
+    "pmt_bbse_minus_raw_0.5_macro": {
+     "ci": [
+      -0.0128,
+      0.0117
+     ],
+     "p_one_sided": 0.522
+    },
+    "pmt_bbse_minus_raw_0.5_micro": {
+     "ci": [
+      -0.0905,
+      -0.0371
+     ],
+     "p_one_sided": 1.0
+    },
+    "pmt_bbse_minus_top_1_macro": {
+     "ci": [
+      -0.0012,
+      0.0028
+     ],
+     "p_one_sided": 0.19
+    },
+    "pmt_bbse_minus_top_1_micro": {
+     "ci": [
+      -0.0111,
+      -0.0037
+     ],
+     "p_one_sided": 1.0
+    },
+    "pmt_anchor_minus_raw_0.5_macro": {
+     "ci": [
+      -0.0128,
+      0.0117
+     ],
+     "p_one_sided": 0.522
+    },
+    "pmt_anchor_minus_raw_0.5_micro": {
+     "ci": [
+      -0.0905,
+      -0.0371
+     ],
+     "p_one_sided": 1.0
+    }
+   }
+  },
+  "birdnetplus": {
+   "K": 44,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.0415,
+     "tv": 0.5563,
+     "mae": 0.0055,
+     "sum_q": 0.272
+    },
+    "mean_sig": {
+     "pearson": 0.2371,
+     "tv": 0.4437,
+     "mae": 0.0061,
+     "sum_q": 0.355
+    },
+    "mean_cs": {
+     "pearson": 0.166,
+     "tv": 0.4344,
+     "mae": 0.0188,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": -0.0157,
+     "tv": 0.6243,
+     "mae": 0.0204,
+     "sum_q": 1.0
+    },
+    "top3": {
+     "pearson": -0.075,
+     "tv": 0.646,
+     "mae": 0.0204,
+     "sum_q": 1.0
+    },
+    "em": {
+     "pearson": -0.3222,
+     "tv": 0.7067,
+     "mae": 0.2884,
+     "sum_q": 12.863
+    },
+    "bbse_sig": {
+     "pearson": 0.399,
+     "tv": 0.581,
+     "mae": 0.0051,
+     "sum_q": 0.201
+    },
+    "bbse_cs": {
+     "pearson": 0.2324,
+     "tv": 0.6302,
+     "mae": 0.0082,
+     "sum_q": 0.362
+    },
+    "acc_cs": {
+     "pearson": 0.4009,
+     "tv": 0.5694,
+     "mae": 0.0053,
+     "sum_q": 0.221
+    },
+    "ta_cs": {
+     "pearson": -0.0621,
+     "tv": 0.5706,
+     "mae": 0.0376,
+     "sum_q": 1.822
+    },
+    "agme": {
+     "pearson": 0.3517,
+     "tv": 0.4031,
+     "mae": 0.0188,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0118,
+     "saturation": 0.644,
+     "pearson": 0.399,
+     "r_vs_anchor": -0.0278,
+     "sum_q": 0.201
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.021,
+     "saturation": 1.042,
+     "pearson": 0.2324,
+     "r_vs_anchor": -0.0282,
+     "sum_q": 0.362
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "sigmoid",
+     "clip_softmax"
+    ],
+    "selected": "average_anchor",
+    "pearson": 0.1369,
+    "tv": 0.5228,
+    "mae": 0.0099,
+    "sum_q": 0.524,
+    "mass_ratio": 2.765,
+    "r_ci": [
+     -0.0123,
+     0.2763
+    ]
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.0614,
+     "micro_f1": 0.0984
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.0516,
+     "micro_f1": 0.0646
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.059,
+     "micro_f1": 0.0449
+    },
+    "pmt_ta": {
+     "macro_f1": 0.0389,
+     "micro_f1": 0.0273
+    },
+    "top_1": {
+     "macro_f1": 0.0482,
+     "micro_f1": 0.0426
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.0983,
+     "micro_f1": 0.0109
+    }
+   },
+   "cluster_bootstrap": {
+    "n_recordings": 306,
+    "pmt_bbse_minus_raw_0.5_macro": {
+     "ci": [
+      -0.0189,
+      -0.0009
+     ],
+     "p_one_sided": 0.983
+    },
+    "pmt_bbse_minus_raw_0.5_micro": {
+     "ci": [
+      -0.0516,
+      -0.0158
+     ],
+     "p_one_sided": 1.0
+    },
+    "pmt_bbse_minus_top_1_macro": {
+     "ci": [
+      -0.006,
+      0.0111
+     ],
+     "p_one_sided": 0.293
+    },
+    "pmt_bbse_minus_top_1_micro": {
+     "ci": [
+      0.0113,
+      0.034
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_anchor_minus_raw_0.5_macro": {
+     "ci": [
+      -0.0125,
+      0.007
+     ],
+     "p_one_sided": 0.668
+    },
+    "pmt_anchor_minus_raw_0.5_micro": {
+     "ci": [
+      -0.0769,
+      -0.0318
+     ],
+     "p_one_sided": 1.0
+    }
+   }
+  },
+  "birdmae": {
+   "K": 41,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.0405,
+     "tv": 0.5688,
+     "mae": 0.0057,
+     "sum_q": 0.259
+    },
+    "mean_sig": {
+     "pearson": -0.0769,
+     "tv": 0.3715,
+     "mae": 0.1661,
+     "sum_q": 6.984
+    },
+    "mean_cs": {
+     "pearson": -0.0854,
+     "tv": 0.38,
+     "mae": 0.0201,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": 0.0179,
+     "tv": 0.7435,
+     "mae": 0.0239,
+     "sum_q": 1.0
+    },
+    "top3": {
+     "pearson": -0.1507,
+     "tv": 0.7096,
+     "mae": 0.0237,
+     "sum_q": 1.0
+    },
+    "em": {
+     "pearson": 0.0,
+     "tv": 0.351,
+     "mae": 0.9857,
+     "sum_q": 40.59
+    },
+    "bbse_sig": {
+     "pearson": 0.6337,
+     "tv": 0.3792,
+     "mae": 0.003,
+     "sum_q": 0.135
+    },
+    "bbse_cs": {
+     "pearson": 0.2013,
+     "tv": 0.4677,
+     "mae": 0.0042,
+     "sum_q": 0.206
+    },
+    "acc_cs": {
+     "pearson": 0.0362,
+     "tv": 0.5587,
+     "mae": 0.0056,
+     "sum_q": 0.265
+    },
+    "ta_cs": {
+     "pearson": 0.0863,
+     "tv": 0.6075,
+     "mae": 0.0072,
+     "sum_q": 0.329
+    },
+    "agme": {
+     "pearson": 0.3088,
+     "tv": 0.3825,
+     "mae": 0.0204,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": false,
+     "source_neg_mean_prob": 0.1773,
+     "saturation": 0.323,
+     "pearson": 0.6337,
+     "r_vs_anchor": -0.0887,
+     "sum_q": 0.135
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0241,
+     "saturation": 0.0,
+     "pearson": 0.2013,
+     "r_vs_anchor": -0.0394,
+     "sum_q": 0.206
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "clip_softmax"
+    ],
+    "selected": "anchor_guard",
+    "pearson": 0.0164,
+    "tv": 0.7326,
+    "mae": 0.0237,
+    "sum_q": 1.013,
+    "mass_ratio": 5.78,
+    "r_ci": [
+     -0.1017,
+     0.1563
+    ]
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.0,
+     "micro_f1": 0.0
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.0434,
+     "micro_f1": 0.0306
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.0434,
+     "micro_f1": 0.0306
+    },
+    "pmt_ta": {
+     "macro_f1": 0.0543,
+     "micro_f1": 0.067
+    },
+    "top_1": {
+     "macro_f1": 0.0461,
+     "micro_f1": 0.0334
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.0914,
+     "micro_f1": 0.0081
+    }
+   },
+   "cluster_bootstrap": {
+    "n_recordings": 306,
+    "pmt_bbse_minus_raw_0.5_macro": {
+     "ci": [
+      0.0219,
+      0.0589
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_bbse_minus_raw_0.5_micro": {
+     "ci": [
+      0.0176,
+      0.0453
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_bbse_minus_top_1_macro": {
+     "ci": [
+      -0.0118,
+      0.0067
+     ],
+     "p_one_sided": 0.632
+    },
+    "pmt_bbse_minus_top_1_micro": {
+     "ci": [
+      -0.0068,
+      0.0011
+     ],
+     "p_one_sided": 0.929
+    },
+    "pmt_anchor_minus_raw_0.5_macro": {
+     "ci": [
+      0.0219,
+      0.0589
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_anchor_minus_raw_0.5_micro": {
+     "ci": [
+      0.0176,
+      0.0453
+     ],
+     "p_one_sided": 0.0
+    }
+   }
+  }
+ },
+ "holm_pmt_vs_raw": {
+  "Western Ghats (India)/birdmae/macro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Western Ghats (India)/birdmae/micro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Western Ghats (India)/perch/macro": {
+   "p": 0.522,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/birdnet/macro": {
+   "p": 0.919,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/birdnetplus/macro": {
+   "p": 0.983,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/birdnet/micro": {
+   "p": 1.0,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/perch/micro": {
+   "p": 1.0,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/birdnetplus/micro": {
+   "p": 1.0,
+   "p_holm": 1.0,
+   "reject": false
+  }
+ },
+ "holm_pmt_vs_top1": {
+  "Western Ghats (India)/birdnetplus/micro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Western Ghats (India)/perch/macro": {
+   "p": 0.19,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/birdnet/macro": {
+   "p": 0.261,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/birdnetplus/macro": {
+   "p": 0.293,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/birdnet/micro": {
+   "p": 0.356,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/birdmae/macro": {
+   "p": 0.632,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/birdmae/micro": {
+   "p": 0.929,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Western Ghats (India)/perch/micro": {
+   "p": 1.0,
+   "p_holm": 1.0,
+   "reject": false
+  }
+ }
+}
