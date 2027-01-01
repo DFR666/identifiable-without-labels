@@ -32,9 +32,9 @@ Xeno-canto pilot:
 
 External collections are already in `results/`: `e16_ceb_scores.npz` (CEB, three backbones),
 `e20_wus_scores.npz` (Western US, three backbones), `e34_kenya_scores.npz` (Kenya, three
-backbones) and `e10_xcm_perch.npz` (Xeno-canto pilot, Perch v2).
+backbones) and `e10_xcm_perch.npz` (Xeno-canto pilot, Perch v2). BirdMAE-XCL scores on CEB, the Western US and Kenya are in `scores/` (`e42_ceb_birdmae.npz`, `e42_wus_birdmae.npz`, `e42_kenya_birdmae.npz`).
 
-Model label lists are in `models/` (`birdnet_v24_labels.txt`, `perch_v2_labels.txt`); label
+Model label lists are in `models/` (`birdnet_v24_labels.txt`, `perch_v2_labels.txt`, `birdmae_xcl_labels.txt`); label
 index maps for the four BirdSet sets are in `label_maps/`.
 
 ## How to use
