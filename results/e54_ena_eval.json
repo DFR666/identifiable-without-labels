@@ -1,0 +1,800 @@
+{
+ "dataset": "Acadia NP (eastern North America)",
+ "K": 34,
+ "n_source_recordings": 197,
+ "n_target_recordings": 199,
+ "n_source_clips": 2955,
+ "n_target_clips": 2985,
+ "source_labels_per_clip": 0.904,
+ "target_labels_per_clip": 1.189,
+ "target_multilabel_frac": 0.335,
+ "prior_tv": 0.3719,
+ "models": {
+  "birdnet": {
+   "K": 34,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.6586,
+     "tv": 0.3719,
+     "mae": 0.0222,
+     "sum_q": 0.904
+    },
+    "mean_sig": {
+     "pearson": 0.7587,
+     "tv": 0.349,
+     "mae": 0.0272,
+     "sum_q": 0.461
+    },
+    "mean_cs": {
+     "pearson": 0.5165,
+     "tv": 0.4498,
+     "mae": 0.0304,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": 0.4648,
+     "tv": 0.4258,
+     "mae": 0.0297,
+     "sum_q": 1.0
+    },
+    "top3": {
+     "pearson": 0.4188,
+     "tv": 0.5303,
+     "mae": 0.0355,
+     "sum_q": 1.0
+    },
+    "em": {
+     "pearson": -0.0774,
+     "tv": 0.8304,
+     "mae": 0.1658,
+     "sum_q": 5.558
+    },
+    "bbse_sig": {
+     "pearson": 0.6934,
+     "tv": 0.3422,
+     "mae": 0.0375,
+     "sum_q": 2.026
+    },
+    "bbse_cs": {
+     "pearson": 0.7333,
+     "tv": 0.339,
+     "mae": 0.0334,
+     "sum_q": 1.887
+    },
+    "acc_cs": {
+     "pearson": 0.7883,
+     "tv": 0.2922,
+     "mae": 0.0205,
+     "sum_q": 1.202
+    },
+    "ta_cs": {
+     "pearson": 0.7048,
+     "tv": 0.4102,
+     "mae": 0.0303,
+     "sum_q": 1.69
+    },
+    "agme": {
+     "pearson": 0.7965,
+     "tv": 0.3386,
+     "mae": 0.024,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0061,
+     "saturation": 0.186,
+     "pearson": 0.6934,
+     "r_vs_anchor": 0.3277,
+     "sum_q": 2.026
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0238,
+     "saturation": 0.517,
+     "pearson": 0.7333,
+     "r_vs_anchor": 0.3532,
+     "sum_q": 1.887
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "sigmoid",
+     "clip_softmax"
+    ],
+    "selected": "average_anchor",
+    "pearson": 0.7586,
+    "tv": 0.3117,
+    "mae": 0.0255,
+    "sum_q": 1.64,
+    "mass_ratio": 1.379,
+    "r_ci": [
+     0.6796,
+     0.8157
+    ]
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.2314,
+     "micro_f1": 0.3445
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.2973,
+     "micro_f1": 0.4298
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.3325,
+     "micro_f1": 0.4024
+    },
+    "pmt_ta": {
+     "macro_f1": 0.281,
+     "micro_f1": 0.415
+    },
+    "top_1": {
+     "macro_f1": 0.2792,
+     "micro_f1": 0.3927
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.451,
+     "micro_f1": 0.5481
+    }
+   },
+   "cluster_bootstrap": {
+    "n_recordings": 199,
+    "pmt_bbse_minus_raw_0.5_macro": {
+     "ci": [
+      0.0239,
+      0.1056
+     ],
+     "p_one_sided": 0.001
+    },
+    "pmt_bbse_minus_raw_0.5_micro": {
+     "ci": [
+      0.0592,
+      0.1127
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_bbse_minus_top_1_macro": {
+     "ci": [
+      -0.0127,
+      0.0604
+     ],
+     "p_one_sided": 0.103
+    },
+    "pmt_bbse_minus_top_1_micro": {
+     "ci": [
+      0.0149,
+      0.0601
+     ],
+     "p_one_sided": 0.002
+    },
+    "pmt_anchor_minus_raw_0.5_macro": {
+     "ci": [
+      0.0493,
+      0.1238
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_anchor_minus_raw_0.5_micro": {
+     "ci": [
+      0.0399,
+      0.077
+     ],
+     "p_one_sided": 0.0
+    }
+   }
+  },
+  "perch": {
+   "K": 34,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.6586,
+     "tv": 0.3719,
+     "mae": 0.0222,
+     "sum_q": 0.904
+    },
+    "mean_sig": {
+     "pearson": 0.2891,
+     "tv": 0.5684,
+     "mae": 0.9363,
+     "sum_q": 33.023
+    },
+    "mean_cs": {
+     "pearson": 0.8739,
+     "tv": 0.2319,
+     "mae": 0.0162,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": 0.8707,
+     "tv": 0.2131,
+     "mae": 0.0144,
+     "sum_q": 1.0
+    },
+    "top3": {
+     "pearson": 0.7985,
+     "tv": 0.314,
+     "mae": 0.0205,
+     "sum_q": 1.0
+    },
+    "em": {
+     "pearson": 0.0,
+     "tv": 0.5709,
+     "mae": 0.955,
+     "sum_q": 33.66
+    },
+    "bbse_sig": {
+     "pearson": -0.0094,
+     "tv": 0.7197,
+     "mae": 0.1034,
+     "sum_q": 3.72
+    },
+    "bbse_cs": {
+     "pearson": 0.9436,
+     "tv": 0.1924,
+     "mae": 0.0123,
+     "sum_q": 1.085
+    },
+    "acc_cs": {
+     "pearson": 0.9105,
+     "tv": 0.1866,
+     "mae": 0.0127,
+     "sum_q": 1.121
+    },
+    "ta_cs": {
+     "pearson": 0.8827,
+     "tv": 0.2086,
+     "mae": 0.0163,
+     "sum_q": 1.452
+    },
+    "agme": {
+     "pearson": 0.9179,
+     "tv": 0.175,
+     "mae": 0.0121,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": false,
+     "source_neg_mean_prob": 0.9574,
+     "saturation": 37.601,
+     "pearson": -0.0094,
+     "r_vs_anchor": -0.0257,
+     "sum_q": 3.72
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0179,
+     "saturation": 0.595,
+     "pearson": 0.9436,
+     "r_vs_anchor": 0.9009,
+     "sum_q": 1.085
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "clip_softmax"
+    ],
+    "selected": "clip_softmax",
+    "pearson": 0.9436,
+    "tv": 0.1924,
+    "mae": 0.0123,
+    "sum_q": 1.085,
+    "mass_ratio": 0.912,
+    "r_ci": [
+     0.8469,
+     0.9706
+    ]
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.4417,
+     "micro_f1": 0.5822
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.4104,
+     "micro_f1": 0.6452
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.5084,
+     "micro_f1": 0.628
+    },
+    "pmt_ta": {
+     "macro_f1": 0.4599,
+     "micro_f1": 0.6054
+    },
+    "top_1": {
+     "macro_f1": 0.4307,
+     "micro_f1": 0.5717
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.6021,
+     "micro_f1": 0.7224
+    }
+   },
+   "cluster_bootstrap": {
+    "n_recordings": 199,
+    "pmt_bbse_minus_raw_0.5_macro": {
+     "ci": [
+      -0.0746,
+      0.0144
+     ],
+     "p_one_sided": 0.909
+    },
+    "pmt_bbse_minus_raw_0.5_micro": {
+     "ci": [
+      0.0396,
+      0.0848
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_bbse_minus_top_1_macro": {
+     "ci": [
+      -0.055,
+      0.0157
+     ],
+     "p_one_sided": 0.886
+    },
+    "pmt_bbse_minus_top_1_micro": {
+     "ci": [
+      0.0558,
+      0.0895
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_anchor_minus_raw_0.5_macro": {
+     "ci": [
+      0.0217,
+      0.1111
+     ],
+     "p_one_sided": 0.001
+    },
+    "pmt_anchor_minus_raw_0.5_micro": {
+     "ci": [
+      0.0282,
+      0.0635
+     ],
+     "p_one_sided": 0.0
+    }
+   }
+  },
+  "birdnetplus": {
+   "K": 34,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.6586,
+     "tv": 0.3719,
+     "mae": 0.0222,
+     "sum_q": 0.904
+    },
+    "mean_sig": {
+     "pearson": 0.9881,
+     "tv": 0.1218,
+     "mae": 0.0139,
+     "sum_q": 0.816
+    },
+    "mean_cs": {
+     "pearson": 0.9837,
+     "tv": 0.1637,
+     "mae": 0.0133,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": 0.9622,
+     "tv": 0.1312,
+     "mae": 0.0118,
+     "sum_q": 1.0
+    },
+    "top3": {
+     "pearson": 0.9416,
+     "tv": 0.1896,
+     "mae": 0.0132,
+     "sum_q": 1.0
+    },
+    "em": {
+     "pearson": -0.0637,
+     "tv": 0.7689,
+     "mae": 0.3167,
+     "sum_q": 11.282
+    },
+    "bbse_sig": {
+     "pearson": 0.9642,
+     "tv": 0.1401,
+     "mae": 0.012,
+     "sum_q": 1.403
+    },
+    "bbse_cs": {
+     "pearson": 0.9894,
+     "tv": 0.1411,
+     "mae": 0.0076,
+     "sum_q": 1.029
+    },
+    "acc_cs": {
+     "pearson": 0.9801,
+     "tv": 0.1088,
+     "mae": 0.0076,
+     "sum_q": 1.153
+    },
+    "ta_cs": {
+     "pearson": 0.9881,
+     "tv": 0.0998,
+     "mae": 0.0064,
+     "sum_q": 1.319
+    },
+    "agme": {
+     "pearson": 0.9935,
+     "tv": 0.094,
+     "mae": 0.0094,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0076,
+     "saturation": 0.489,
+     "pearson": 0.9642,
+     "r_vs_anchor": 0.9057,
+     "sum_q": 1.403
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0184,
+     "saturation": 0.638,
+     "pearson": 0.9894,
+     "r_vs_anchor": 0.9593,
+     "sum_q": 1.029
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "sigmoid",
+     "clip_softmax"
+    ],
+    "selected": "average_anchor",
+    "pearson": 0.9904,
+    "tv": 0.0807,
+    "mae": 0.0057,
+    "sum_q": 1.145,
+    "mass_ratio": 0.963,
+    "r_ci": [
+     0.9808,
+     0.9936
+    ]
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.4348,
+     "micro_f1": 0.6263
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.5863,
+     "micro_f1": 0.7713
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.583,
+     "micro_f1": 0.7325
+    },
+    "pmt_ta": {
+     "macro_f1": 0.5577,
+     "micro_f1": 0.7536
+    },
+    "top_1": {
+     "macro_f1": 0.4844,
+     "micro_f1": 0.636
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.7062,
+     "micro_f1": 0.7217
+    }
+   },
+   "cluster_bootstrap": {
+    "n_recordings": 199,
+    "pmt_bbse_minus_raw_0.5_macro": {
+     "ci": [
+      0.084,
+      0.1878
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_bbse_minus_raw_0.5_micro": {
+     "ci": [
+      0.1193,
+      0.1708
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_bbse_minus_top_1_macro": {
+     "ci": [
+      0.0613,
+      0.1315
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_bbse_minus_top_1_micro": {
+     "ci": [
+      0.1186,
+      0.1503
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_anchor_minus_raw_0.5_macro": {
+     "ci": [
+      0.088,
+      0.1846
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_anchor_minus_raw_0.5_micro": {
+     "ci": [
+      0.0843,
+      0.1293
+     ],
+     "p_one_sided": 0.0
+    }
+   }
+  },
+  "birdmae": {
+   "K": 34,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.6586,
+     "tv": 0.3719,
+     "mae": 0.0222,
+     "sum_q": 0.904
+    },
+    "mean_sig": {
+     "pearson": 0.6785,
+     "tv": 0.5425,
+     "mae": 0.1959,
+     "sum_q": 7.849
+    },
+    "mean_cs": {
+     "pearson": 0.8189,
+     "tv": 0.5135,
+     "mae": 0.0335,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": 0.8523,
+     "tv": 0.233,
+     "mae": 0.0184,
+     "sum_q": 1.0
+    },
+    "top3": {
+     "pearson": 0.5389,
+     "tv": 0.4181,
+     "mae": 0.0286,
+     "sum_q": 1.0
+    },
+    "em": {
+     "pearson": 0.0,
+     "tv": 0.5709,
+     "mae": 0.955,
+     "sum_q": 33.66
+    },
+    "bbse_sig": {
+     "pearson": 0.7545,
+     "tv": 0.3474,
+     "mae": 0.0359,
+     "sum_q": 1.939
+    },
+    "bbse_cs": {
+     "pearson": 0.8969,
+     "tv": 0.2273,
+     "mae": 0.0146,
+     "sum_q": 1.074
+    },
+    "acc_cs": {
+     "pearson": 0.6584,
+     "tv": 0.3701,
+     "mae": 0.0222,
+     "sum_q": 0.907
+    },
+    "ta_cs": {
+     "pearson": 0.9082,
+     "tv": 0.2508,
+     "mae": 0.0194,
+     "sum_q": 1.455
+    },
+    "agme": {
+     "pearson": 0.8606,
+     "tv": 0.4216,
+     "mae": 0.0278,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": false,
+     "source_neg_mean_prob": 0.2209,
+     "saturation": 0.496,
+     "pearson": 0.7545,
+     "r_vs_anchor": 0.7525,
+     "sum_q": 1.939
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0278,
+     "saturation": 0.008,
+     "pearson": 0.8969,
+     "r_vs_anchor": 0.7435,
+     "sum_q": 1.074
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "clip_softmax"
+    ],
+    "selected": "clip_softmax",
+    "pearson": 0.8969,
+    "tv": 0.2273,
+    "mae": 0.0146,
+    "sum_q": 1.074,
+    "mass_ratio": 0.903,
+    "r_ci": [
+     0.831,
+     0.9303
+    ]
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.008,
+     "micro_f1": 0.0118
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.3814,
+     "micro_f1": 0.6344
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.4998,
+     "micro_f1": 0.6219
+    },
+    "pmt_ta": {
+     "macro_f1": 0.3923,
+     "micro_f1": 0.6089
+    },
+    "top_1": {
+     "macro_f1": 0.413,
+     "micro_f1": 0.5689
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.5892,
+     "micro_f1": 0.734
+    }
+   },
+   "cluster_bootstrap": {
+    "n_recordings": 199,
+    "pmt_bbse_minus_raw_0.5_macro": {
+     "ci": [
+      0.3121,
+      0.3966
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_bbse_minus_raw_0.5_micro": {
+     "ci": [
+      0.597,
+      0.6497
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_bbse_minus_top_1_macro": {
+     "ci": [
+      -0.0652,
+      0.0149
+     ],
+     "p_one_sided": 0.903
+    },
+    "pmt_bbse_minus_top_1_micro": {
+     "ci": [
+      0.0424,
+      0.0901
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_anchor_minus_raw_0.5_macro": {
+     "ci": [
+      0.4196,
+      0.506
+     ],
+     "p_one_sided": 0.0
+    },
+    "pmt_anchor_minus_raw_0.5_micro": {
+     "ci": [
+      0.5853,
+      0.6329
+     ],
+     "p_one_sided": 0.0
+    }
+   }
+  }
+ },
+ "holm_pmt_vs_raw": {
+  "Acadia NP (eastern North America)/birdnet/micro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/perch/micro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdnetplus/macro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdnetplus/micro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdmae/macro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdmae/micro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdnet/macro": {
+   "p": 0.001,
+   "p_holm": 0.002,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/perch/macro": {
+   "p": 0.909,
+   "p_holm": 0.909,
+   "reject": false
+  }
+ },
+ "holm_pmt_vs_top1": {
+  "Acadia NP (eastern North America)/perch/micro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdnetplus/macro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdnetplus/micro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdmae/micro": {
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdnet/micro": {
+   "p": 0.002,
+   "p_holm": 0.008,
+   "reject": true
+  },
+  "Acadia NP (eastern North America)/birdnet/macro": {
+   "p": 0.103,
+   "p_holm": 0.309,
+   "reject": false
+  },
+  "Acadia NP (eastern North America)/perch/macro": {
+   "p": 0.886,
+   "p_holm": 1.0,
+   "reject": false
+  },
+  "Acadia NP (eastern North America)/birdmae/macro": {
+   "p": 0.903,
+   "p_holm": 1.0,
+   "reject": false
+  }
+ }
+}
