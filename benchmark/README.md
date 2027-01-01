@@ -1,4 +1,4 @@
-# Benchmark: label-free prevalence estimation and prior-aware screening (v1.0)
+# Benchmark: label-free prevalence estimation and prior-aware screening (v1.1)
 
 This folder defines a reproducible benchmark for estimating species prevalence (relative composition and scale) in unlabelled soundscape clips from frozen bioacoustic classifiers, and for using an estimated prior to screen clips.
 
@@ -12,7 +12,7 @@ estimate the target prevalence vector q (K species) without target labels, and o
 
 ## Cells
 
-22 cells: 8 BirdSet soundscape cells (PER, NES, UHH, HSN x BirdNET v2.4 / Perch v2), 2 Xeno-canto pilot cells, 4 CEB cells (BirdNET v2.4 / Perch v2 / BirdNET+ V3.0 / BirdMAE-XCL), 4 WUS cells (same four backbones) and 4 Kenya cells (same four backbones). `manifest.json` lists K, target recordings, labels per clip, multi-label fraction and prior TV for every cell; `baselines.csv` lists baseline results.
+30 cells: 8 BirdSet soundscape cells (PER, NES, UHH, HSN x BirdNET v2.4 / Perch v2), 2 Xeno-canto pilot cells, 4 CEB cells, 4 WUS cells, 4 Kenya cells, 4 ENA cells (Acadia National Park) and 4 WGH cells (Western Ghats), each with BirdNET v2.4, Perch v2, BirdNET+ V3.0 and BirdMAE-XCL. `manifest.json` lists K, target recordings, labels per clip, multi-label fraction and prior TV for every cell; `baselines.csv` lists baseline results.
 
 ## Metrics
 
@@ -61,4 +61,4 @@ Code: MIT. Data: BirdSet CC-BY-NC-4.0; CEB, Western US, Kenya and the Western Gh
 
 ## Version
 
-v1.0 (22 cells). The two additional strongly labelled collections of E53/E54 (Western Ghats, India; Acadia National Park, eastern North America) will be added in v1.1 once their scores and evaluations are deposited.
+v1.1 (30 cells). Adds the two additional strongly labelled collections of E53/E54 (Acadia National Park, eastern North America; Western Ghats, India), scored with all four backbones. v1.0 (22 cells) is preserved in the repository history.
