@@ -29,10 +29,10 @@
 
 ## LOCO selection rule (candidates: anchor, locked, avg)
 
-- criterion pmt, held-out BirdSet: picked anchor (design {'anchor': 0.5257000000000002, 'locked': 0.4758142857142857, 'avg': 0.5044857142857143}); test r 0.860, PMT 0.336
-- criterion pmt, held-out CEB: picked anchor (design {'anchor': 0.4424333333333334, 'locked': 0.4108416666666667, 'avg': 0.4311416666666667}); test r 0.924, PMT 0.353
-- criterion pmt, held-out XCM: picked anchor (design {'anchor': 0.3555692307692308, 'locked': 0.3142615384615385, 'avg': 0.33903076923076925}); test r 0.974, PMT 0.873
-- criterion pmt, held-out WUS: picked avg (design {'anchor': 0.4228, 'locked': 0.4108615384615385, 'avg': 0.4236846153846154}); test r 0.812, PMT 0.349
+- criterion pmt, held-out BirdSet: picked anchor (design {'anchor': 0.5160428571428571, 'locked': 0.4758142857142857, 'avg': 0.5044857142857143}); test r 0.860, PMT 0.338
+- criterion pmt, held-out CEB: picked anchor (design {'anchor': 0.4451, 'locked': 0.4108416666666667, 'avg': 0.4311416666666667}); test r 0.924, PMT 0.324
+- criterion pmt, held-out XCM: picked anchor (design {'anchor': 0.3417307692307692, 'locked': 0.3142615384615385, 'avg': 0.33903076923076925}); test r 0.974, PMT 0.936
+- criterion pmt, held-out WUS: picked anchor (design {'anchor': 0.4266384615384615, 'locked': 0.4108615384615385, 'avg': 0.4236846153846154}); test r 0.697, PMT 0.384
 - criterion r, held-out BirdSet: picked avg (design {'anchor': 0.8735571428571429, 'locked': 0.8663999999999998, 'avg': 0.8826428571428572}); test r 0.896, PMT 0.334
 - criterion r, held-out CEB: picked avg (design {'anchor': 0.8516666666666667, 'locked': 0.8677666666666668, 'avg': 0.8834499999999998}); test r 0.915, PMT 0.344
 - criterion r, held-out XCM: picked avg (design {'anchor': 0.849446153846154, 'locked': 0.8665307692307693, 'avg': 0.8874692307692307}); test r 0.905, PMT 0.900
