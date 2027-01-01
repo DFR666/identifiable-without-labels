@@ -1,0 +1,493 @@
+{
+ "B": 1000,
+ "part_a": {
+  "PER/birdnet": {
+   "selected": "average_anchor",
+   "point": {
+    "r": 0.9419,
+    "tv": 0.2235,
+    "mass": 1.608
+   },
+   "target_only": {
+    "r_ci": [
+     0.8763,
+     0.9609
+    ],
+    "r_width": 0.0846,
+    "tv_width": 0.1112,
+    "mass_width": 0.333
+   },
+   "two_level": {
+    "r_ci": [
+     0.8753,
+     0.9606
+    ],
+    "r_width": 0.0854,
+    "tv_width": 0.1117,
+    "mass_width": 0.341
+   }
+  },
+  "PER/perch": {
+   "selected": "clip_softmax",
+   "point": {
+    "r": 0.7175,
+    "tv": 0.3921,
+    "mass": 1.113
+   },
+   "target_only": {
+    "r_ci": [
+     0.5661,
+     0.8138
+    ],
+    "r_width": 0.2477,
+    "tv_width": 0.0823,
+    "mass_width": 0.051
+   },
+   "two_level": {
+    "r_ci": [
+     0.5667,
+     0.8208
+    ],
+    "r_width": 0.2541,
+    "tv_width": 0.0841,
+    "mass_width": 0.071
+   }
+  },
+  "NES/birdnet": {
+   "selected": "average_anchor",
+   "point": {
+    "r": 0.9711,
+    "tv": 0.1738,
+    "mass": 1.173
+   },
+   "target_only": {
+    "r_ci": [
+     0.9247,
+     0.9826
+    ],
+    "r_width": 0.0578,
+    "tv_width": 0.0682,
+    "mass_width": 0.198
+   },
+   "two_level": {
+    "r_ci": [
+     0.6592,
+     0.9837
+    ],
+    "r_width": 0.3246,
+    "tv_width": 0.1513,
+    "mass_width": 0.475
+   }
+  },
+  "NES/perch": {
+   "selected": "clip_softmax",
+   "point": {
+    "r": 0.7291,
+    "tv": 0.2868,
+    "mass": 1.093
+   },
+   "target_only": {
+    "r_ci": [
+     0.426,
+     0.9303
+    ],
+    "r_width": 0.5043,
+    "tv_width": 0.1613,
+    "mass_width": 0.089
+   },
+   "two_level": {
+    "r_ci": [
+     0.3938,
+     0.9283
+    ],
+    "r_width": 0.5344,
+    "tv_width": 0.1786,
+    "mass_width": 0.247
+   }
+  },
+  "UHH/birdnet": {
+   "selected": "average_anchor",
+   "point": {
+    "r": 0.9312,
+    "tv": 0.2516,
+    "mass": 1.851
+   },
+   "target_only": {
+    "r_ci": [
+     0.9093,
+     0.9458
+    ],
+    "r_width": 0.0365,
+    "tv_width": 0.0402,
+    "mass_width": 0.106
+   },
+   "two_level": {
+    "r_ci": [
+     0.7706,
+     0.9463
+    ],
+    "r_width": 0.1757,
+    "tv_width": 0.1171,
+    "mass_width": 0.709
+   }
+  },
+  "UHH/perch": {
+   "selected": "clip_softmax",
+   "point": {
+    "r": 0.9351,
+    "tv": 0.2352,
+    "mass": 1.496
+   },
+   "target_only": {
+    "r_ci": [
+     0.918,
+     0.9489
+    ],
+    "r_width": 0.031,
+    "tv_width": 0.0344,
+    "mass_width": 0.074
+   },
+   "two_level": {
+    "r_ci": [
+     0.6846,
+     0.9511
+    ],
+    "r_width": 0.2665,
+    "tv_width": 0.196,
+    "mass_width": 0.986
+   }
+  },
+  "HSN/birdnet": {
+   "selected": "average_anchor",
+   "point": {
+    "r": 0.9945,
+    "tv": 0.0625,
+    "mass": 1.205
+   },
+   "target_only": {
+    "r_ci": [
+     0.9873,
+     0.9979
+    ],
+    "r_width": 0.0106,
+    "tv_width": 0.0462,
+    "mass_width": 0.079
+   },
+   "two_level": {
+    "r_ci": [
+     0.958,
+     0.9983
+    ],
+    "r_width": 0.0403,
+    "tv_width": 0.0876,
+    "mass_width": 0.197
+   }
+  },
+  "HSN/perch": {
+   "selected": "clip_softmax",
+   "point": {
+    "r": 0.9476,
+    "tv": 0.3127,
+    "mass": 1.026
+   },
+   "target_only": {
+    "r_ci": [
+     0.9121,
+     0.9679
+    ],
+    "r_width": 0.0558,
+    "tv_width": 0.1144,
+    "mass_width": 0.015
+   },
+   "two_level": {
+    "r_ci": [
+     0.9112,
+     0.9681
+    ],
+    "r_width": 0.057,
+    "tv_width": 0.1157,
+    "mass_width": 0.04
+   }
+  },
+  "CEB/birdnet": {
+   "selected": "average_anchor",
+   "point": {
+    "r": 0.8264,
+    "tv": 0.358,
+    "mass": 1.832
+   },
+   "target_only": {
+    "r_ci": [
+     0.7744,
+     0.861
+    ],
+    "r_width": 0.0866,
+    "tv_width": 0.0509,
+    "mass_width": 0.156
+   },
+   "two_level": {
+    "r_ci": [
+     0.7696,
+     0.8659
+    ],
+    "r_width": 0.0962,
+    "tv_width": 0.071,
+    "mass_width": 0.255
+   }
+  },
+  "CEB/perch": {
+   "selected": "clip_softmax",
+   "point": {
+    "r": 0.9724,
+    "tv": 0.1455,
+    "mass": 1.062
+   },
+   "target_only": {
+    "r_ci": [
+     0.9456,
+     0.9776
+    ],
+    "r_width": 0.032,
+    "tv_width": 0.0543,
+    "mass_width": 0.027
+   },
+   "two_level": {
+    "r_ci": [
+     0.9365,
+     0.9755
+    ],
+    "r_width": 0.0389,
+    "tv_width": 0.0585,
+    "mass_width": 0.088
+   }
+  },
+  "CEB/birdnetplus": {
+   "selected": "average_anchor",
+   "point": {
+    "r": 0.9463,
+    "tv": 0.1471,
+    "mass": 1.401
+   },
+   "target_only": {
+    "r_ci": [
+     0.9242,
+     0.9619
+    ],
+    "r_width": 0.0377,
+    "tv_width": 0.0463,
+    "mass_width": 0.153
+   },
+   "two_level": {
+    "r_ci": [
+     0.9153,
+     0.966
+    ],
+    "r_width": 0.0507,
+    "tv_width": 0.0593,
+    "mass_width": 0.193
+   }
+  },
+  "XCM/birdnet": {
+   "selected": "average_anchor",
+   "point": {
+    "r": 0.849,
+    "tv": 0.0915,
+    "mass": 0.941
+   },
+   "target_only": {
+    "r_ci": [
+     0.765,
+     0.9082
+    ],
+    "r_width": 0.1431,
+    "tv_width": 0.0291,
+    "mass_width": 0.056
+   },
+   "two_level": {
+    "r_ci": [
+     0.7008,
+     0.9096
+    ],
+    "r_width": 0.2088,
+    "tv_width": 0.0457,
+    "mass_width": 0.095
+   }
+  },
+  "XCM/perch": {
+   "selected": "clip_softmax",
+   "point": {
+    "r": 0.9604,
+    "tv": 0.0512,
+    "mass": 0.997
+   },
+   "target_only": {
+    "r_ci": [
+     0.9364,
+     0.9748
+    ],
+    "r_width": 0.0383,
+    "tv_width": 0.0155,
+    "mass_width": 0.01
+   },
+   "two_level": {
+    "r_ci": [
+     0.9238,
+     0.9728
+    ],
+    "r_width": 0.049,
+    "tv_width": 0.0232,
+    "mass_width": 0.046
+   }
+  },
+  "WUS/birdnet": {
+   "selected": "average_anchor",
+   "point": {
+    "r": 0.9218,
+    "tv": 0.1795,
+    "mass": 1.099
+   },
+   "target_only": {
+    "r_ci": [
+     0.7627,
+     0.9813
+    ],
+    "r_width": 0.2186,
+    "tv_width": 0.2127,
+    "mass_width": 0.213
+   },
+   "two_level": {
+    "r_ci": [
+     0.4165,
+     0.9792
+    ],
+    "r_width": 0.5627,
+    "tv_width": 0.3023,
+    "mass_width": 0.72
+   }
+  },
+  "WUS/birdnetplus": {
+   "selected": "average_anchor",
+   "point": {
+    "r": 0.7022,
+    "tv": 0.2622,
+    "mass": 1.06
+   },
+   "target_only": {
+    "r_ci": [
+     0.4687,
+     0.9276
+    ],
+    "r_width": 0.4589,
+    "tv_width": 0.2244,
+    "mass_width": 0.125
+   },
+   "two_level": {
+    "r_ci": [
+     0.3114,
+     0.9264
+    ],
+    "r_width": 0.615,
+    "tv_width": 0.3059,
+    "mass_width": 0.44
+   }
+  },
+  "WUS/perch": {
+   "selected": "clip_softmax",
+   "point": {
+    "r": 0.4873,
+    "tv": 0.4084,
+    "mass": 1.885
+   },
+   "target_only": {
+    "r_ci": [
+     0.2068,
+     0.8214
+    ],
+    "r_width": 0.6146,
+    "tv_width": 0.2476,
+    "mass_width": 1.098
+   },
+   "two_level": {
+    "r_ci": [
+     0.1858,
+     0.801
+    ],
+    "r_width": 0.6151,
+    "tv_width": 0.2645,
+    "mass_width": 1.181
+   }
+  }
+ },
+ "part_b": {
+  "PER/birdnet": {
+   "K_used": 47,
+   "mean_w_hier": 0.1142,
+   "mean_w_boot": 0.0636,
+   "width_ratio": 2.296
+  },
+  "PER/perch": {
+   "K_used": 47,
+   "mean_w_hier": 0.1142,
+   "mean_w_boot": 0.0635,
+   "width_ratio": 2.294
+  },
+  "NES/birdnet": {
+   "K_used": 26,
+   "mean_w_hier": 0.0946,
+   "mean_w_boot": 0.0697,
+   "width_ratio": 1.834
+  },
+  "NES/perch": {
+   "K_used": 26,
+   "mean_w_hier": 0.093,
+   "mean_w_boot": 0.0733,
+   "width_ratio": 1.702
+  },
+  "WUS/birdnet": {
+   "K_used": 12,
+   "mean_w_hier": 0.21,
+   "mean_w_boot": 0.1038,
+   "width_ratio": 3.344
+  },
+  "WUS/perch": {
+   "K_used": 12,
+   "mean_w_hier": 0.21,
+   "mean_w_boot": 0.1044,
+   "width_ratio": 3.381
+  },
+  "CEB/birdnet": {
+   "K_used": 25,
+   "mean_w_hier": 0.052,
+   "mean_w_boot": 0.0618,
+   "width_ratio": 0.839
+  },
+  "CEB/perch": {
+   "K_used": 25,
+   "mean_w_hier": 0.052,
+   "mean_w_boot": 0.0613,
+   "width_ratio": 0.849
+  }
+ },
+ "part_a_summary": {
+  "mean_r_width_ratio": 2.392,
+  "max_r_width_ratio": 8.597,
+  "by_cell": {
+   "PER/birdnet": 1.009,
+   "PER/perch": 1.026,
+   "NES/birdnet": 5.616,
+   "NES/perch": 1.06,
+   "UHH/birdnet": 4.814,
+   "UHH/perch": 8.597,
+   "HSN/birdnet": 3.802,
+   "HSN/perch": 1.022,
+   "CEB/birdnet": 1.111,
+   "CEB/perch": 1.216,
+   "CEB/birdnetplus": 1.345,
+   "XCM/birdnet": 1.459,
+   "XCM/perch": 1.279,
+   "WUS/birdnet": 2.574,
+   "WUS/birdnetplus": 1.34,
+   "WUS/perch": 1.001
+  }
+ }
+}
