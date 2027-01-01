@@ -1,136 +1,325 @@
 {
- "site": "INCT17",
- "K": 15,
- "species": [
-  "ADEDIP",
-  "AMEPIC",
-  "BOARAN",
-  "DENMIN",
-  "DENNAN",
-  "ELAMAT",
-  "LEPFUS",
-  "LEPLAB",
-  "LEPPOD",
-  "PHYALB",
-  "PHYCUV",
-  "PHYNAT",
-  "PHYSAU",
-  "PITAZU",
-  "SCIFUV"
- ],
- "n_source_recordings": 160,
- "n_target_recordings": 194,
- "n_source_clips": 960,
- "n_target_clips": 1164,
- "source_labels_per_clip": 3.204,
- "target_labels_per_clip": 2.502,
- "target_multilabel_frac": 0.674,
- "prior_tv": 0.1689,
- "estimators": {
-  "source_prior": {
-   "pearson": 0.8762,
-   "tv": 0.1689,
-   "mae": 0.0728,
-   "sum_q": 3.204
+ "sites": {
+  "INCT17": {
+   "site": "INCT17",
+   "K": 15,
+   "species": [
+    "ADEDIP",
+    "AMEPIC",
+    "BOARAN",
+    "DENMIN",
+    "DENNAN",
+    "ELAMAT",
+    "LEPFUS",
+    "LEPLAB",
+    "LEPPOD",
+    "PHYALB",
+    "PHYCUV",
+    "PHYNAT",
+    "PHYSAU",
+    "PITAZU",
+    "SCIFUV"
+   ],
+   "n_source_recordings": 160,
+   "n_target_recordings": 194,
+   "n_source_clips": 960,
+   "n_target_clips": 1164,
+   "source_labels_per_clip": 3.204,
+   "target_labels_per_clip": 2.502,
+   "target_multilabel_frac": 0.674,
+   "prior_tv": 0.1689,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.8762,
+     "tv": 0.1689,
+     "mae": 0.0728,
+     "sum_q": 3.204
+    },
+    "mean_sig": {
+     "pearson": 0.9852,
+     "tv": 0.0504,
+     "mae": 0.0173,
+     "sum_q": 2.485
+    },
+    "mean_cs": {
+     "pearson": 0.9477,
+     "tv": 0.1435,
+     "mae": 0.1002,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": 0.867,
+     "tv": 0.191,
+     "mae": 0.1007,
+     "sum_q": 1.0
+    },
+    "bbse_sig": {
+     "pearson": 0.9769,
+     "tv": 0.0966,
+     "mae": 0.0313,
+     "sum_q": 2.326
+    },
+    "bbse_cs": {
+     "pearson": 0.9683,
+     "tv": 0.0983,
+     "mae": 0.0574,
+     "sum_q": 3.12
+    },
+    "acc_cs": {
+     "pearson": 0.9359,
+     "tv": 0.1423,
+     "mae": 0.0906,
+     "sum_q": 3.55
+    },
+    "ta_cs": {
+     "pearson": 0.9507,
+     "tv": 0.1158,
+     "mae": 0.0511,
+     "sum_q": 1.795
+    },
+    "agme": {
+     "pearson": 0.9879,
+     "tv": 0.0613,
+     "mae": 0.1001,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0584,
+     "saturation": 0.758,
+     "pearson": 0.9769,
+     "r_vs_anchor": 0.8701,
+     "sum_q": 2.326
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0075,
+     "saturation": 0.216,
+     "pearson": 0.9683,
+     "r_vs_anchor": 0.9149,
+     "sum_q": 3.12
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "sigmoid",
+     "clip_softmax"
+    ],
+    "selected": "average_anchor",
+    "pearson": 0.9714,
+    "tv": 0.0932,
+    "sum_q": 2.149,
+    "mass_ratio": 0.859
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.2613,
+     "micro_f1": 0.3723
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.501,
+     "micro_f1": 0.7205
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.3324,
+     "micro_f1": 0.5039
+    },
+    "top_1": {
+     "macro_f1": 0.3297,
+     "micro_f1": 0.5015
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.5165,
+     "micro_f1": 0.7216
+    }
+   }
   },
-  "mean_sig": {
-   "pearson": 0.9852,
-   "tv": 0.0504,
-   "mae": 0.0173,
-   "sum_q": 2.485
-  },
-  "mean_cs": {
-   "pearson": 0.9477,
-   "tv": 0.1435,
-   "mae": 0.1002,
-   "sum_q": 1.0
-  },
-  "anchor": {
-   "pearson": 0.867,
-   "tv": 0.191,
-   "mae": 0.1007,
-   "sum_q": 1.0
-  },
-  "bbse_sig": {
-   "pearson": 0.9769,
-   "tv": 0.0966,
-   "mae": 0.0313,
-   "sum_q": 2.326
-  },
-  "bbse_cs": {
-   "pearson": 0.9683,
-   "tv": 0.0983,
-   "mae": 0.0574,
-   "sum_q": 3.12
-  },
-  "acc_cs": {
-   "pearson": 0.9359,
-   "tv": 0.1423,
-   "mae": 0.0906,
-   "sum_q": 3.55
-  },
-  "ta_cs": {
-   "pearson": 0.9507,
-   "tv": 0.1158,
-   "mae": 0.0511,
-   "sum_q": 1.795
-  },
-  "agme": {
-   "pearson": 0.9879,
-   "tv": 0.0613,
-   "mae": 0.1001,
-   "sum_q": 1.0
+  "INCT20955": {
+   "site": "INCT20955",
+   "K": 10,
+   "species": [
+    "BOABIS",
+    "BOAFAB",
+    "BOALEP",
+    "BOAPRA",
+    "DENMIN",
+    "ELABIC",
+    "LEPLAT",
+    "PHYCUV",
+    "SCIPER",
+    "SPHSUR"
+   ],
+   "n_source_recordings": 227,
+   "n_target_recordings": 245,
+   "n_source_clips": 1362,
+   "n_target_clips": 1470,
+   "source_labels_per_clip": 2.763,
+   "target_labels_per_clip": 2.067,
+   "target_multilabel_frac": 0.627,
+   "prior_tv": 0.2499,
+   "estimators": {
+    "source_prior": {
+     "pearson": 0.8178,
+     "tv": 0.2499,
+     "mae": 0.1085,
+     "sum_q": 2.763
+    },
+    "mean_sig": {
+     "pearson": 0.9648,
+     "tv": 0.107,
+     "mae": 0.0425,
+     "sum_q": 2.109
+    },
+    "mean_cs": {
+     "pearson": 0.9746,
+     "tv": 0.1396,
+     "mae": 0.1067,
+     "sum_q": 1.0
+    },
+    "anchor": {
+     "pearson": 0.925,
+     "tv": 0.207,
+     "mae": 0.1067,
+     "sum_q": 1.0
+    },
+    "bbse_sig": {
+     "pearson": 0.9361,
+     "tv": 0.1494,
+     "mae": 0.0663,
+     "sum_q": 1.924
+    },
+    "bbse_cs": {
+     "pearson": 0.9905,
+     "tv": 0.1794,
+     "mae": 0.1,
+     "sum_q": 2.446
+    },
+    "acc_cs": {
+     "pearson": 0.9788,
+     "tv": 0.1376,
+     "mae": 0.0734,
+     "sum_q": 2.339
+    },
+    "ta_cs": {
+     "pearson": 0.945,
+     "tv": 0.157,
+     "mae": 0.0672,
+     "sum_q": 1.554
+    },
+    "agme": {
+     "pearson": 0.9219,
+     "tv": 0.1674,
+     "mae": 0.1149,
+     "sum_q": 1.0
+    }
+   },
+   "candidates": {
+    "sigmoid": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0958,
+     "saturation": 0.747,
+     "pearson": 0.9361,
+     "r_vs_anchor": 0.9102,
+     "sum_q": 1.924
+    },
+    "clip_softmax": {
+     "gate": true,
+     "source_neg_mean_prob": 0.0403,
+     "saturation": 0.291,
+     "pearson": 0.9905,
+     "r_vs_anchor": 0.943,
+     "sum_q": 2.446
+    }
+   },
+   "protocol": {
+    "accepted": [
+     "sigmoid",
+     "clip_softmax"
+    ],
+    "selected": "average_anchor",
+    "pearson": 0.9805,
+    "tv": 0.1181,
+    "sum_q": 1.79,
+    "mass_ratio": 0.866
+   },
+   "screening": {
+    "raw_0.5": {
+     "macro_f1": 0.2277,
+     "micro_f1": 0.4541
+    },
+    "pmt_bbse": {
+     "macro_f1": 0.347,
+     "micro_f1": 0.6379
+    },
+    "pmt_anchor": {
+     "macro_f1": 0.2834,
+     "micro_f1": 0.5337
+    },
+    "top_1": {
+     "macro_f1": 0.2793,
+     "micro_f1": 0.5212
+    },
+    "oracle_target_tuned": {
+     "macro_f1": 0.4002,
+     "micro_f1": 0.6539
+    }
+   }
   }
  },
- "candidates": {
-  "sigmoid": {
-   "gate": true,
-   "source_neg_mean_prob": 0.0584,
-   "saturation": 0.758,
-   "pearson": 0.9769,
-   "r_vs_anchor": 0.8701,
-   "sum_q": 2.326
+ "summary": {
+  "INCT17": {
+   "K": 15,
+   "n_source_recordings": 160,
+   "n_target_recordings": 194,
+   "prior_tv": 0.1689,
+   "source_labels_per_clip": 3.204,
+   "target_labels_per_clip": 2.502,
+   "target_multilabel_frac": 0.674,
+   "agme": 0.9879,
+   "mean_sig": 0.9852,
+   "mean_cs": 0.9477,
+   "anchor": 0.867,
+   "protocol": {
+    "accepted": [
+     "sigmoid",
+     "clip_softmax"
+    ],
+    "selected": "average_anchor",
+    "pearson": 0.9714,
+    "tv": 0.0932,
+    "sum_q": 2.149,
+    "mass_ratio": 0.859
+   },
+   "pmt_macro": 0.501,
+   "raw_macro": 0.2613
   },
-  "clip_softmax": {
-   "gate": true,
-   "source_neg_mean_prob": 0.0075,
-   "saturation": 0.216,
-   "pearson": 0.9683,
-   "r_vs_anchor": 0.9149,
-   "sum_q": 3.12
-  }
- },
- "protocol": {
-  "accepted": [
-   "sigmoid",
-   "clip_softmax"
-  ],
-  "selected": "average_anchor",
-  "pearson": 0.9714,
-  "tv": 0.0932,
-  "sum_q": 2.149,
-  "mass_ratio": 0.859
- },
- "screening": {
-  "raw_0.5": {
-   "macro_f1": 0.2613,
-   "micro_f1": 0.3723
-  },
-  "pmt_bbse": {
-   "macro_f1": 0.501,
-   "micro_f1": 0.7205
-  },
-  "pmt_anchor": {
-   "macro_f1": 0.3324,
-   "micro_f1": 0.5039
-  },
-  "top_1": {
-   "macro_f1": 0.3297,
-   "micro_f1": 0.5015
-  },
-  "oracle_target_tuned": {
-   "macro_f1": 0.5165,
-   "micro_f1": 0.7216
+  "INCT20955": {
+   "K": 10,
+   "n_source_recordings": 227,
+   "n_target_recordings": 245,
+   "prior_tv": 0.2499,
+   "source_labels_per_clip": 2.763,
+   "target_labels_per_clip": 2.067,
+   "target_multilabel_frac": 0.627,
+   "agme": 0.9219,
+   "mean_sig": 0.9648,
+   "mean_cs": 0.9746,
+   "anchor": 0.925,
+   "protocol": {
+    "accepted": [
+     "sigmoid",
+     "clip_softmax"
+    ],
+    "selected": "average_anchor",
+    "pearson": 0.9805,
+    "tv": 0.1181,
+    "sum_q": 1.79,
+    "mass_ratio": 0.866
+   },
+   "pmt_macro": 0.347,
+   "raw_macro": 0.2277
   }
  }
 }
