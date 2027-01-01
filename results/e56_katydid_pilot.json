@@ -1,0 +1,124 @@
+{
+ "site_source": "KBH01",
+ "site_target": "DPS01",
+ "K": 5,
+ "species": [
+  "AD",
+  "AS",
+  "ED",
+  "EL",
+  "PT"
+ ],
+ "n_source_recordings": 6,
+ "n_target_recordings": 5,
+ "n_source_clips": 360,
+ "n_target_clips": 300,
+ "source_labels_per_clip": 0.125,
+ "target_labels_per_clip": 0.113,
+ "target_multilabel_frac": 0.003,
+ "prior_tv": 0.3784,
+ "estimators": {
+  "source_prior": {
+   "pearson": 0.4473,
+   "tv": 0.3784,
+   "mae": 0.0172,
+   "sum_q": 0.125
+  },
+  "mean_sig": {
+   "pearson": 0.5807,
+   "tv": 0.3363,
+   "mae": 0.0784,
+   "sum_q": 0.505
+  },
+  "mean_cs": {
+   "pearson": 0.2996,
+   "tv": 0.511,
+   "mae": 0.1773,
+   "sum_q": 1.0
+  },
+  "anchor": {
+   "pearson": 0.1658,
+   "tv": 0.5551,
+   "mae": 0.1787,
+   "sum_q": 1.0
+  },
+  "bbse_sig": {
+   "pearson": 0.4473,
+   "tv": 0.3784,
+   "mae": 0.0172,
+   "sum_q": 0.125
+  },
+  "bbse_cs": {
+   "pearson": 0.4473,
+   "tv": 0.3784,
+   "mae": 0.0172,
+   "sum_q": 0.125
+  },
+  "acc_cs": {
+   "pearson": 0.4473,
+   "tv": 0.3784,
+   "mae": 0.0172,
+   "sum_q": 0.125
+  },
+  "ta_cs": {
+   "pearson": 0.1594,
+   "tv": 0.5596,
+   "mae": 0.3534,
+   "sum_q": 1.88
+  },
+  "agme": {
+   "pearson": 0.3723,
+   "tv": 0.4447,
+   "mae": 0.1773,
+   "sum_q": 1.0
+  }
+ },
+ "candidates": {
+  "sigmoid": {
+   "gate": false,
+   "source_neg_mean_prob": 0.0566,
+   "saturation": 3.6,
+   "pearson": 0.4473,
+   "r_vs_anchor": 0.9413,
+   "sum_q": 0.125
+  },
+  "clip_softmax": {
+   "gate": false,
+   "source_neg_mean_prob": 0.2067,
+   "saturation": 6.88,
+   "pearson": 0.4473,
+   "r_vs_anchor": 0.9413,
+   "sum_q": 0.125
+  }
+ },
+ "protocol": {
+  "accepted": [],
+  "selected": "anchor_fallback",
+  "pearson": 0.1658,
+  "tv": 0.5551,
+  "sum_q": 1.0,
+  "mass_ratio": 8.824
+ },
+ "screening": {
+  "raw_0.5": {
+   "macro_f1": 0.0644,
+   "micro_f1": 0.0685
+  },
+  "pmt_bbse": {
+   "macro_f1": 0.0499,
+   "micro_f1": 0.0599
+  },
+  "pmt_anchor": {
+   "macro_f1": 0.0499,
+   "micro_f1": 0.0599
+  },
+  "top_1": {
+   "macro_f1": 0.0499,
+   "micro_f1": 0.0599
+  },
+  "oracle_target_tuned": {
+   "macro_f1": 0.1125,
+   "micro_f1": 0.0627
+  }
+ }
+}
