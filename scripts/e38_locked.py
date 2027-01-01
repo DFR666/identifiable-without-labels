@@ -78,7 +78,7 @@ def rules_for(c):
     q_avg, rep_avg, _ = P23.select_avg(c["cands"], c["anchor"])
     out = {}
     q_anch = np.clip(c["anchor"], EPS, 1 - EPS)
-    for name, q, rep in [("anchor", q_anch, "sigmoid"), ("locked", q_anc, rep_anc), ("avg", q_avg, rep_avg)]:
+    for name, q, rep in [("anchor", q_anch, "clip_softmax"), ("locked", q_anc, rep_anc), ("avg", q_avg, rep_avg)]:
         Pmat = c["Ptc"] if rep in ("average_anchor", "clip_softmax") else c["Pts"]
         m = prior_metrics(q, c["qt"])
         out[name] = {"r": m["pearson"], "tv": m["tv_norm"], "mass_ratio": float(m["sum_q"] / max(c["qt"].sum(), 1e-9)),
