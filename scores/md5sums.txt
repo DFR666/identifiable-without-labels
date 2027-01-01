@@ -164,3 +164,6 @@ e4b0d39c24978da2a24a463e941d1f9b  scores/e6_scores/UHH_unlab_perch_s0_c0007.npz
 b4d3b6153eabb6e05b7beed9cb2ddae6  scores/e6_style_cache/PER_zeroshot_perch.npz
 a7fbaf40a5b3021869f8cf1a2ce0bbb9  scores/e6_style_cache/UHH_zeroshot_birdnet.npz
 28789668ba9eca58a3357fce0cb9c7af  scores/e6_style_cache/UHH_zeroshot_perch.npz
+8e96f1d01296757879cc151f7c6f07da  scores/e42_ceb_birdmae.npz
+985dc2ae9a64a1f0dfcf8e275d5453c4  scores/e42_wus_birdmae.npz
+4109a12105c9d6c4c0464f39b0ee66e1  scores/e42_kenya_birdmae.npz
