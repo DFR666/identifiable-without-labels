@@ -38,7 +38,7 @@ from e46_agme_repair import acc_quantile, agme_variants
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, "data", "anura")
-SITE = "INCT17"
+SITE = sys.argv[1] if len(sys.argv) > 1 else "INCT17"
 EPS = 0.001
 B = 500
 RNG = np.random.default_rng(11)
@@ -187,9 +187,9 @@ def main():
     rules["top_1"][np.arange(len(Ptc)), Ptc.argmax(1)] = 1
     rules["oracle_target_tuned"] = (Ptc >= tune_thresholds(Ptc, Yt)[None, :]).astype(int)
     out["screening"] = {rn: dict(zip(["macro_f1", "micro_f1"], [round(float(v), 4) for v in f1s(pr, Yt)])) for rn, pr in rules.items()}
-    with open(os.path.join(OUT, "e55_anura_pilot.json"), "w") as f:
+    with open(os.path.join(OUT, f"e55_anura_{SITE}.json"), "w") as f:
         json.dump(out, f, indent=1)
-    L = ["# E55 cross-taxa pilot: AnuraSet (INCT17)", "",
+    L = ["# E55 cross-taxa pilot: AnuraSet ({SITE})", "",
          f"K={K}; source {len(src_files)} recordings / {len(Ys)} clips ({out['source_labels_per_clip']} labels/clip); "
          f"target {len(tgt_files)} recordings / {len(Yt)} clips ({out['target_labels_per_clip']} labels/clip, {out['target_multilabel_frac']} multi-label); prior TV {out['prior_tv']}.", "",
          "| Estimator | r | TV | MAE | mass |", "|---|---|---|---|---|"]
@@ -203,9 +203,9 @@ def main():
           "| Rule | macro-F1 | micro-F1 |", "|---|---|---|"]
     for rn, v in out["screening"].items():
         L.append(f"| {rn} | {v['macro_f1']} | {v['micro_f1']} |")
-    with open(os.path.join(OUT, "e55_anura_pilot.md"), "w", encoding="utf-8") as f:
+    with open(os.path.join(OUT, f"e55_anura_{SITE}.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(L) + "\n")
-    print("saved e55_anura_pilot", json.dumps(out["estimators"], indent=0), flush=True)
+    print("saved", SITE, json.dumps(out["estimators"], indent=0), flush=True)
 
 
 if __name__ == "__main__":
