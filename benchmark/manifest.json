@@ -1,6 +1,6 @@
 {
  "benchmark": "identifiable-without-labels",
- "version": "v1.1",
+ "version": "v1.2",
  "cells": [
   {
    "cell": "PER/birdnet",
@@ -19,7 +19,8 @@
    "r_locked": "0.9372",
    "r_anchor_rule": "0.9372",
    "pmt_macro_protocol": "0.2708",
-   "pmt_macro_anchor": "0.2388"
+   "pmt_macro_anchor": "0.2388",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "PER/perch",
@@ -38,7 +39,8 @@
    "r_locked": "0.7175",
    "r_anchor_rule": "0.6933",
    "pmt_macro_protocol": "0.1708",
-   "pmt_macro_anchor": "0.1764"
+   "pmt_macro_anchor": "0.1764",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "NES/birdnet",
@@ -57,7 +59,8 @@
    "r_locked": "0.9765",
    "r_anchor_rule": "0.9743",
    "pmt_macro_protocol": "0.4882",
-   "pmt_macro_anchor": "0.5026"
+   "pmt_macro_anchor": "0.5026",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "NES/perch",
@@ -76,7 +79,8 @@
    "r_locked": "0.7291",
    "r_anchor_rule": "0.6997",
    "pmt_macro_protocol": "0.3695",
-   "pmt_macro_anchor": "0.3732"
+   "pmt_macro_anchor": "0.3732",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "UHH/birdnet",
@@ -95,7 +99,8 @@
    "r_locked": "0.8815",
    "r_anchor_rule": "0.9486",
    "pmt_macro_protocol": "0.2916",
-   "pmt_macro_anchor": "0.3127"
+   "pmt_macro_anchor": "0.3127",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "UHH/perch",
@@ -114,7 +119,8 @@
    "r_locked": "0.9351",
    "r_anchor_rule": "0.6852",
    "pmt_macro_protocol": "0.2542",
-   "pmt_macro_anchor": "0.2365"
+   "pmt_macro_anchor": "0.2365",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "HSN/birdnet",
@@ -133,7 +139,8 @@
    "r_locked": "0.9979",
    "r_anchor_rule": "0.9942",
    "pmt_macro_protocol": "0.5017",
-   "pmt_macro_anchor": "0.5033"
+   "pmt_macro_anchor": "0.5033",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "HSN/perch",
@@ -152,7 +159,8 @@
    "r_locked": "0.9476",
    "r_anchor_rule": "0.9441",
    "pmt_macro_protocol": "0.3286",
-   "pmt_macro_anchor": "0.3583"
+   "pmt_macro_anchor": "0.3583",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "CEB/birdnet",
@@ -171,7 +179,8 @@
    "r_locked": "0.8572",
    "r_anchor_rule": "0.8917",
    "pmt_macro_protocol": "0.2529",
-   "pmt_macro_anchor": "0.2452"
+   "pmt_macro_anchor": "0.2452",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "CEB/perch",
@@ -190,7 +199,8 @@
    "r_locked": "0.9724",
    "r_anchor_rule": "0.951",
    "pmt_macro_protocol": "0.342",
-   "pmt_macro_anchor": "0.3464"
+   "pmt_macro_anchor": "0.3464",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "CEB/birdnetplus",
@@ -209,7 +219,8 @@
    "r_locked": "0.9444",
    "r_anchor_rule": "0.9288",
    "pmt_macro_protocol": "0.4382",
-   "pmt_macro_anchor": "0.3813"
+   "pmt_macro_anchor": "0.3813",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "XCM/birdnet",
@@ -228,7 +239,8 @@
    "r_locked": "0.9619",
    "r_anchor_rule": "0.9638",
    "pmt_macro_protocol": "0.8795",
-   "pmt_macro_anchor": "0.9219"
+   "pmt_macro_anchor": "0.9219",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "XCM/perch",
@@ -247,7 +259,8 @@
    "r_locked": "0.9604",
    "r_anchor_rule": "0.9849",
    "pmt_macro_protocol": "0.9199",
-   "pmt_macro_anchor": "0.9497"
+   "pmt_macro_anchor": "0.9497",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "WUS/birdnet",
@@ -266,7 +279,8 @@
    "r_locked": "0.7666",
    "r_anchor_rule": "0.8703",
    "pmt_macro_protocol": "0.3212",
-   "pmt_macro_anchor": "0.3611"
+   "pmt_macro_anchor": "0.3611",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "WUS/birdnetplus",
@@ -285,7 +299,8 @@
    "r_locked": "0.6019",
    "r_anchor_rule": "0.5244",
    "pmt_macro_protocol": "0.3777",
-   "pmt_macro_anchor": "0.4067"
+   "pmt_macro_anchor": "0.4067",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "WUS/perch",
@@ -304,7 +319,8 @@
    "r_locked": "0.4873",
    "r_anchor_rule": "0.3587",
    "pmt_macro_protocol": "0.2633",
-   "pmt_macro_anchor": "0.3302"
+   "pmt_macro_anchor": "0.3302",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "CEB/birdmae",
@@ -323,7 +339,8 @@
    "r_locked": "0.7245",
    "r_anchor_rule": "0.8206",
    "pmt_macro_protocol": "0.3311",
-   "pmt_macro_anchor": "0.3615"
+   "pmt_macro_anchor": "0.3615",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "WUS/birdmae",
@@ -342,7 +359,8 @@
    "r_locked": "0.1609",
    "r_anchor_rule": "0.1609",
    "pmt_macro_protocol": "0.3635",
-   "pmt_macro_anchor": "0.3635"
+   "pmt_macro_anchor": "0.3635",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "Kenya/birdmae",
@@ -361,7 +379,8 @@
    "r_locked": "0.4704",
    "r_anchor_rule": "0.4704",
    "pmt_macro_protocol": "0.1831",
-   "pmt_macro_anchor": "0.1831"
+   "pmt_macro_anchor": "0.1831",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "Kenya/birdnet",
@@ -380,7 +399,8 @@
    "r_locked": "0.7293",
    "r_anchor_rule": "0.7293",
    "pmt_macro_protocol": "0.2091",
-   "pmt_macro_anchor": "0.1858"
+   "pmt_macro_anchor": "0.1858",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "Kenya/perch",
@@ -399,7 +419,8 @@
    "r_locked": "0.6283",
    "r_anchor_rule": "0.736",
    "pmt_macro_protocol": "0.2073",
-   "pmt_macro_anchor": "0.2092"
+   "pmt_macro_anchor": "0.2092",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "Kenya/birdnetplus",
@@ -418,159 +439,328 @@
    "r_locked": "0.5004",
    "r_anchor_rule": "0.8655",
    "pmt_macro_protocol": "0.2616",
-   "pmt_macro_anchor": "0.2428"
+   "pmt_macro_anchor": "0.2428",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "ENA/birdnet",
    "collection": "ENA",
    "backbone": "birdnet",
-   "K": 34,
-   "target_recordings": 199,
-   "labels_per_clip": 1.189,
-   "multilabel_frac": 0.335,
-   "prior_tv": 0.3719,
-   "r_agme_a1": 0.7965,
-   "r_mean_sig": 0.7587,
-   "r_mean_cs": 0.5165,
-   "r_anchor": 0.4648,
-   "r_protocol_avg": 0.7586,
+   "K": "34",
+   "target_recordings": "199",
+   "labels_per_clip": "1.189",
+   "multilabel_frac": "0.335",
+   "prior_tv": "0.3719",
+   "r_agme_a1": "0.7965",
+   "r_mean_sig": "0.7587",
+   "r_mean_cs": "0.5165",
+   "r_anchor": "0.4648",
+   "r_protocol_avg": "0.7586",
    "r_locked": "\u2014",
    "r_anchor_rule": "\u2014",
-   "pmt_macro_protocol": 0.2973,
-   "pmt_macro_anchor": 0.3325
+   "pmt_macro_protocol": "0.2973",
+   "pmt_macro_anchor": "0.3325",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "ENA/perch",
    "collection": "ENA",
    "backbone": "perch",
-   "K": 34,
-   "target_recordings": 199,
-   "labels_per_clip": 1.189,
-   "multilabel_frac": 0.335,
-   "prior_tv": 0.3719,
-   "r_agme_a1": 0.9179,
-   "r_mean_sig": 0.2891,
-   "r_mean_cs": 0.8739,
-   "r_anchor": 0.8707,
-   "r_protocol_avg": 0.9436,
+   "K": "34",
+   "target_recordings": "199",
+   "labels_per_clip": "1.189",
+   "multilabel_frac": "0.335",
+   "prior_tv": "0.3719",
+   "r_agme_a1": "0.9179",
+   "r_mean_sig": "0.2891",
+   "r_mean_cs": "0.8739",
+   "r_anchor": "0.8707",
+   "r_protocol_avg": "0.9436",
    "r_locked": "\u2014",
    "r_anchor_rule": "\u2014",
-   "pmt_macro_protocol": 0.4104,
-   "pmt_macro_anchor": 0.5084
+   "pmt_macro_protocol": "0.4104",
+   "pmt_macro_anchor": "0.5084",
+   "r_protocol_rule": "clip-softmax"
   },
   {
    "cell": "ENA/birdnetplus",
    "collection": "ENA",
    "backbone": "birdnetplus",
-   "K": 34,
-   "target_recordings": 199,
-   "labels_per_clip": 1.189,
-   "multilabel_frac": 0.335,
-   "prior_tv": 0.3719,
-   "r_agme_a1": 0.9935,
-   "r_mean_sig": 0.9881,
-   "r_mean_cs": 0.9837,
-   "r_anchor": 0.9622,
-   "r_protocol_avg": 0.9904,
+   "K": "34",
+   "target_recordings": "199",
+   "labels_per_clip": "1.189",
+   "multilabel_frac": "0.335",
+   "prior_tv": "0.3719",
+   "r_agme_a1": "0.9935",
+   "r_mean_sig": "0.9881",
+   "r_mean_cs": "0.9837",
+   "r_anchor": "0.9622",
+   "r_protocol_avg": "0.9904",
    "r_locked": "\u2014",
    "r_anchor_rule": "\u2014",
-   "pmt_macro_protocol": 0.5863,
-   "pmt_macro_anchor": 0.583
+   "pmt_macro_protocol": "0.5863",
+   "pmt_macro_anchor": "0.583",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "ENA/birdmae",
    "collection": "ENA",
    "backbone": "birdmae",
-   "K": 34,
-   "target_recordings": 199,
-   "labels_per_clip": 1.189,
-   "multilabel_frac": 0.335,
-   "prior_tv": 0.3719,
-   "r_agme_a1": 0.8606,
-   "r_mean_sig": 0.6785,
-   "r_mean_cs": 0.8189,
-   "r_anchor": 0.8523,
-   "r_protocol_avg": 0.8969,
+   "K": "34",
+   "target_recordings": "199",
+   "labels_per_clip": "1.189",
+   "multilabel_frac": "0.335",
+   "prior_tv": "0.3719",
+   "r_agme_a1": "0.8606",
+   "r_mean_sig": "0.6785",
+   "r_mean_cs": "0.8189",
+   "r_anchor": "0.8523",
+   "r_protocol_avg": "0.8969",
    "r_locked": "\u2014",
    "r_anchor_rule": "\u2014",
-   "pmt_macro_protocol": 0.3814,
-   "pmt_macro_anchor": 0.4998
+   "pmt_macro_protocol": "0.3814",
+   "pmt_macro_anchor": "0.4998",
+   "r_protocol_rule": "clip-softmax"
   },
   {
    "cell": "WGH/birdnet",
    "collection": "WGH",
    "backbone": "birdnet",
-   "K": 44,
-   "target_recordings": 306,
-   "labels_per_clip": 0.19,
-   "multilabel_frac": 0.018,
-   "prior_tv": 0.5563,
-   "r_agme_a1": 0.4573,
-   "r_mean_sig": 0.299,
-   "r_mean_cs": 0.3002,
-   "r_anchor": 0.1811,
-   "r_protocol_avg": 0.2503,
+   "K": "44",
+   "target_recordings": "306",
+   "labels_per_clip": "0.19",
+   "multilabel_frac": "0.018",
+   "prior_tv": "0.5563",
+   "r_agme_a1": "0.4573",
+   "r_mean_sig": "0.299",
+   "r_mean_cs": "0.3002",
+   "r_anchor": "0.1811",
+   "r_protocol_avg": "0.2503",
    "r_locked": "\u2014",
    "r_anchor_rule": "\u2014",
-   "pmt_macro_protocol": 0.0446,
-   "pmt_macro_anchor": 0.0399
+   "pmt_macro_protocol": "0.0446",
+   "pmt_macro_anchor": "0.0399",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "WGH/perch",
    "collection": "WGH",
    "backbone": "perch",
-   "K": 44,
-   "target_recordings": 306,
-   "labels_per_clip": 0.19,
-   "multilabel_frac": 0.018,
-   "prior_tv": 0.5563,
-   "r_agme_a1": 0.4586,
-   "r_mean_sig": -0.1359,
-   "r_mean_cs": 0.1731,
-   "r_anchor": 0.1821,
-   "r_protocol_avg": 0.1809,
+   "K": "44",
+   "target_recordings": "306",
+   "labels_per_clip": "0.19",
+   "multilabel_frac": "0.018",
+   "prior_tv": "0.5563",
+   "r_agme_a1": "0.4586",
+   "r_mean_sig": "-0.1359",
+   "r_mean_cs": "0.1731",
+   "r_anchor": "0.1821",
+   "r_protocol_avg": "0.1809",
    "r_locked": "\u2014",
    "r_anchor_rule": "\u2014",
-   "pmt_macro_protocol": 0.0501,
-   "pmt_macro_anchor": 0.0501
+   "pmt_macro_protocol": "0.0501",
+   "pmt_macro_anchor": "0.0501",
+   "r_protocol_rule": "anchor guard"
   },
   {
    "cell": "WGH/birdnetplus",
    "collection": "WGH",
    "backbone": "birdnetplus",
-   "K": 44,
-   "target_recordings": 306,
-   "labels_per_clip": 0.19,
-   "multilabel_frac": 0.018,
-   "prior_tv": 0.5563,
-   "r_agme_a1": 0.3517,
-   "r_mean_sig": 0.2371,
-   "r_mean_cs": 0.166,
-   "r_anchor": -0.0157,
-   "r_protocol_avg": 0.1369,
+   "K": "44",
+   "target_recordings": "306",
+   "labels_per_clip": "0.19",
+   "multilabel_frac": "0.018",
+   "prior_tv": "0.5563",
+   "r_agme_a1": "0.3517",
+   "r_mean_sig": "0.2371",
+   "r_mean_cs": "0.166",
+   "r_anchor": "-0.0157",
+   "r_protocol_avg": "0.1369",
    "r_locked": "\u2014",
    "r_anchor_rule": "\u2014",
-   "pmt_macro_protocol": 0.0516,
-   "pmt_macro_anchor": 0.059
+   "pmt_macro_protocol": "0.0516",
+   "pmt_macro_anchor": "0.059",
+   "r_protocol_rule": "three-way average"
   },
   {
    "cell": "WGH/birdmae",
    "collection": "WGH",
    "backbone": "birdmae",
-   "K": 41,
-   "target_recordings": 306,
-   "labels_per_clip": 0.19,
-   "multilabel_frac": 0.018,
-   "prior_tv": 0.5563,
-   "r_agme_a1": 0.3088,
-   "r_mean_sig": -0.0769,
-   "r_mean_cs": -0.0854,
-   "r_anchor": 0.0179,
-   "r_protocol_avg": 0.0164,
+   "K": "41",
+   "target_recordings": "306",
+   "labels_per_clip": "0.19",
+   "multilabel_frac": "0.018",
+   "prior_tv": "0.5563",
+   "r_agme_a1": "0.3088",
+   "r_mean_sig": "-0.0769",
+   "r_mean_cs": "-0.0854",
+   "r_anchor": "0.0179",
+   "r_protocol_avg": "0.0164",
    "r_locked": "\u2014",
    "r_anchor_rule": "\u2014",
-   "pmt_macro_protocol": 0.0434,
-   "pmt_macro_anchor": 0.0434
+   "pmt_macro_protocol": "0.0434",
+   "pmt_macro_anchor": "0.0434",
+   "r_protocol_rule": "anchor guard"
+  },
+  {
+   "cell": "WABAD/birdnet",
+   "collection": "WABAD",
+   "backbone": "birdnet",
+   "K": 52,
+   "target_recordings": 42,
+   "labels_per_clip": 3.444,
+   "multilabel_frac": 0.792,
+   "prior_tv": 0.2105,
+   "r_agme_a1": 0.2656,
+   "r_mean_sig": 0.2384,
+   "r_mean_cs": 0.1818,
+   "r_anchor": 0.179,
+   "r_protocol_avg": 0.7831,
+   "r_locked": "\u2014",
+   "r_anchor_rule": "\u2014",
+   "pmt_macro_protocol": 0.2204,
+   "pmt_macro_anchor": 0.1823,
+   "r_protocol_rule": "three-way average"
+  },
+  {
+   "cell": "WABAD/perch",
+   "collection": "WABAD",
+   "backbone": "perch",
+   "K": 52,
+   "target_recordings": 42,
+   "labels_per_clip": 3.444,
+   "multilabel_frac": 0.792,
+   "prior_tv": 0.2105,
+   "r_agme_a1": 0.6181,
+   "r_mean_sig": 0.1917,
+   "r_mean_cs": 0.6534,
+   "r_anchor": 0.6676,
+   "r_protocol_avg": 0.7799,
+   "r_locked": "\u2014",
+   "r_anchor_rule": "\u2014",
+   "pmt_macro_protocol": 0.3226,
+   "pmt_macro_anchor": 0.2719,
+   "r_protocol_rule": "clip-softmax"
+  },
+  {
+   "cell": "WABAD/birdnetplus",
+   "collection": "WABAD",
+   "backbone": "birdnetplus",
+   "K": 52,
+   "target_recordings": 42,
+   "labels_per_clip": 3.444,
+   "multilabel_frac": 0.792,
+   "prior_tv": 0.2105,
+   "r_agme_a1": 0.9058,
+   "r_mean_sig": 0.8566,
+   "r_mean_cs": 0.8345,
+   "r_anchor": 0.7567,
+   "r_protocol_avg": 0.8645,
+   "r_locked": "\u2014",
+   "r_anchor_rule": "\u2014",
+   "pmt_macro_protocol": 0.4764,
+   "pmt_macro_anchor": 0.3141,
+   "r_protocol_rule": "three-way average"
+  },
+  {
+   "cell": "WABAD/birdmae",
+   "collection": "WABAD",
+   "backbone": "birdmae",
+   "K": 51,
+   "target_recordings": 42,
+   "labels_per_clip": 3.444,
+   "multilabel_frac": 0.792,
+   "prior_tv": 0.2105,
+   "r_agme_a1": 0.7214,
+   "r_mean_sig": 0.2333,
+   "r_mean_cs": 0.2998,
+   "r_anchor": 0.5365,
+   "r_protocol_avg": 0.8631,
+   "r_locked": "\u2014",
+   "r_anchor_rule": "\u2014",
+   "pmt_macro_protocol": 0.3836,
+   "pmt_macro_anchor": 0.2895,
+   "r_protocol_rule": "clip-softmax"
+  },
+  {
+   "cell": "A2O/birdnet",
+   "collection": "A2O",
+   "backbone": "birdnet",
+   "K": 95,
+   "target_recordings": 71,
+   "labels_per_clip": 2.058,
+   "multilabel_frac": 0.549,
+   "prior_tv": 0.3141,
+   "r_agme_a1": 0.8615,
+   "r_mean_sig": 0.819,
+   "r_mean_cs": 0.8056,
+   "r_anchor": 0.8226,
+   "r_protocol_avg": 0.7839,
+   "r_locked": "\u2014",
+   "r_anchor_rule": "\u2014",
+   "pmt_macro_protocol": 0.2738,
+   "pmt_macro_anchor": 0.258,
+   "r_protocol_rule": "three-way average"
+  },
+  {
+   "cell": "A2O/perch",
+   "collection": "A2O",
+   "backbone": "perch",
+   "K": 95,
+   "target_recordings": 71,
+   "labels_per_clip": 2.058,
+   "multilabel_frac": 0.549,
+   "prior_tv": 0.3141,
+   "r_agme_a1": 0.8298,
+   "r_mean_sig": 0.4811,
+   "r_mean_cs": 0.817,
+   "r_anchor": 0.7499,
+   "r_protocol_avg": 0.6473,
+   "r_locked": "\u2014",
+   "r_anchor_rule": "\u2014",
+   "pmt_macro_protocol": 0.3224,
+   "pmt_macro_anchor": 0.3134,
+   "r_protocol_rule": "clip-softmax"
+  },
+  {
+   "cell": "A2O/birdnetplus",
+   "collection": "A2O",
+   "backbone": "birdnetplus",
+   "K": 95,
+   "target_recordings": 71,
+   "labels_per_clip": 2.058,
+   "multilabel_frac": 0.549,
+   "prior_tv": 0.3141,
+   "r_agme_a1": 0.8381,
+   "r_mean_sig": 0.8749,
+   "r_mean_cs": 0.8371,
+   "r_anchor": 0.7892,
+   "r_protocol_avg": 0.7948,
+   "r_locked": "\u2014",
+   "r_anchor_rule": "\u2014",
+   "pmt_macro_protocol": 0.4109,
+   "pmt_macro_anchor": 0.3358,
+   "r_protocol_rule": "three-way average"
+  },
+  {
+   "cell": "A2O/birdmae",
+   "collection": "A2O",
+   "backbone": "birdmae",
+   "K": 93,
+   "target_recordings": 71,
+   "labels_per_clip": 2.058,
+   "multilabel_frac": 0.549,
+   "prior_tv": 0.3141,
+   "r_agme_a1": 0.6668,
+   "r_mean_sig": 0.616,
+   "r_mean_cs": 0.6842,
+   "r_anchor": 0.8037,
+   "r_protocol_avg": 0.6684,
+   "r_locked": "\u2014",
+   "r_anchor_rule": "\u2014",
+   "pmt_macro_protocol": 0.2613,
+   "pmt_macro_anchor": 0.2405,
+   "r_protocol_rule": "clip-softmax"
   }
  ],
  "metrics": [
@@ -590,5 +780,6 @@
   "pmt_bbse",
   "pmt_anchor",
   "top1"
- ]
+ ],
+ "n_cells": 38
 }
