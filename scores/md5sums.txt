@@ -169,3 +169,4 @@ a7fbaf40a5b3021869f8cf1a2ce0bbb9  scores/e6_style_cache/UHH_zeroshot_birdnet.npz
 4109a12105c9d6c4c0464f39b0ee66e1  scores/e42_kenya_birdmae.npz
 04e6eea04753bc59617c059509ff905d  scores/e53_ena_scores.npz
 b70e6120f8c4b1c301948c744d7e029a  scores/e53_wgh_scores.npz
+dc741e70104b4cbc3aee7e94f0dc304b  scores/e62_a2o_scores.npz
