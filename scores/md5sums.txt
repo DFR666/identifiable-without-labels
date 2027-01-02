@@ -170,3 +170,6 @@ a7fbaf40a5b3021869f8cf1a2ce0bbb9  scores/e6_style_cache/UHH_zeroshot_birdnet.npz
 04e6eea04753bc59617c059509ff905d  scores/e53_ena_scores.npz
 b70e6120f8c4b1c301948c744d7e029a  scores/e53_wgh_scores.npz
 dc741e70104b4cbc3aee7e94f0dc304b  scores/e62_a2o_scores.npz
+1ea2c02e0067d791603a304edc0aad09  scores/e64_wgh_focal.npz
+226e43f8eb8786f0ee28d65c2498f4c4  scores/e64_wabad_focal.npz
+9aeb99db26c20b294837115bf9d7d834  scores/e64_a2o_focal.npz
