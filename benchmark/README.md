@@ -1,4 +1,4 @@
-# Benchmark: label-free prevalence estimation and prior-aware screening (v1.1)
+# Benchmark: label-free prevalence estimation and prior-aware screening (v1.2)
 
 This folder defines a reproducible benchmark for estimating species prevalence (relative composition and scale) in unlabelled soundscape clips from frozen bioacoustic classifiers, and for using an estimated prior to screen clips.
 
@@ -12,7 +12,7 @@ estimate the target prevalence vector q (K species) without target labels, and o
 
 ## Cells
 
-30 cells: 8 BirdSet soundscape cells (PER, NES, UHH, HSN x BirdNET v2.4 / Perch v2), 2 Xeno-canto pilot cells, 4 CEB cells, 4 WUS cells, 4 Kenya cells, 4 ENA cells (Acadia National Park) and 4 WGH cells (Western Ghats), each with BirdNET v2.4, Perch v2, BirdNET+ V3.0 and BirdMAE-XCL. `manifest.json` lists K, target recordings, labels per clip, multi-label fraction and prior TV for every cell; `baselines.csv` lists baseline results.
+38 cells: 8 BirdSet soundscape cells (PER, NES, UHH, HSN x BirdNET v2.4 / Perch v2), 2 Xeno-canto pilot cells, 4 CEB cells, 4 WUS cells, 4 Kenya cells, 4 ENA cells (Acadia National Park, eastern North America), 4 WGH cells (Western Ghats, India), 4 WABAD ARD cells (Argentina) and 4 A2O cells (eastern Australia), each with BirdNET v2.4, Perch v2, BirdNET+ V3.0 and BirdMAE-XCL (WABAD 51 and A2O 93 of the shared species are mapped to BirdMAE-XCL). `manifest.json` lists K, target recordings, labels per clip, multi-label fraction and prior TV for every cell; `baselines.csv` lists baseline results, including `r_protocol_rule` (the rule selected by the protocol in that cell).
 
 ## Metrics
 
@@ -44,6 +44,7 @@ See `baselines.csv` for per-cell values. Summary:
 - AGME (A1): mean r 0.858, minimum 0.440; beats mean sigmoid 19/22, mean clip-softmax 19/22, anchor 16/22.
 - Protocol (three-way average): mean r 0.858 over the 22 cells; mass ratio 0.39-0.68 on CEB and 1.64-2.91 on WUS.
 - PMT-BBSE: improves macro-F1 over raw 0.5 in 9 of 16 BirdSet comparisons after Holm and in all six tested CEB comparisons; regime rule (PMT for multi-label, top-1 for single-label) gives the best mean macro-F1.
+- Additional collections (protocol r): ENA 0.759-0.990 (4/4 backbones), WABAD ARD 0.780-0.865 (4/4), A2O 0.647-0.795 (two of four backbones at or above 0.70), WGH 0.016-0.250 (failed; sparse target, prior TV 0.56). PMT-BBSE improves macro-F1 over raw and top-1 on all four backbones of ENA (except Perch vs raw), WABAD and A2O.
 
 ## How to submit
 
@@ -53,12 +54,12 @@ See `baselines.csv` for per-cell values. Summary:
 
 ## Evaluation
 
-The reference implementation of every baseline is in `../scripts/` (E6, E16, E18, E19, E23, E38, E46, E52, E54). `../results/` contains the JSON/Markdown tables and `../scores/` the complete score tables needed to reproduce every cell without downloading audio.
+The reference implementation of every baseline is in `../scripts/` (E6, E16, E18, E19, E23, E38, E46, E52, E54, E61, E63). `../results/` contains the JSON/Markdown tables and `../scores/` the complete score tables needed to reproduce every cell without downloading audio.
 
 ## Licence and citation
 
-Code: MIT. Data: BirdSet CC-BY-NC-4.0; CEB, Western US, Kenya and the Western Ghats/Eastern North America collections CC-BY 4.0 (see the source records); model weights follow their own licences. Cite the manuscript (Fengrui Dong, *What is identifiable without labels?*, manuscript v5.9) and the dataset records listed in the repository README.
+Code: MIT. Data: BirdSet CC-BY-NC-4.0; CEB, Western US, Kenya, Western Ghats, Acadia and A2O collections CC-BY 4.0; WABAD CC-BY 4.0 in the record (CC-BY-NC 4.0 in its description); model weights follow their own licences. Cite the manuscript (Fengrui Dong, *What is identifiable without labels?*, manuscript v5.14) and the dataset records listed in the repository README.
 
 ## Version
 
-v1.1 (30 cells). Adds the two additional strongly labelled collections of E53/E54 (Acadia National Park, eastern North America; Western Ghats, India), scored with all four backbones. v1.0 (22 cells) is preserved in the repository history.
+v1.2 (38 cells). Adds the two strongly labelled collections of E53/E54 (Acadia National Park, eastern North America; Western Ghats, India) and the two new-continent collections of E60-E63 (WABAD ARD, Argentina; A2O, eastern Australia), scored with all four backbones, and the `r_protocol_rule` column. v1.1 (30 cells) and v1.0 (22 cells) are preserved in the repository history.
